@@ -4,9 +4,9 @@
  const $=s=>document.querySelector(s);
  const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
- const normalize=s=>String(s??"").toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+ const normalize=s=>String(s??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
  const editDistance=(a,b)=>{if(Math.abs(a.length-b.length)>2)return 3;let prev=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const row=[i];for(let j=1;j<=b.length;j++)row[j]=Math.min(row[j-1]+1,prev[j]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));prev=row;if(Math.min(...row)>2)return 3}return prev[b.length]};
- const matchesQuery=(values,query)=>{const q=normalize(query);if(!q)return true;const text=normalize(values.filter(Boolean).join(" "));if(text.includes(q))return true;const terms=q.split(/\\s+/).filter(Boolean),words=text.split(/\\s+/);return terms.every(term=>words.some(word=>word.startsWith(term)||(term.length>=5&&editDistance(term,word)<=1)||(term.length>=7&&editDistance(term,word)<=2)))};
+ const matchesQuery=(values,query)=>{const q=normalize(query);if(!q)return true;const text=normalize(values.filter(Boolean).join(" "));if(text.includes(q))return true;const terms=q.split(/\s+/).filter(Boolean),words=text.split(/\s+/);return terms.every(term=>words.some(word=>word.startsWith(term)||(term.length>=5&&editDistance(term,word)<=1)||(term.length>=7&&editDistance(term,word)<=2)))};
  const uniqueSubjects=()=>{
   const seen=new Set();
   return (Array.isArray(nodes)?nodes:[]).filter(n=>n&&n.id&&n.title&&!seen.has(n.id)&&seen.add(n.id));
