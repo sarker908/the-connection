@@ -15,7 +15,29 @@
       "description": "Human-computer interaction (HCI) is the interdisciplinary study and practice of designing, implementing, using and evaluating interactive computing systems. It brings together computer science, psychology, design, ergonomics, information science and related fields to understand how people interact with technology. HCI examines more than the appearance of an interface: it considers users, their goals and tasks, the environments in which systems are used, and the social and organisational context around them. Human-centred design treats this understanding as an ongoing part of development. Teams investigate the context of use, specify user requirements, create design solutions and evaluate those solutions iteratively. Usability, accessibility, usefulness, safety, user experience and error recovery are related concerns, but they are not interchangeable measures. A system can be technically functional while remaining difficult to learn, inefficient, inaccessible or poorly suited to the people expected to use it.",
       "wiki": "https://sigchi.org/about/",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-018"
+      "researchBatch": "batch-018",
+      "keyTerms": [
+        {
+          "term": "Context of use",
+          "explanation": "The users, tasks, equipment and environments in which a system is used."
+        },
+        {
+          "term": "Human-centred design",
+          "explanation": "An iterative approach that uses an understanding of people and their needs throughout design."
+        },
+        {
+          "term": "Usability",
+          "explanation": "The extent to which specified users achieve specified goals effectively, efficiently and satisfactorily."
+        },
+        {
+          "term": "Accessibility",
+          "explanation": "Designing systems so people with varied abilities can perceive, understand and operate them."
+        }
+      ],
+      "relatedQuestions": [
+        "Why is a visually attractive interface not necessarily usable?",
+        "How can the context of use change design requirements?"
+      ]
     },
     {
       "id": "computersciencehumancomputerinteractionmethods",
@@ -27,7 +49,29 @@
       "description": "HCI uses complementary methods to understand people and evaluate interactive systems. Qualitative approaches such as interviews, contextual inquiry and observation can reveal goals, work practices, barriers and the language people use to describe a task. Quantitative approaches such as structured surveys, controlled comparisons, task completion measures and interaction logs can help describe patterns across participants or conditions. Researchers also use task analysis, card sorting, journey mapping and comparative analysis to understand workflows and information structures. Design methods include sketches, wireframes and interactive prototypes, which make ideas concrete before a system is fully built. Evaluation methods include usability testing with representative tasks, cognitive walkthroughs, heuristic inspection and accessibility checks. Method choice depends on the research question, the users, the context, available resources and ethical considerations. Findings should be interpreted with attention to sampling, measurement limits and the difference between observing a problem and proving its cause.",
       "wiki": "https://www.nist.gov/itl/iad/human-centered-technologies/methodology",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-018"
+      "researchBatch": "batch-018",
+      "keyTerms": [
+        {
+          "term": "Contextual inquiry",
+          "explanation": "A field method that studies people performing real tasks in their usual environment."
+        },
+        {
+          "term": "Task analysis",
+          "explanation": "Breaking an activity into goals, steps, decisions and information needs."
+        },
+        {
+          "term": "Prototype",
+          "explanation": "An early representation of a design used to explore ideas and gather feedback."
+        },
+        {
+          "term": "Usability testing",
+          "explanation": "Observing representative users attempting representative tasks."
+        }
+      ],
+      "relatedQuestions": [
+        "When would interviews reveal something that interaction logs cannot?",
+        "Why should usability testing use realistic user tasks?"
+      ]
     },
     {
       "id": "computersciencehumancomputerinteractionapplications",
@@ -39,7 +83,29 @@
       "description": "HCI principles shape the design and evaluation of websites, mobile applications, workplace software, public information services, interactive devices and complex control systems. In each setting, designers need to understand who will use the system, what they are trying to accomplish, the conditions in which they work and the consequences of errors. Human-centred design can improve the fit between system functions and real tasks, while iterative prototyping and evaluation help reveal problems before and after release. Accessibility is a core concern in digital applications: the W3C Web Content Accessibility Guidelines (WCAG) provide testable success criteria organised around perceivable, operable, understandable and robust content. Meeting a technical accessibility criterion is important, but it does not replace research with users or guarantee that a product is useful in every context. HCI therefore connects interface design with service design, software engineering, accessibility, human factors and ongoing evaluation across a system's life cycle.",
       "wiki": "https://www.iso.org/standard/77520.html",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-018"
+      "researchBatch": "batch-018",
+      "keyTerms": [
+        {
+          "term": "WCAG",
+          "explanation": "W3C guidelines defining testable web accessibility success criteria."
+        },
+        {
+          "term": "Perceivable",
+          "explanation": "Information and interface components must be presentable in ways users can perceive."
+        },
+        {
+          "term": "Operable",
+          "explanation": "Interface components and navigation must be operable by users."
+        },
+        {
+          "term": "Robust",
+          "explanation": "Content should work reliably with user agents and assistive technologies."
+        }
+      ],
+      "relatedQuestions": [
+        "Why does meeting an accessibility checklist not guarantee a service is easy to use?",
+        "How can accessibility requirements influence early design decisions?"
+      ]
     }
   ],
   "sources": [
