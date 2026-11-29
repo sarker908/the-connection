@@ -126,8 +126,8 @@ async function openTopic(id){
  '<div class="reader-wiki" id="wikiExtract" hidden><p class="reader-section-label">ADDITIONAL CONTEXT · WIKIPEDIA</p><p class="reader-prose" id="wikiExtractText"></p><a class="reader-inline-source" id="wikiArticleLink" href="'+esc(n.wiki||"#")+'" target="_blank" rel="noopener noreferrer">Read the full article ↗</a></div></section>'+
  (events.length?'<section class="reader-section"><p class="reader-section-label">02 / IN THE HISTORICAL RECORD</p><h3>Moments that matter</h3><p class="reader-section-intro">Milestones in the archive that are directly associated with this subject.</p><div class="reader-event-list">'+events.map(e=>'<article class="reader-event"><time>'+esc(e.date)+'</time><div><strong>'+esc(e.title)+'</strong><p>'+esc(e.summary)+'</p><a href="'+esc(e.url)+'" target="_blank" rel="noopener noreferrer">'+esc(e.source)+' ↗</a></div></article>').join("")+'</div></section>':'')+
  (people.length?'<section class="reader-section"><p class="reader-section-label">03 / PEOPLE IN THIS STORY</p><h3>People to know</h3><div class="reader-people-list">'+people.map(p=>'<article class="reader-person"><div><strong>'+esc(p.name)+'</strong><small>'+esc(p.life||"")+' · '+esc(p.role||"")+'</small><p>'+esc(p.bio)+'</p><a href="'+esc(p.url)+'" target="_blank" rel="noopener noreferrer">'+esc(p.source)+' ↗</a></div></article>').join("")+'</div></section>':'')+
- '<section class="reader-section"><p class="reader-section-label">04 / THE BIGGER PICTURE</p><h3>Connections that explain the story</h3><p class="reader-section-intro">Each note below describes the recorded link between this subject and another part of the atlas. Follow one to see the next piece of the story.</p><div class="reader-related-tools"><label class="reader-related-search"><span>⌕</span><input id="readerRelatedSearch" type="search" placeholder="Find a connected subject…" aria-label="Find a connected subject"></label><span class="reader-related-count" id="readerRelatedCount">'+linked.length+' connections</span></div><div class="reader-related">'+
- (linked.length?linked.map(x=>'<button class="reader-related-item" data-id="'+esc(x.node.id)+'"><span class="reader-related-main"><strong>'+esc(x.node.title)+'</strong><small>'+esc(x.node.category)+' · '+esc(x.node.year||x.node.type||"")+'</small></span><span class="reader-relationship"><small>WHY IT CONNECTS</small>'+esc(x.edge.label)+'</span><span class="reader-arrow">↗</span></button>').join(""):'<p class="reader-note">No direct connections have been recorded for this subject yet.</p>')+
+ '<section class="reader-section"><p class="reader-section-label">04 / THE BIGGER PICTURE</p><h3>Connections that explain the story</h3><p class="reader-section-intro">Explore how this subject links to other ideas, discoveries and fields. Filter the relationships to find a familiar route or a surprising cross-field connection.</p><div class="reader-related-tools"><label class="reader-related-search"><span>⌕</span><input id="readerRelatedSearch" type="search" placeholder="Find a connected subject…" aria-label="Find a connected subject"></label><span class="reader-related-count" id="readerRelatedCount">'+linked.length+' connections</span></div><div class="reader-related-filters" role="group" aria-label="Filter connections"><button type="button" class="reader-related-filter is-active" data-related-filter="all" aria-pressed="true">All <span>'+linked.length+'</span></button><button type="button" class="reader-related-filter" data-related-filter="cross" aria-pressed="false">Across fields <span>'+linked.filter(x=>x.node.category!==n.category).length+'</span></button><button type="button" class="reader-related-filter" data-related-filter="same" aria-pressed="false">Same field <span>'+linked.filter(x=>x.node.category===n.category).length+'</span></button></div><div class="reader-related">'+
+ (linked.length?linked.map(x=>'<button class="reader-related-item" data-id="'+esc(x.node.id)+'" data-category="'+esc(x.node.category)+'"><span class="reader-related-main"><strong>'+esc(x.node.title)+'</strong><small>'+esc(x.node.category)+' · '+esc(x.node.year||x.node.type||"")+'</small></span><span class="reader-relationship"><small>WHY IT CONNECTS</small>'+esc(x.edge.label)+'</span><span class="reader-arrow">↗</span></button>').join(""):'<p class="reader-note">No direct connections have been recorded for this subject yet.</p>')+
  '</div></section>'+
  (nextReads.length?'<section class="reader-section reader-next-section"><p class="reader-section-label">05 / KEEP EXPLORING</p><h3>Where to go next</h3><p class="reader-section-intro">A few connected subjects that open a different door into the same story.</p><div class="reader-next-grid">'+nextReads.map((x,i)=>'<button class="reader-next-card" data-id="'+esc(x.node.id)+'"><span class="reader-next-image" id="readerNextImage'+i+'"></span><span class="reader-next-category">'+esc(x.node.category.toUpperCase())+'</span><strong>'+esc(x.node.title)+'</strong><small>Explore this subject ↗</small></button>').join("")+'</div></section>':'')+
  claimEvidence + '<section class="reader-sources"><p class="reader-section-label">SOURCES & FURTHER READING</p>'+
@@ -175,22 +175,31 @@ async function openTopic(id){
  });
  document.querySelectorAll(".reader-related-item,.reader-next-card").forEach(el=>el.onclick=()=>openTopic(el.dataset.id));
  const relatedSearch=$("#readerRelatedSearch"),relatedCount=$("#readerRelatedCount");
- if(relatedSearch){
-  const relatedHost=$("#detailContent .reader-related");
-  const empty=document.createElement("p");
-  empty.className="reader-note reader-related-empty";
-  empty.textContent="No connections match that search. Try another word.";
-  empty.hidden=true;
-  relatedHost?.appendChild(empty);
-  relatedSearch.oninput=()=>{
-   const q=relatedSearch.value.trim().toLowerCase();let visible=0;
-   document.querySelectorAll("#detailContent .reader-related-item").forEach(item=>{
-    const match=item.textContent.toLowerCase().includes(q);item.hidden=!match;if(match)visible++;
-   });
-   if(relatedCount)relatedCount.textContent=visible+" of "+linked.length+" connections";
-   empty.hidden=!q||visible>0;
-  };
- }
+ const relatedHost=$("#detailContent .reader-related");
+ const relatedFilters=[...document.querySelectorAll("#detailContent [data-related-filter]")];
+ let relatedMode="all";
+ const empty=document.createElement("p");
+ empty.className="reader-note reader-related-empty";
+ empty.hidden=true;
+ relatedHost?.appendChild(empty);
+ const applyRelatedFilters=()=>{
+  const q=(relatedSearch?.value||"").trim().toLowerCase();let visible=0;
+  relatedHost?.querySelectorAll(".reader-related-item").forEach(item=>{
+   const crossField=item.dataset.category!==n.category;
+   const modeMatch=relatedMode==="all"||(relatedMode==="cross"&&crossField)||(relatedMode==="same"&&!crossField);
+   const match=modeMatch&&item.textContent.toLowerCase().includes(q);
+   item.hidden=!match;if(match)visible++;
+  });
+  if(relatedCount)relatedCount.textContent=visible+" of "+linked.length+" connections";
+  empty.textContent=visible?"":(q?"No connections match that search. Try another word.":relatedMode==="cross"?"No cross-field connections are recorded for this subject yet.":relatedMode==="same"?"No same-field connections are recorded for this subject yet.":"No connections match these filters.");
+  empty.hidden=visible>0||!linked.length;
+ };
+ if(relatedSearch)relatedSearch.oninput=applyRelatedFilters;
+ relatedFilters.forEach(button=>button.onclick=()=>{
+  relatedMode=button.dataset.relatedFilter;
+  relatedFilters.forEach(filter=>{const active=filter===button;filter.classList.toggle("is-active",active);filter.setAttribute("aria-pressed",String(active))});
+  applyRelatedFilters();
+ });
  nextReads.forEach((x,i)=>loadMedia(x,$("#readerNextImage"+i)));
 }
 
@@ -402,7 +411,7 @@ function search(q){const query=q.trim().toLowerCase();const results=nodes.filter
 function openSearch(){$("#searchOverlay").classList.add("open");$("#globalSearch").focus()}function closeSearch(){$("#searchOverlay").classList.remove("open")}
 function toast(message){const t=$("#toast");t.textContent=message;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),1900)}
 $("#searchOpen").onclick=openSearch;$("#searchClose").onclick=closeSearch;$("#searchOverlay").onclick=e=>{if(e.target===$("#searchOverlay"))closeSearch()};$("#globalSearch").oninput=e=>search(e.target.value);$("#collectionSearch").oninput=e=>{collectionQuery=e.target.value.toLowerCase().trim();renderCollectionSubjects(selectedCollection==="all"?nodes:nodes.filter(n=>n.category===selectedCollection))};const collectionSavedToggle=$("#collectionSavedToggle");if(collectionSavedToggle)collectionSavedToggle.onclick=()=>{collectionSavedOnly=!collectionSavedOnly;collectionSavedToggle.setAttribute("aria-pressed",String(collectionSavedOnly));collectionSavedToggle.classList.toggle("is-active",collectionSavedOnly);collectionExpanded=collectionSavedOnly;renderCollectionSubjects(selectedCollection==="all"?nodes:nodes.filter(n=>n.category===selectedCollection))};document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeSearch();closeDetail()}if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();openSearch()}});
-$("#closeDetail").onclick=closeDetail;$("#findPath").onclick=findPath;$("#randomBtn").onclick=()=>openTopic(nodes[Math.floor(Math.random()*nodes.length)].id);$("#closingRandom").onclick=()=>openTopic(nodes[Math.floor(Math.random()*nodes.length)].id);
+$("#closeDetail").onclick=closeDetail;$("#findPath").onclick=findPath;$("#randomConnection").onclick=()=>{const valid=edges.filter(e=>nodes.some(n=>n.id===e.from)&&nodes.some(n=>n.id===e.to));if(!valid.length){$("#pathResult").textContent="No recorded connections are available yet.";return}const edge=valid[Math.floor(Math.random()*valid.length)];$("#fromTopic").value=edge.from;$("#toTopic").value=edge.to;findPath()};$("#randomBtn").onclick=()=>openTopic(nodes[Math.floor(Math.random()*nodes.length)].id);$("#closingRandom").onclick=()=>openTopic(nodes[Math.floor(Math.random()*nodes.length)].id);
 $("#savedBtn").onclick=()=>{
  const list=nodes.filter(n=>saved.includes(n.id));
  const recent=recentlyViewed.map(id=>nodes.find(n=>n.id===id)).filter(Boolean);
