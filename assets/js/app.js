@@ -293,7 +293,7 @@ async function openTopic(id){
  $("#saveTopic").onclick=()=>toggleSave(id);
  loadMedia(n,$("#detailImage")).then(media=>{
    const caption=$("#imageCaption");
-   if(media?.image&&caption)caption.textContent="Image from the Wikipedia article · "+n.title;
+   if(media?.image&&caption){const isCommons=typeof media.source==="string"&&media.source.startsWith("https://commons.wikimedia.org/");caption.innerHTML=(isCommons?'Image via <a href="'+esc(media.source)+'" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>':"Image reference")+(media.license?" · "+esc(media.license):"")+(media.artist?" · "+esc(media.artist):"")+" · "+esc(n.title)}
    const extract=$("#wikiExtract"),text=$("#wikiExtractText");
    if(media?.extract&&media.extract.length>n.description.length+45&&extract&&text){
      text.textContent=media.extract;
