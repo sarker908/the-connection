@@ -111,6 +111,33 @@ async function openTopic(id){
    const aDifferent=a.node.category!==n.category?1:0,bDifferent=b.node.category!==n.category?1:0;
    return bDifferent-aDifferent;
  }).slice(0,3);
+ const directIds=new Set(linked.map(x=>x.node.id));
+ const nodeById=new Map(nodes.map(x=>[x.id,x]));
+ const adjacency=new Map();
+ edges.forEach(edge=>{
+  if(!nodeById.has(edge.from)||!nodeById.has(edge.to))return;
+  if(!adjacency.has(edge.from))adjacency.set(edge.from,[]);
+  if(!adjacency.has(edge.to))adjacency.set(edge.to,[]);
+  adjacency.get(edge.from).push({id:edge.to,label:edge.label||"Recorded relationship"});
+  adjacency.get(edge.to).push({id:edge.from,label:edge.label||"Recorded relationship"});
+ });
+ const routeCandidates=[];
+ (adjacency.get(id)||[]).forEach(first=>{
+  const bridge=nodeById.get(first.id);if(!bridge||bridge.id===id)return;
+  (adjacency.get(bridge.id)||[]).forEach(second=>{
+   const target=nodeById.get(second.id);
+   if(!target||target.id===id||target.id===bridge.id||directIds.has(target.id)||target.category===n.category)return;
+   const score=(bridge.category!==n.category?3:0)+(target.category!==bridge.category?2:0)+(first.label?0.5:0)+(second.label?0.5:0)+(adjacency.get(target.id)||[]).length*0.03;
+   routeCandidates.push({bridge,target,firstLabel:first.label,secondLabel:second.label,score});
+  });
+ });
+ routeCandidates.sort((a,b)=>b.score-a.score||a.target.title.localeCompare(b.target.title));
+ const selectedRoutes=[],usedTargets=new Set(),usedCategories=new Set();
+ routeCandidates.forEach(route=>{
+  if(selectedRoutes.length>=3||usedTargets.has(route.target.id)||usedCategories.has(route.target.category))return;
+  selectedRoutes.push(route);usedTargets.add(route.target.id);usedCategories.add(route.target.category);
+ });
+ const bridgeSection=selectedRoutes.length?'<section class="reader-section reader-bridge-section"><p class="reader-section-label">05 / FOLLOW AN UNEXPECTED THREAD</p><h3>Discover a connection beyond the obvious</h3><p class="reader-section-intro">These subjects are not directly linked here. Follow a neighbouring idea to reach another field.</p><div class="reader-bridge-grid">'+selectedRoutes.map((route,i)=>'<article class="reader-bridge-card"><span class="reader-bridge-index">ROUTE 0'+(i+1)+'</span><div class="reader-bridge-path"><strong>'+esc(n.title)+'</strong><span>'+esc(route.firstLabel)+'</span><button type="button" data-id="'+esc(route.bridge.id)+'">'+esc(route.bridge.title)+' ↗</button><span>'+esc(route.secondLabel)+'</span><button type="button" data-id="'+esc(route.target.id)+'">'+esc(route.target.title)+' ↗</button></div><small>'+esc(route.bridge.category)+' → '+esc(route.target.category)+'</small></article>').join("")+'</div></section>':"";
  $("#detailContent").innerHTML=
  '<article class="reader">'+
  '<div class="reader-image-wrap"><div class="detail-image reader-image" id="detailImage"></div><span class="reader-image-caption" id="imageCaption">A visual reference for this subject</span></div>'+
@@ -129,7 +156,7 @@ async function openTopic(id){
  (people.length?'<section class="reader-section"><p class="reader-section-label">03 / PEOPLE IN THIS STORY</p><h3>People to know</h3><div class="reader-people-list">'+people.map(p=>'<article class="reader-person"><div><strong>'+esc(p.name)+'</strong><small>'+esc(p.life||"")+' · '+esc(p.role||"")+'</small><p>'+esc(p.bio)+'</p><a href="'+esc(p.url)+'" target="_blank" rel="noopener noreferrer">'+esc(p.source)+' ↗</a></div></article>').join("")+'</div></section>':'')+
  '<section class="reader-section"><p class="reader-section-label">04 / THE BIGGER PICTURE</p><h3>Connections that explain the story</h3><p class="reader-section-intro">Explore how this subject links to other ideas, discoveries and fields. Filter the relationships to find a familiar route or a surprising cross-field connection.</p><div class="reader-related-tools"><label class="reader-related-search"><span>⌕</span><input id="readerRelatedSearch" type="search" placeholder="Find a connected subject…" aria-label="Find a connected subject"></label><span class="reader-related-count" id="readerRelatedCount">'+linked.length+' connections</span></div><div class="reader-related-filters" role="group" aria-label="Filter connections"><button type="button" class="reader-related-filter is-active" data-related-filter="all" aria-pressed="true">All <span>'+linked.length+'</span></button><button type="button" class="reader-related-filter" data-related-filter="cross" aria-pressed="false">Across fields <span>'+linked.filter(x=>x.node.category!==n.category).length+'</span></button><button type="button" class="reader-related-filter" data-related-filter="same" aria-pressed="false">Same field <span>'+linked.filter(x=>x.node.category===n.category).length+'</span></button></div><div class="reader-related">'+
  (linked.length?linked.map(x=>'<button class="reader-related-item" data-id="'+esc(x.node.id)+'" data-category="'+esc(x.node.category)+'"><span class="reader-related-main"><strong>'+esc(x.node.title)+'</strong><small>'+esc(x.node.category)+' · '+esc(x.node.year||x.node.type||"")+'</small></span><span class="reader-relationship"><small>WHY IT CONNECTS</small>'+esc(x.edge.label)+'</span><span class="reader-arrow">↗</span></button>').join(""):'<p class="reader-note">No direct connections have been recorded for this subject yet.</p>')+
- '</div></section>'+
+ '</div></section>'+bridgeSection+
  (nextReads.length?'<section class="reader-section reader-next-section"><p class="reader-section-label">05 / KEEP EXPLORING</p><h3>Where to go next</h3><p class="reader-section-intro">A few connected subjects that open a different door into the same story.</p><div class="reader-next-grid">'+nextReads.map((x,i)=>'<button class="reader-next-card" data-id="'+esc(x.node.id)+'"><span class="reader-next-image" id="readerNextImage'+i+'"></span><span class="reader-next-category">'+esc(x.node.category.toUpperCase())+'</span><strong>'+esc(x.node.title)+'</strong><small>Explore this subject ↗</small></button>').join("")+'</div></section>':'')+
  claimEvidence + '<section class="reader-sources"><p class="reader-section-label">SOURCES & FURTHER READING</p>'+
  (sourceItems.length?'<div class="reader-source-list">'+sourceItems.map(s=>'<a class="reader-source-link" href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer"><span><strong>'+esc(s.label)+'</strong><small>'+esc(s.kind)+' · '+esc(s.sourceType)+'</small></span><span>↗</span></a>').join("")+'</div>':'<p class="reader-note">No individually curated reference has been added for this subject yet. Use the topic-specific research links below.</p>')+
