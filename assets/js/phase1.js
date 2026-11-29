@@ -19,6 +19,7 @@
    }
   }
   const journeys=$("#journeys"),stories=$("#stories");
+  const heroExplore=document.querySelector('.hero-links a.solid-link[href="#stories"]');if(heroExplore)heroExplore.href="#explore";
   if(journeys&&stories&&!$("#explore")){
    const section=document.createElement("section");
    section.id="explore";section.className="explore-section";
@@ -99,7 +100,7 @@
   $("#exploreQuery")?.addEventListener("input",()=>{limit=48;render()});
   select?.addEventListener("change",()=>{activeCategory=select.value;limit=48;render()});
   $("#exploreSort")?.addEventListener("change",()=>{limit=48;render()});
-  document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.mode)));
+  document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>{if(b.dataset.mode==="all"){activeCategory="all";if(select)select.value="all"}setMode(b.dataset.mode)}));
   document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>{view=b.dataset.view;document.querySelectorAll("[data-view]").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.view===view)));render()}));
   $("#exploreContent")?.addEventListener("click",e=>{
    const subject=e.target.closest("[data-explore-subject]");if(subject){openTopic(subject.dataset.exploreSubject);return}
@@ -120,6 +121,7 @@
    else if(kind==="person"&&id){const person=(historyData.people||[]).find((x,i)=>String(i)===id);if(person){closeSearch();if(person.topicId)openTopic(person.topicId);else if(/^https?:\/\//i.test(person.url||""))window.open(person.url,"_blank","noopener")}}
   });
   const savedBtn=$("#savedBtn");if(savedBtn)savedBtn.setAttribute("aria-label","Open saved subjects and recently viewed topics");
+  const globalQuery=$("#globalSearch")?.value;if(globalQuery)renderGlobalSearch(globalQuery);
   return true;
  }
  function renderGlobalSearch(value){
