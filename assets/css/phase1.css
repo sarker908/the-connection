@@ -134,3 +134,18 @@
 .collection-saved-toggle:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 @media(max-width:650px){.collection-search-tools{width:100%;gap:10px}.collection-search-tools .collection-search{flex:1}.collection-saved-toggle{padding:10px 9px}}
 @media(prefers-reduced-motion:reduce){.collection-saved-toggle{transition:none}}
+
+
+/* Phase 4: make subject relationships easier to browse */
+.reader-related-filters{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 13px}
+.reader-related-filter{display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid #d8d1c4;background:transparent;color:#6c695f;font:9px var(--mono);cursor:pointer;transition:background .16s,border-color .16s,color .16s}
+.reader-related-filter span{color:#9a9488;font-size:8px}
+.reader-related-filter:hover,.reader-related-filter.is-active{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.reader-related-filter.is-active span{color:#d8d0c2}
+.reader-related-filter:focus-visible,.path-surprise-button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.path-action-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.path-action-row .path-button{flex:1}
+.path-surprise-button{min-height:44px;padding:11px 15px;border:1px solid #c9c2b5;background:transparent;color:var(--ink);font:9px var(--mono);cursor:pointer;transition:background .18s,border-color .18s}
+.path-surprise-button:hover{background:#eeeae0;border-color:#aaa092}
+@media(max-width:520px){.reader-related-filters{gap:6px}.reader-related-filter{padding:8px 9px;font-size:8px}.path-action-row{display:grid;grid-template-columns:1fr}.path-action-row .path-button{width:100%}.path-surprise-button{width:100%;min-height:42px}}
+@media(prefers-reduced-motion:reduce){.reader-related-filter,.path-surprise-button{transition:none}}
