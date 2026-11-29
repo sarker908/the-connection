@@ -250,6 +250,24 @@ function showJourney(index){
 
 function fillSelects(){const opts=nodes.slice().sort((a,b)=>a.title.localeCompare(b.title)).map(n=>'<option value="'+esc(n.id)+'">'+esc(n.title)+'</option>').join("");$("#fromTopic").innerHTML=opts;$("#toTopic").innerHTML=opts;$("#toTopic").selectedIndex=Math.min(12,nodes.length-1)}
 function findPath(){const start=$("#fromTopic").value,end=$("#toTopic").value,box=$("#pathResult");if(start===end){box.textContent="Choose two different subjects.";return}const queue=[[start]],seen=new Set([start]);let found=null;while(queue.length){const path=queue.shift(),last=path[path.length-1];if(last===end){found=path;break}for(const e of edges){const next=e.from===last?e.to:e.to===last?e.from:null;if(next&&!seen.has(next)){seen.add(next);queue.push([...path,next])}}}if(!found){box.textContent="No recorded route yet. Try another pair.";return}box.innerHTML="<strong>A route through the atlas</strong>"+found.map((id,i)=>{const n=nodes.find(x=>x.id===id),edge=i?edges.find(e=>(e.from===found[i-1]&&e.to===id)||(e.to===found[i-1]&&e.from===id)):null;return'<div class="path-step">'+(edge?'<small>'+esc(edge.label)+'</small>':"")+'<strong>'+esc(n.title)+'</strong></div>'}).join("");}
+function historyResearchLinks(title,kind="event"){
+ const topic=String(title||"").trim();
+ if(!topic)return "";
+ const quoted='"'+topic.replace(/"/g," ")+'"';
+ const resources=[
+  {name:"Britannica",detail:"Edited historical reference",query:"site:britannica.com "+quoted},
+  {name:"World History Encyclopedia",detail:"Historical articles and context",query:"site:worldhistory.org "+quoted},
+  {name:"Khan Academy",detail:"Accessible history lessons",query:"site:khanacademy.org "+quoted+" history"},
+  {name:"Library of Congress",detail:"Primary sources and collections",query:"site:loc.gov "+quoted},
+  {name:"Google Scholar",detail:"Academic research",url:"https://scholar.google.com/scholar?q="+encodeURIComponent(topic+" history")},
+  {name:"UNESCO",detail:"Heritage and cultural records",query:"site:whc.unesco.org "+quoted}
+ ];
+ if(kind==="person"){
+  resources[2]={name:"Oxford Reference",detail:"Biographical and historical reference",query:"site:oxfordreference.com "+quoted};
+  resources[3]={name:"National Archives",detail:"Historical records and documents",query:"site:archives.gov "+quoted};
+ }
+ return '<div class="history-research"><span>FIND THIS '+(kind==="person"?"PERSON":"TOPIC")+' IN</span>'+resources.map(r=>'<a href="'+esc(r.url||("https://www.google.com/search?q="+encodeURIComponent(r.query)))+'" target="_blank" rel="noopener noreferrer" title="'+esc(r.detail)+'">'+esc(r.name)+' ↗</a>').join("")+'</div>';
+}
 function renderTimeline(){
  const eraSelect=$("#historyEraSelect"),regionSelect=$("#historyRegionSelect");
  eraSelect.innerHTML='<option value="all">All periods</option>'+historyData.eras.map(e=>'<option value="'+esc(e.id)+'">'+esc(e.label)+' · '+esc(e.range)+'</option>').join("");
@@ -263,7 +281,7 @@ function renderTimelineItems(){
  const q=($("#historySearch")?.value||"").trim().toLowerCase();
  const events=historyData.events.filter(e=>(era==="all"||e.era===era)&&(region==="all"||(e.region||"Global")===region)&&(!q||(e.title+" "+e.summary+" "+e.date+" "+(e.region||"")+" "+(e.source||"")).toLowerCase().includes(q))).slice().sort((a,b)=>a.sort-b.sort);
  $("#historyResultCount").textContent=events.length+" historical entries";
- $("#timelineList").innerHTML=events.map((e,i)=>'<article class="history-event"><div class="history-event-visual"><div class="history-event-image" id="historyEventImage'+i+'"></div><div class="history-event-date">'+esc(e.date)+'<small>'+esc(e.region||"Global")+'</small></div></div><div class="history-event-body"><p class="history-event-era">'+esc((historyData.eras.find(x=>x.id===e.era)||{}).label||"HISTORY")+'</p><h3>'+esc(e.title)+'</h3><p>'+esc(e.summary)+'</p><div class="history-event-links"><a href="'+esc(e.url)+'" target="_blank" rel="noopener noreferrer">'+esc(e.source)+' ↗</a>'+(nodes.some(n=>n.id===e.topicId)?'<button data-topic="'+esc(e.topicId)+'">Explore subject ↗</button>':'')+'</div></div></article>').join("")||'<p class="history-empty">No entries in this selection yet. Try another period or region.</p>';
+ $("#timelineList").innerHTML=events.map((e,i)=>'<article class="history-event"><div class="history-event-visual"><div class="history-event-image" id="historyEventImage'+i+'"></div><div class="history-event-date">'+esc(e.date)+'<small>'+esc(e.region||"Global")+'</small></div></div><div class="history-event-body"><p class="history-event-era">'+esc((historyData.eras.find(x=>x.id===e.era)||{}).label||"HISTORY")+'</p><h3>'+esc(e.title)+'</h3><p>'+esc(e.summary)+'</p><div class="history-event-links"><a href="'+esc(e.url)+'" target="_blank" rel="noopener noreferrer">'+esc(e.source)+' ↗</a>'+(nodes.some(n=>n.id===e.topicId)?'<button data-topic="'+esc(e.topicId)+'">Explore subject ↗</button>':'')+'</div>'+historyResearchLinks(e.title,"event")+'</div></article>').join("")||'<p class="history-empty">No entries in this selection yet. Try another period or region.</p>';
  events.forEach((e,i)=>loadMedia({id:"history-"+e.sort+"-"+i,title:e.title,wiki:/wikipedia\.org\/wiki\//i.test(e.url)?e.url:null},$("#historyEventImage"+i)));
  $("#timelineList").querySelectorAll("[data-topic]").forEach(btn=>btn.onclick=()=>openTopic(btn.dataset.topic));
 }
@@ -279,7 +297,7 @@ function renderPeople(){
  }
  const selected=regionSelect?regionSelect.value:"all";
  const people=historyData.people.filter(p=>selected==="all"||(p.region||"Global")===selected);
- grid.innerHTML=people.map((p,i)=>'<article class="history-person"><div class="history-person-image" id="personImage'+i+'"></div><div class="history-person-index">'+esc(p.region||"Global")+' · '+String(i+1).padStart(2,"0")+' / '+esc(p.life)+'</div><h3>'+esc(p.name)+'</h3><p class="history-person-role">'+esc(p.role)+'</p><p class="history-person-bio">'+esc(p.bio)+'</p><div class="history-person-footer"><a href="'+esc(p.url)+'" target="_blank" rel="noopener noreferrer">'+esc(p.source)+' ↗</a>'+(nodes.some(n=>n.id===p.topicId)?'<button data-topic="'+esc(p.topicId)+'">Related subject</button>':'')+'</div></article>').join("")||'<p class="history-empty">No profiles in this region yet.</p>';
+ grid.innerHTML=people.map((p,i)=>'<article class="history-person"><div class="history-person-image" id="personImage'+i+'"></div><div class="history-person-index">'+esc(p.region||"Global")+' · '+String(i+1).padStart(2,"0")+' / '+esc(p.life)+'</div><h3>'+esc(p.name)+'</h3><p class="history-person-role">'+esc(p.role)+'</p><p class="history-person-bio">'+esc(p.bio)+'</p><div class="history-person-footer"><a href="'+esc(p.url)+'" target="_blank" rel="noopener noreferrer">'+esc(p.source)+' ↗</a>'+(nodes.some(n=>n.id===p.topicId)?'<button data-topic="'+esc(p.topicId)+'">Related subject</button>':'')+'</div>'+historyResearchLinks(p.name,"person")+'</article>').join("")||'<p class="history-empty">No profiles in this region yet.</p>';
  $("#peopleCount").textContent=people.length+" people";
  people.forEach((p,i)=>loadMedia({id:"person-"+p.name.toLowerCase().replace(/[^a-z0-9]+/g,"-"),title:p.name,wiki:/wikipedia\.org\/wiki\//i.test(p.url)?p.url:null},$("#personImage"+i)));
  grid.querySelectorAll("[data-topic]").forEach(btn=>btn.onclick=()=>openTopic(btn.dataset.topic));
