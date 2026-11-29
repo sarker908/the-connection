@@ -27,7 +27,7 @@
   if(journeys&&stories&&!$("#explore")){
    const section=document.createElement("section");
    section.id="explore";section.className="explore-section";
-   section.innerHTML='<div class="explore-inner"><div class="explore-heading"><div><p class="kicker">THE OPEN KNOWLEDGE DIRECTORY</p><h2>Find your next <em>curiosity.</em></h2><p>Browse the atlas your way. Start with a field of knowledge, jump to a letter, or explore every subject in one searchable directory.</p></div><div class="explore-total"><strong id="exploreCount">—</strong><span>SUBJECTS TO EXPLORE</span></div></div><div class="explore-toolbar"><label class="explore-search"><span>⌕</span><input id="exploreQuery" type="search" placeholder="Search every subject..." autocomplete="off" aria-label="Search all subjects in the directory"><button type="button" id="exploreClear" aria-label="Clear subject search" hidden>×</button></label><label class="explore-select"><span>FILTER BY FIELD</span><select id="exploreCategory"><option value="all">All fields</option></select></label><label class="explore-select"><span>SORT SUBJECTS</span><select id="exploreSort"><option value="az">A to Z</option><option value="za">Z to A</option><option value="category">By field</option></select></label></div><div class="explore-mode-row"><div class="explore-modes" role="group" aria-label="Choose browsing mode"><button class="explore-mode" data-mode="all" aria-pressed="true">All subjects</button><button class="explore-mode" data-mode="categories" aria-pressed="false">By category</button><button class="explore-mode" data-mode="alphabet" aria-pressed="false">A–Z index</button></div><div class="explore-view-switch" role="group" aria-label="Choose subject layout"><button class="explore-view" data-view="grid" aria-pressed="true">Grid</button><button class="explore-view" data-view="list" aria-pressed="false">List</button></div></div><div class="explore-results-meta"><span id="exploreResultCount" aria-live="polite">Loading subjects...</span><span id="exploreModeHint">Browse the full atlas</span></div><div id="exploreContent"></div><div class="explore-more-wrap" id="exploreMoreWrap"></div></div>';
+   section.innerHTML='<div class="explore-inner"><div class="explore-heading"><div><p class="kicker">THE OPEN KNOWLEDGE DIRECTORY</p><h2>Find your next <em>curiosity.</em></h2><p>Browse the atlas your way. Start with a field of knowledge, jump to a letter, or explore every subject in one searchable directory.</p></div><div class="explore-total"><strong id="exploreCount">—</strong><span>SUBJECTS TO EXPLORE</span></div></div><div class="explore-toolbar"><label class="explore-search"><span>⌕</span><input id="exploreQuery" type="search" placeholder="Search every subject..." autocomplete="off" aria-label="Search all subjects in the directory"><button type="button" id="exploreClear" aria-label="Clear subject search" hidden>×</button></label><label class="explore-select"><span>FILTER BY FIELD</span><select id="exploreCategory"><option value="all">All fields</option></select></label><label class="explore-select"><span>CONTENT STATUS</span><select id="exploreStatus" aria-label="Filter subjects by editorial status"><option value="all">All content</option><option value="research-enriched">Research-enriched</option><option value="review-pending">Review pending</option><option value="starter">Starter content</option></select></label><label class="explore-select"><span>SORT SUBJECTS</span><select id="exploreSort"><option value="az">A to Z</option><option value="za">Z to A</option><option value="category">By field</option></select></label></div><div class="explore-mode-row"><div class="explore-modes" role="group" aria-label="Choose browsing mode"><button class="explore-mode" data-mode="all" aria-pressed="true">All subjects</button><button class="explore-mode" data-mode="categories" aria-pressed="false">By category</button><button class="explore-mode" data-mode="alphabet" aria-pressed="false">A–Z index</button></div><div class="explore-view-switch" role="group" aria-label="Choose subject layout"><button class="explore-view" data-view="grid" aria-pressed="true">Grid</button><button class="explore-view" data-view="list" aria-pressed="false">List</button></div></div><div class="explore-results-meta"><span id="exploreResultCount" aria-live="polite">Loading subjects...</span><span id="exploreModeHint">Browse the full atlas</span></div><div id="exploreContent"></div><div class="explore-more-wrap" id="exploreMoreWrap"></div></div>';
    stories.parentNode.insertBefore(section,stories);
   }
   if(!$(".mobile-explore-dock")){
@@ -45,24 +45,29 @@
  function filtered(){
   const q=($("#exploreQuery")?.value||"").trim().toLowerCase();
   const category=$("#exploreCategory")?.value||"all";
-  let list=directorySubjects.filter(n=>(category==="all"||(n.category||"Uncategorised")===category)&&matchesQuery([n.title,n.short,n.description,n.category,n.type,n.year],q));
+  const status=$("#exploreStatus")?.value||"all";
+  let list=directorySubjects.filter(n=>(category==="all"||(n.category||"Uncategorised")===category)&&(status==="all"||(n.contentStatus||"review-pending")===status)&&matchesQuery([n.title,n.short,n.description,n.category,n.type,n.year],q));
   const sort=$("#exploreSort")?.value||"az";
   list.sort((a,b)=>sort==="za"?b.title.localeCompare(a.title):sort==="category"?(String(a.category).localeCompare(String(b.category))||a.title.localeCompare(b.title)):a.title.localeCompare(b.title));
   return list;
  }
  function card(n){
-  return '<button type="button" class="explore-subject-card" data-explore-subject="'+safe(n.id)+'"><span class="explore-card-meta">'+safe(n.category||"General")+(n.year?" · "+safe(n.year):"")+'</span><strong>'+safe(n.title)+'</strong><span class="explore-card-summary">'+safe(n.short||n.description||"Open this subject to explore its story and connections.")+'</span><span class="explore-card-open">Explore subject ↗</span></button>';
+  const status=n.contentStatus||"review-pending";
+  const label=status==="research-enriched"?"Research-enriched":status==="starter"?"Starter content":"Review pending";
+  return '<button type="button" class="explore-subject-card" data-explore-subject="'+safe(n.id)+'"><span class="explore-card-meta">'+safe(n.category||"General")+(n.year?" · "+safe(n.year):"")+'</span><span class="explore-status-tag status-'+safe(status)+'">'+label+'</span><strong>'+safe(n.title)+'</strong><span class="explore-card-summary">'+safe(n.short||n.description||"Open this subject to explore its story and connections.")+'</span><span class="explore-card-open">Explore subject ↗</span></button>';
  }
  function render(){
   const host=$("#exploreContent"),count=$("#exploreResultCount"),hint=$("#exploreModeHint"),more=$("#exploreMoreWrap");
   if(!host)return;
   const list=filtered(),q=($("#exploreQuery")?.value||"").trim();
-  count.textContent=list.length.toLocaleString()+" subjects"+(activeCategory!=="all"?" in "+activeCategory:"");
+  const statusFilter=$("#exploreStatus")?.value||"all";
+  count.textContent=list.length.toLocaleString()+" subjects"+(activeCategory!=="all"?" in "+activeCategory:"")+(statusFilter!=="all"?" · "+statusFilter.replace("-"," "):"");
   hint.textContent=q?"Search results":mode==="categories"?"Choose a field to explore":mode==="alphabet"?"Jump to a letter":"Browse the full atlas";
   more.innerHTML="";
   host.className="";
   if(mode==="categories"&&!q){
-   const cards=categories().filter(([name,items])=>(activeCategory==="all"||name===activeCategory));
+   const grouped=new Map();list.forEach(n=>{const name=n.category||"Uncategorised";grouped.set(name,(grouped.get(name)||[]).concat(n))});
+   const cards=[...grouped.entries()].filter(([name])=>(activeCategory==="all"||name===activeCategory));
    host.innerHTML='<div class="explore-category-grid">'+cards.map(([name,items])=>'<button type="button" class="explore-category-card" data-explore-category="'+safe(name)+'"><span class="explore-category-letter">'+safe(name.slice(0,1))+'</span><strong>'+safe(name)+'</strong><small>'+items.length.toLocaleString()+' SUBJECTS</small><span class="explore-category-examples">'+items.slice(0,3).map(n=>safe(n.title)).join(" · ")+'</span></button>').join("")+'</div>';
    return;
   }
@@ -104,6 +109,7 @@
   $("#exploreQuery")?.addEventListener("input",()=>{limit=48;const clear=$("#exploreClear");if(clear)clear.hidden=!$("#exploreQuery").value;render()});
   $("#exploreClear")?.addEventListener("click",()=>{const input=$("#exploreQuery");if(input){input.value="";input.focus()}$("#exploreClear").hidden=true;limit=48;render()});
   select?.addEventListener("change",()=>{activeCategory=select.value;limit=48;render()});
+  $("#exploreStatus")?.addEventListener("change",()=>{limit=48;render()});
   $("#exploreSort")?.addEventListener("change",()=>{limit=48;render()});
   document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>{if(b.dataset.mode==="all"){activeCategory="all";if(select)select.value="all"}setMode(b.dataset.mode)}));
   document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>{view=b.dataset.view;document.querySelectorAll("[data-view]").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.view===view)));render()}));
