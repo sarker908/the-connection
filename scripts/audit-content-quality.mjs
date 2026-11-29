@@ -28,7 +28,7 @@ const categoryRows = Object.entries(by(nodes, (node) => node.category))
     return { category, count, starter: members.filter((node) => node.contentStatus === "starter").length };
   })
   .sort((a, b) => b.starter - a.starter || b.count - a.count);
-const genericDescriptions = nodes.filter((node) => node.contentStatus === "starter" && /introduces one part of .+?, a specialist area within .+?\\./i.test(node.description || "")).length;
+const genericDescriptions = nodes.filter((node) => node.contentStatus === "starter" && /introduces one part of .+?, a specialist area within .+?\./i.test(node.description || "")).length;
 const wikiSearchLinks = nodes.filter((node) => /wikipedia\.org\/w\/index\.php\?search=/i.test(node.wiki || "")).length;
 const missingFields = nodes.filter((node) => !node.id || !node.title || !node.category || !node.short || !node.description || !node.wiki).length;
 const duplicateIds = nodes.length - unique(nodes.map((node) => node.id));
