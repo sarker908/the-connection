@@ -2441,9 +2441,9 @@
     },
     {
       "id": "b21-src-003",
-      "title": "Astrophysics research and resources",
+      "title": "Stellar spectra and stars",
       "publisher": "NASA",
-      "url": "https://science.nasa.gov/astrophysics/",
+      "url": "https://science.nasa.gov/universe/stars/",
       "roles": [
         "background",
         "primary"
@@ -2553,9 +2553,9 @@
     },
     {
       "id": "b21-src-010",
-      "title": "Developmental Mechanisms",
-      "publisher": "UNSW Embryology",
-      "url": "https://embryology.med.unsw.edu.au/embryology/index.php/Developmental_Mechanisms",
+      "title": "Animal development",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/animal-development",
       "roles": [
         "background",
         "primary"
@@ -2565,7 +2565,7 @@
         "zoologyanimaldevelopmentmethods",
         "zoologyanimaldevelopmentapplications"
       ],
-      "sourceClass": "academic"
+      "sourceClass": "reference"
     },
     {
       "id": "b21-src-011",
@@ -2601,9 +2601,9 @@
     },
     {
       "id": "b21-src-013",
-      "title": "Experimental Psychology",
-      "publisher": "American Psychological Association",
-      "url": "https://www.apa.org/education-career/guide/subfields/experimental",
+      "title": "Psychophysics",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/psychophysics",
       "roles": [
         "background",
         "primary"
@@ -2613,7 +2613,7 @@
         "psychologypsychophysicsmethods",
         "psychologypsychophysicsapplications"
       ],
-      "sourceClass": "institutional"
+      "sourceClass": "reference"
     },
     {
       "id": "b21-src-014",
@@ -2729,9 +2729,9 @@
     },
     {
       "id": "b21-src-021",
-      "title": "Astrophysics",
+      "title": "Galaxies and stellar systems",
       "publisher": "NASA",
-      "url": "https://science.nasa.gov/astrophysics/",
+      "url": "https://science.nasa.gov/universe/galaxies/",
       "roles": [
         "background",
         "primary"
@@ -2761,9 +2761,9 @@
     },
     {
       "id": "b21-src-023",
-      "title": "Phase Diagrams and Computational Thermodynamics",
+      "title": "Materials science and engineering",
       "publisher": "NIST",
-      "url": "https://www.metallurgy.nist.gov/phase/",
+      "url": "https://www.nist.gov/mml/materials-science-and-engineering-division",
       "roles": [
         "background",
         "primary"
@@ -2777,9 +2777,9 @@
     },
     {
       "id": "b21-src-024",
-      "title": "Developmental biology resources",
-      "publisher": "UNSW Embryology",
-      "url": "https://embryology.med.unsw.edu.au/embryology/index.php/Developmental_Mechanisms",
+      "title": "Evolutionary developmental biology resources",
+      "publisher": "Nature Education",
+      "url": "https://www.nature.com/scitable/",
       "roles": [
         "background",
         "primary"
@@ -2809,9 +2809,9 @@
     },
     {
       "id": "b21-src-026",
-      "title": "Bacterial Pathogenesis",
-      "publisher": "NCBI Bookshelf",
-      "url": "https://www.ncbi.nlm.nih.gov/books/",
+      "title": "Bacterial pathogenesis and infectious disease",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/infection-control/hcp/index.html",
       "roles": [
         "background",
         "primary"
@@ -2825,9 +2825,9 @@
     },
     {
       "id": "b21-src-027",
-      "title": "Plant biology resources",
-      "publisher": "NCBI Bookshelf",
-      "url": "https://www.ncbi.nlm.nih.gov/books/",
+      "title": "Plant molecular biology resources",
+      "publisher": "Plant Cell",
+      "url": "https://academic.oup.com/plcell",
       "roles": [
         "background",
         "primary"
@@ -2837,7 +2837,7 @@
         "botanyplantmolecularbiologymethods",
         "botanyplantmolecularbiologyapplications"
       ],
-      "sourceClass": "institutional"
+      "sourceClass": "academic"
     },
     {
       "id": "b21-src-028",
