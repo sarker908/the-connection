@@ -233,3 +233,21 @@ The 20 collections with the largest starter-content counts each currently contai
 
 Batch 020 should select one high-value collection with 10 starter subjects and research all ten as a coherent group. Before writing, inspect the exact subject scope and existing relationships, then publish the selected subject list. For every subject, target two independent, topic-specific sources where practical, add claim-level provenance, rewrite the explanation in original language, and record limitations or contested interpretations. Keep all claims pending independent review until a separate review is performed.
 
+### Batch 020: Public Health research remediation
+
+**Completed:** 30 November 2026
+
+Ten existing starter subjects were upgraded across four connected areas:
+
+- Health promotion: foundations, methods and applications (3)
+- Health communication: foundations, methods and applications (3)
+- Environmental epidemiology: foundations, methods and applications (3)
+- Injury epidemiology: foundations (1)
+
+The batch adds ten institutional source records from WHO, CDC/ATSDR and the US EPA, and twenty claim-level records linked to those references. Each subject now has an original explanatory description, five key terms and two questions for further exploration. The writing distinguishes individual behaviour change from structural determinants, risk communication from general health communication, exposure from disease, and injury surveillance from prevention.
+
+**Editorial limitation:** this is an initial institutional-source pass, not a completed systematic literature review. Each subject currently has one principal source record; a second independent academic source should be added where practical during the next pass. All twenty claims remain pending independent editorial review. No claim or subject has been marked verified.
+
+### Next research priority
+
+Continue with another ten-subject starter collection. Prefer clusters where a coherent set of primary and institutional sources can be gathered, and add at least two independent sources per subject where practical. Run both the atlas validator and editorial quality audit after every batch. Structural validation is not a substitute for factual or expert review.
