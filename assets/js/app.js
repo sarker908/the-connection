@@ -60,21 +60,37 @@ async function getMedia(n){
   try{
    const summaryUrl="https://en.wikipedia.org/api/rest_v1/page/summary/"+encodeURIComponent(title);
    const response=await fetch(summaryUrl);
+   if(response.ok)summary=await response.json();
+  }catch(error){}
+  // Prefer Wikimedia Commons files, which are published under free licences.
+  try{
+   const commonsUrl="https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch="+encodeURIComponent(title)+"&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=1200&format=json&origin=*";
+   const response=await fetch(commonsUrl);
    if(response.ok){
-    summary=await response.json();
-    const image=summary.thumbnail?.source||summary.originalimage?.source||null;
-    if(image)return{image,extract:summary.extract||null,source:summary.content_urls?.desktop?.page||n.wiki||null};
+    const data=await response.json();
+    const pages=Object.values(data.query?.pages||{});
+    const allowed=pages.map(page=>{
+     const info=page.imageinfo?.[0],meta=info?.extmetadata||{};
+     const license=(meta.LicenseShortName?.value||meta.UsageTerms?.value||"").replace(/<[^>]*>/g,"").trim();
+     const isFree=/public domain|CC0|CC BY(?:-SA)?(?:\s|$)|Creative Commons Attribution/i.test(license);
+     return isFree&&info?.thumburl?{image:info.thumburl,source:info.descriptionurl||"https://commons.wikimedia.org/wiki/"+encodeURIComponent(page.title.replace(/ /g,"_")),license,artist:(meta.Artist?.value||"").replace(/<[^>]*>/g,"").trim()}:null;
+    }).filter(Boolean);
+    const normalized=title.toLowerCase().replace(/[_-]/g," ").trim();
+    const best=allowed.find(item=>decodeURIComponent(item.source.split("/wiki/").pop()||"").toLowerCase().includes(normalized.replace(/ /g,"_")))||allowed[0];
+    if(best)return{...best,extract:summary?.extract||null};
    }
   }catch(error){}
+  // Fallback to the article image if Commons has no suitable free match.
+  const image=summary?.thumbnail?.source||summary?.originalimage?.source||null;
+  if(image)return{image,extract:summary?.extract||null,source:summary?.content_urls?.desktop?.page||n.wiki||null,license:"Article image; licence varies"};
   try{
    const searchUrl="https://en.wikipedia.org/w/rest.php/v1/search/page?q="+encodeURIComponent(title)+"&limit=5";
    const response=await fetch(searchUrl);
    if(response.ok){
-    const data=await response.json();
-    const pages=data.pages||[];
+    const data=await response.json(),pages=data.pages||[];
     const normalized=title.toLowerCase().replace(/[_-]/g," ").trim();
     const best=pages.find(page=>page.title?.toLowerCase()===normalized&&page.thumbnail?.url)||pages.find(page=>page.thumbnail?.url);
-    if(best?.thumbnail?.url)return{image:best.thumbnail.url.startsWith("//")?"https:"+best.thumbnail.url:best.thumbnail.url,extract:summary?.extract||null,source:summary?.content_urls?.desktop?.page||"https://en.wikipedia.org/wiki/"+encodeURIComponent((best.key||best.title).replace(/ /g,"_"))};
+    if(best?.thumbnail?.url)return{image:best.thumbnail.url.startsWith("//")?"https:"+best.thumbnail.url:best.thumbnail.url,extract:summary?.extract||null,source:summary?.content_urls?.desktop?.page||"https://en.wikipedia.org/wiki/"+encodeURIComponent((best.key||best.title).replace(/ /g,"_")),license:"Article image; licence varies"};
    }
   }catch(error){}
   return summary?{image:null,extract:summary.extract||null,source:summary.content_urls?.desktop?.page||n.wiki||null}:null;
