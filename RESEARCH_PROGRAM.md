@@ -186,3 +186,50 @@ Each subject was rewritten in original language and linked to two distinct refer
 **Editorial status:** research-enriched, not expert-reviewed. Claims remain editorial-review-pending. References support traceability and further reading, not proof that every sentence has been independently verified. The interface already displays claim-level references in the subject reader; live visual verification remains a separate deployment check.
 
 **Next milestone:** Batch 004 should broaden coverage into world religions and philosophies, literature and arts, political institutions, economic systems, and the history of scientific ideas. Prioritize entries with meaningful existing relationships, not template-like placeholder subjects. Run a structural and editorial audit before adding further volume.
+
+## Research and editorial quality update: 30 November 2026
+
+### Batch 015 evidence and content remediation
+
+**Completed:** 30 November 2026
+
+The six place-specific subjects in Batch 015 received a second evidence and writing pass:
+
+- Floating garden agriculture in Bangladesh
+- Andean agricultural knowledge systems
+- Chinampa agriculture in Mexico
+- Amazonian chakra agroforestry
+- African pastoralist climate knowledge
+- Indigenous forest stewardship
+
+Six additional references were added: five peer-reviewed research articles and one IPBES institutional knowledge resource. These supplement, rather than replace, the FAO and UNESCO documentation already in the batch. The 12 existing claim records now include the additional sources that directly support their scope. All six descriptions were revised to distinguish broad regional framing from specific case-study evidence, avoid overgeneralization, and state important local conditions and limitations.
+
+**Status:** six subjects received an editorial research pass; all remain research-enriched and pending independent review. No subject was marked reviewed. The six new sources are recorded in the batch source register, not as a claim that every sentence has been independently verified.
+
+### Current content-quality snapshot
+
+The automated audit on 30 November 2026 reported:
+
+| Measure | Current count |
+| --- | ---: |
+| Subjects | 2,866 |
+| Collections | 565 |
+| Relationships | 1,817 |
+| Source records | 2,687 |
+| Claim-level records | 415 |
+| Starter subjects | 1,692 |
+| Review-pending subjects | 958 |
+| Research-enriched subjects | 216 |
+| Generic starter descriptions | 1,227 |
+| Wikipedia search-only subject links | 490 |
+| Academic source records | 119 |
+| Institutional source records | 263 |
+
+Structural checks found no missing required subject fields, duplicate subject IDs, duplicate source URLs or broken claim references. These checks confirm data integrity, not the factual correctness of all content.
+
+The 20 collections with the largest starter-content counts each currently contain 10 of 10 starter subjects. Priority should be given to complete, high-utility collections rather than enriching isolated entries at random.
+
+### Next milestone
+
+Batch 020 should select one high-value collection with 10 starter subjects and research all ten as a coherent group. Before writing, inspect the exact subject scope and existing relationships, then publish the selected subject list. For every subject, target two independent, topic-specific sources where practical, add claim-level provenance, rewrite the explanation in original language, and record limitations or contested interpretations. Keep all claims pending independent review until a separate review is performed.
+
