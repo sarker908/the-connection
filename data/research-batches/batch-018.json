@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "batch": "batch-018",
+  "updated": "2026-11-29",
+  "editorialNote": "Research remediation of the three existing Human-Computer Interaction starter subjects. Replaces broad Computer Science placeholders with HCI-specific explanations and links to professional, standards, government and accessibility references. Claims remain pending independent editorial review.",
+  "method": "Use ACM SIGCHI to establish the field's scope, ISO 9241-210 for the human-centred design lifecycle, NIST for practical design and research methods, and W3C WCAG 2.2 for web accessibility requirements. Distinguish usability evaluation from accessibility conformance and avoid implying that one method or checklist guarantees a successful user experience.",
+  "updates": [
+    {
+      "id": "computersciencehumancomputerinteractionfoundations",
+      "title": "Foundations of Human-Computer Interaction",
+      "category": "Computer Science: Human Computer Interaction",
+      "type": "Interdisciplinary field",
+      "icon": "🧑‍💻",
+      "short": "The study and practice of designing, building and evaluating interactive systems around human needs and behaviour.",
+      "description": "Human-computer interaction (HCI) is the interdisciplinary study and practice of designing, implementing, using and evaluating interactive computing systems. It brings together computer science, psychology, design, ergonomics, information science and related fields to understand how people interact with technology. HCI examines more than the appearance of an interface: it considers users, their goals and tasks, the environments in which systems are used, and the social and organisational context around them. Human-centred design treats this understanding as an ongoing part of development. Teams investigate the context of use, specify user requirements, create design solutions and evaluate those solutions iteratively. Usability, accessibility, usefulness, safety, user experience and error recovery are related concerns, but they are not interchangeable measures. A system can be technically functional while remaining difficult to learn, inefficient, inaccessible or poorly suited to the people expected to use it.",
+      "wiki": "https://sigchi.org/about/",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-018"
+    },
+    {
+      "id": "computersciencehumancomputerinteractionmethods",
+      "title": "Methods in Human-Computer Interaction",
+      "category": "Computer Science: Human Computer Interaction",
+      "type": "Research and evaluation methods",
+      "icon": "🔬",
+      "short": "How HCI researchers learn about users, study interaction, prototype ideas and evaluate designs.",
+      "description": "HCI uses complementary methods to understand people and evaluate interactive systems. Qualitative approaches such as interviews, contextual inquiry and observation can reveal goals, work practices, barriers and the language people use to describe a task. Quantitative approaches such as structured surveys, controlled comparisons, task completion measures and interaction logs can help describe patterns across participants or conditions. Researchers also use task analysis, card sorting, journey mapping and comparative analysis to understand workflows and information structures. Design methods include sketches, wireframes and interactive prototypes, which make ideas concrete before a system is fully built. Evaluation methods include usability testing with representative tasks, cognitive walkthroughs, heuristic inspection and accessibility checks. Method choice depends on the research question, the users, the context, available resources and ethical considerations. Findings should be interpreted with attention to sampling, measurement limits and the difference between observing a problem and proving its cause.",
+      "wiki": "https://www.nist.gov/itl/iad/human-centered-technologies/methodology",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-018"
+    },
+    {
+      "id": "computersciencehumancomputerinteractionapplications",
+      "title": "Applications of Human-Computer Interaction",
+      "category": "Computer Science: Human Computer Interaction",
+      "type": "Applied design discipline",
+      "icon": "📱",
+      "short": "Applying human-centred principles to websites, software, devices and services used in everyday life.",
+      "description": "HCI principles shape the design and evaluation of websites, mobile applications, workplace software, public information services, interactive devices and complex control systems. In each setting, designers need to understand who will use the system, what they are trying to accomplish, the conditions in which they work and the consequences of errors. Human-centred design can improve the fit between system functions and real tasks, while iterative prototyping and evaluation help reveal problems before and after release. Accessibility is a core concern in digital applications: the W3C Web Content Accessibility Guidelines (WCAG) provide testable success criteria organised around perceivable, operable, understandable and robust content. Meeting a technical accessibility criterion is important, but it does not replace research with users or guarantee that a product is useful in every context. HCI therefore connects interface design with service design, software engineering, accessibility, human factors and ongoing evaluation across a system's life cycle.",
+      "wiki": "https://www.iso.org/standard/77520.html",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-018"
+    }
+  ],
+  "sources": [
+    {
+      "id": "b18-src-001",
+      "title": "About SIGCHI",
+      "publisher": "ACM Special Interest Group on Computer-Human Interaction",
+      "url": "https://sigchi.org/about/",
+      "roles": [
+        "Professional definition and interdisciplinary scope of HCI"
+      ],
+      "topicIds": [
+        "computersciencehumancomputerinteractionfoundations"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b18-src-002",
+      "title": "ISO 9241-210:2019: Ergonomics of human-system interaction — Human-centred design for interactive systems",
+      "publisher": "International Organization for Standardization",
+      "url": "https://www.iso.org/standard/77520.html",
+      "roles": [
+        "Human-centred design principles and lifecycle activities"
+      ],
+      "topicIds": [
+        "computersciencehumancomputerinteractionfoundations",
+        "computersciencehumancomputerinteractionapplications"
+      ],
+      "sourceClass": "reference"
+    },
+    {
+      "id": "b18-src-003",
+      "title": "Human Centered Design",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/itl/iad/human-centered-technologies/human-factors-human-centered-design",
+      "roles": [
+        "Context of use, user requirements, iterative design and evaluation"
+      ],
+      "topicIds": [
+        "computersciencehumancomputerinteractionfoundations",
+        "computersciencehumancomputerinteractionapplications"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b18-src-004",
+      "title": "Research Methods",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/itl/iad/human-centered-technologies/methodology",
+      "roles": [
+        "Qualitative and quantitative research methods and practical HCI techniques"
+      ],
+      "topicIds": [
+        "computersciencehumancomputerinteractionmethods"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b18-src-005",
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "publisher": "World Wide Web Consortium",
+      "url": "https://www.w3.org/TR/wcag/",
+      "roles": [
+        "Web accessibility principles and testable success criteria"
+      ],
+      "topicIds": [
+        "computersciencehumancomputerinteractionapplications"
+      ],
+      "sourceClass": "institutional"
+    }
+  ],
+  "claims": [
+    {
+      "id": "b18-clm-001",
+      "subjectId": "computersciencehumancomputerinteractionfoundations",
+      "claim": "HCI studies and practices the design, implementation, use and evaluation of interactive computing systems, drawing on multiple disciplines.",
+      "sourceIds": [
+        "b18-src-001"
+      ],
+      "claimType": "definition-or-scope",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b18-clm-002",
+      "subjectId": "computersciencehumancomputerinteractionfoundations",
+      "claim": "Human-centred design includes understanding context of use, specifying user requirements, producing design solutions and evaluating those solutions.",
+      "sourceIds": [
+        "b18-src-002",
+        "b18-src-003"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b18-clm-003",
+      "subjectId": "computersciencehumancomputerinteractionmethods",
+      "claim": "HCI research uses complementary qualitative and quantitative methods to investigate user needs, behaviour and interaction.",
+      "sourceIds": [
+        "b18-src-004"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b18-clm-004",
+      "subjectId": "computersciencehumancomputerinteractionmethods",
+      "claim": "Methods such as contextual inquiry, task analysis, prototyping, usability testing and heuristic evaluation support different stages of human-centred design.",
+      "sourceIds": [
+        "b18-src-003",
+        "b18-src-004"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b18-clm-005",
+      "subjectId": "computersciencehumancomputerinteractionapplications",
+      "claim": "ISO 9241-210 provides requirements and recommendations for human-centred design principles and activities throughout the life cycle of interactive systems.",
+      "sourceIds": [
+        "b18-src-002"
+      ],
+      "claimType": "standards-or-guidance",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b18-clm-006",
+      "subjectId": "computersciencehumancomputerinteractionapplications",
+      "claim": "WCAG 2.2 organizes web accessibility guidance around four principles: perceivable, operable, understandable and robust.",
+      "sourceIds": [
+        "b18-src-005"
+      ],
+      "claimType": "standards-or-guidance",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    }
+  ]
+}
