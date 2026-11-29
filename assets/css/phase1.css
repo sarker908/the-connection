@@ -371,3 +371,15 @@ body.atlas-menu-open{overflow:hidden}
 .reader-questions li{padding:7px 0 7px 4px;font:13px/1.7 var(--sans)}
 .reader-questions li::marker{color:var(--red);font-family:var(--mono);font-size:10px}
 @media(max-width:650px){.reader-learning-section{margin:20px -10px 0;padding:20px 13px 22px}.reader-key-terms{grid-template-columns:1fr}.reader-key-term{padding:12px 0}.reader-key-term dd{font-size:13px}.reader-questions li{font-size:13px}}
+
+
+/* Field identity system: shared neutral canvas with distinct discipline accents */
+[data-field-theme]{--field-tint:#EDEDE7;--field-accent:#687568;--field-strong:#485449}
+.collection-tile[data-field-theme],.collection-subject[data-field-theme],.personalized-card[data-field-theme],.story-card[data-field-theme]{border-color:var(--field-accent)}
+.collection-tile[data-field-theme] .collection-tile-number,.collection-tile[data-field-theme] .collection-tile-arrow,.collection-subject[data-field-theme] .collection-subject-meta,.collection-subject[data-field-theme] .collection-subject-link,.personalized-card[data-field-theme] .personalized-card-index,.story-card[data-field-theme] .story-meta span:first-child{color:var(--field-accent)}
+.collection-tile[data-field-theme] .collection-tile-copy{background:linear-gradient(135deg,var(--field-tint),#fbf9f3 78%)}
+.collection-tile[data-field-theme]:hover,.collection-tile[data-field-theme].active,.collection-subject[data-field-theme]:hover,.personalized-card[data-field-theme]:hover{border-color:var(--field-strong);background:var(--field-tint)}
+.story-card[data-field-theme] .story-meta span:first-child{background:var(--field-tint);padding:4px 7px}
+.reader[data-field-theme] .reader-eyebrow>span:first-child,.reader[data-field-theme] .reader-breadcrumb-category,.reader[data-field-theme] .reader-section-label{color:var(--field-accent)}
+.reader[data-field-theme] .reader-image-wrap{border-bottom:3px solid var(--field-accent)}
+.reader[data-field-theme] .reader-fact-card,.reader[data-field-theme] .reader-collection-card{background:var(--field-tint);border-color:var(--field-accent)}
