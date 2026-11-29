@@ -112,3 +112,6 @@
 .explore-subject-card{align-items:flex-start}
 @media(max-width:900px){.explore-toolbar{grid-template-columns:1fr 1fr}.explore-search{grid-column:1/-1}}
 @media(max-width:560px){.explore-toolbar{grid-template-columns:1fr}.explore-search{grid-column:auto}}
+
+.explore-quality-note{max-width:880px;margin:0 0 22px;padding:12px 15px;border-left:2px solid #b6a58a;background:rgba(236,231,220,.55);color:#716b60;font:11px/1.65 var(--sans)}
+.explore-quality-note strong{color:#3f3b34;font-weight:600}
