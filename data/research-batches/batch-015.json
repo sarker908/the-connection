@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "batch": "batch-015",
-  "updated": "2026-11-29",
-  "editorialNote": "Global knowledge coverage: six regionally grounded subjects document specific agricultural, ecological and climate-knowledge practices in Bangladesh, the Andes, Mexico, Ecuador and African pastoralist communities, alongside a global framing of Indigenous forest stewardship. Subjects are not treated as interchangeable or timeless traditions. All claims remain pending independent editorial review.",
+  "updated": "2026-11-30",
+  "editorialNote": "Global knowledge coverage: six regionally grounded subjects document specific agricultural, ecological and climate-knowledge practices in Bangladesh, the Andes, Mexico, Ecuador and African pastoralist communities, alongside a global framing of Indigenous forest stewardship. Subjects are not treated as interchangeable or timeless traditions. All claims remain pending independent editorial review. Editorial quality pass (2026-11-30): added six independent academic or assessment references, expanded claim-to-source traceability, and revised all six descriptions to distinguish broad regional framing from specific case-study evidence. Claims remain pending independent editorial review.",
   "method": "Prioritize regionally grounded institutional documentation and community-specific context. Avoid generalizing across peoples or regions, romanticizing tradition, or treating Indigenous knowledge as a substitute for scientific methods. Respect consent, rights and knowledge ownership.",
   "nodes": [
     {
@@ -12,7 +12,7 @@
       "type": "Traditional agricultural systems",
       "icon": "🌱",
       "short": "A wetland farming system in southern Bangladesh that grows crops on buoyant beds made from aquatic plants and other vegetation.",
-      "description": "In parts of south and south-western Bangladesh, farmers in waterlogged and seasonally submerged landscapes construct floating beds from water hyacinth and other plant residues. The beds support vegetable and seedling production when ordinary fields remain underwater. The practice depends on locally available biomass, seasonal water conditions, repeated bed preparation and community knowledge passed between generations. It is a place-specific adaptation, not a universal solution: labour, suitable biomass, changing flood patterns, access to markets and water quality all affect its viability.",
+      "description": "In parts of south and south-western Bangladesh, especially the wetland districts of Pirojpur, Barisal and Gopalganj, farmers construct buoyant beds from water hyacinth and other plant residues to raise vegetables and seedlings when fields remain submerged. The system combines local biomass, seasonal water management and repeated bed preparation with knowledge passed between farming households. Field research in Gopalganj has examined its labour requirements, yields and farm economics, showing why its benefits should be assessed in a specific district rather than assumed to be identical across the delta. Its viability depends on water conditions, labour, access to biomass, markets and local farming choices.",
       "wiki": "https://en.wikipedia.org/w/index.php?search=Floating+garden+agriculture+Bangladesh",
       "contentStatus": "research-enriched",
       "researchBatch": "batch-015"
@@ -24,7 +24,7 @@
       "type": "Traditional agricultural systems",
       "icon": "🏔️",
       "short": "Terraces, raised fields, local irrigation and crop diversity developed by Andean communities across steep and varied mountain environments.",
-      "description": "Across parts of the Andes, Indigenous and local farming communities have developed agricultural systems that respond to steep slopes, altitude differences, variable rainfall and diverse microclimates. Practices documented by FAO include terraces, ridge fields, local irrigation, crop and livestock combinations, and the cultivation of potatoes, quinoa and other locally adapted crops across elevation zones. These systems embody accumulated environmental knowledge, but they are not identical across the Andes and should not be treated as a single timeless tradition. Their continuity depends on land access, water, labour, markets and the transmission of knowledge between generations.",
+      "description": "Across the Andes, agricultural systems vary by altitude, watershed and community. Documented practices include terraces, raised or ridge fields, local irrigation, and the cultivation of crops and livestock across different ecological zones. FAO's Peru case describes a long history of adaptation to steep terrain and marked elevation differences. Archaeological and soil research in the Laramate region of southern Peru adds a more specific picture: terrace soils record changing land use and cultivation histories, rather than one uniform or permanently sustainable system. These landscapes depend on local maintenance, water, labour, land access and community knowledge.",
       "wiki": "https://en.wikipedia.org/w/index.php?search=Andean+agriculture",
       "contentStatus": "research-enriched",
       "researchBatch": "batch-015"
@@ -36,7 +36,7 @@
       "type": "Traditional agricultural systems",
       "icon": "🛶",
       "short": "A lake-based farming landscape of raised plots, canals and managed vegetation associated especially with Xochimilco in Mexico City.",
-      "description": "Chinampas are constructed agricultural plots within wetland and lake environments, especially associated with the Xochimilco area of Mexico City. Canals, cultivated plots and rows of native ahuejote willows form an interconnected landscape that supports intensive crop production and aquatic habitats. Farmers have adapted planting and water-management practices over long periods, while the system has also changed in response to urban growth, markets and environmental pressures. Chinampas are not simply floating gardens: the cultivated plots are built-up land within a managed wetland network. Their future depends on water quality, canal maintenance, land-use protection and the livelihoods of local producers.",
+      "description": "Chinampas are raised agricultural plots within a managed lake and wetland landscape, especially associated with Xochimilco in Mexico City. Built-up plots are interwoven with canals, aquatic habitats and rows of ahuejote willows; they are not simply floating rafts. FAO documents their construction and agricultural heritage, while research in Xochimilco examines how agroecological production, wetland restoration, food quality and local livelihoods interact. The system is under pressure from urbanisation and water-quality change, so its future depends on canal and wetland care, land-use protection and the continued role of local chinamperos.",
       "wiki": "https://en.wikipedia.org/w/index.php?search=Chinampa",
       "contentStatus": "research-enriched",
       "researchBatch": "batch-015"
@@ -48,7 +48,7 @@
       "type": "Traditional ecological systems",
       "icon": "🌳",
       "short": "A Kichwa and Kijus community-managed agroforestry system in Ecuador's Napo province combining food crops, trees and forest knowledge.",
-      "description": "In Ecuador's Napo province, Amazonian chakra is a family- and community-managed agroforestry system associated with Kichwa and Kijus communities. Farms combine staple crops such as cassava and plantain with fruit, timber, medicinal and other useful plants, often arranged in multiple vegetation layers. The system includes locally specific knowledge of soils, forest succession, crop combinations, seed conservation and seasonal management. It is a living and changing practice rather than a fixed historical design; farmers also incorporate newer crops and market activities. Its ecological and livelihood outcomes depend on community land rights, forest conditions, markets and continued control over management decisions.",
+      "description": "In Ecuador's Napo province, chakra (also written chacra) is a family- and community-managed agroforestry system associated with Kichwa and Kijus communities. It can combine staple crops such as cassava and plantain with fruit, timber, medicinal and other useful plants. FAO documents the system's recognition as a Globally Important Agricultural Heritage System, while field research among Kichwa households shows that trees and palms are actively managed for practical uses such as food and construction. Practices vary between households and communities; ecological benefits should be investigated rather than assumed to follow automatically from the label 'traditional'. Land rights, markets and community control shape its future.",
       "wiki": "https://en.wikipedia.org/w/index.php?search=Amazonian+chakra+agroforestry",
       "contentStatus": "research-enriched",
       "researchBatch": "batch-015"
@@ -60,7 +60,7 @@
       "type": "Knowledge systems and practices",
       "icon": "🌦️",
       "short": "Place-based weather, pasture and water observations used by pastoralist communities to make decisions about mobility and livestock.",
-      "description": "Pastoralist communities in several African countries draw on detailed observation of seasonal conditions, wind, clouds, vegetation, water availability and animal behaviour to guide decisions about grazing and mobility. UNESCO's research with Indigenous researchers and pastoralist knowledge holders in Burkina Faso, Chad, Ethiopia, Kenya, Tanzania and Uganda documents how these indicators are interpreted in particular places and social contexts. Such knowledge is dynamic and can complement meteorological services, but it should not be generalized across communities or treated as a substitute for every scientific forecast. Documentation and research must respect community rights, consent, ownership and the role of knowledge holders.",
+      "description": "Pastoralist communities across Africa use locally developed observations of weather, vegetation, water, wind and animal behaviour to guide decisions about grazing and mobility. UNESCO's multi-country programme documents dialogue between pastoralist knowledge holders and climate researchers, while a peer-reviewed study of Afar pastoralists in north-eastern Ethiopia examines specific forecasting indicators and their role in responding to weather variability. These examples should not be treated as one shared African system: indicators and interpretations are grounded in particular environments, languages and livelihoods. Such knowledge can complement formal forecasts, and documentation should protect community rights and the authority of knowledge holders.",
       "wiki": "https://en.wikipedia.org/w/index.php?search=Indigenous+knowledge+African+pastoralism+climate",
       "contentStatus": "research-enriched",
       "researchBatch": "batch-015"
@@ -72,7 +72,7 @@
       "type": "Traditional ecological systems",
       "icon": "🌿",
       "short": "Diverse Indigenous governance and management practices that shape forests through long-standing relationships with lands and ecosystems.",
-      "description": "Indigenous Peoples and local communities have diverse relationships with forests that include customary governance, stewardship, food and material use, cultural responsibilities and locally developed management practices. FAO describes how traditional forest-related knowledge and community governance contribute to forest biodiversity and responses to deforestation and climate change. These practices differ substantially by people, place and legal context; they should not be reduced to a single model of conservation or assumed to be automatically free of external pressures. Secure rights, meaningful participation and respect for knowledge holders are central to understanding forest stewardship and its outcomes.",
+      "description": "Indigenous Peoples and local communities have diverse relationships with forests, including customary governance, stewardship, food and material use, cultural responsibilities and locally developed management practices. FAO describes the importance of traditional forest-related knowledge and secure customary tenure, while IPBES assessments recognise that Indigenous and local governance systems can contribute to biodiversity and reducing habitat loss in many contexts. These findings do not imply that all communities manage forests in the same way or that every practice produces identical outcomes. Understanding forest stewardship requires attention to specific peoples, territories, rights, consent and local ecological conditions.",
       "wiki": "https://en.wikipedia.org/w/index.php?search=Indigenous+forest+stewardship",
       "contentStatus": "research-enriched",
       "researchBatch": "batch-015"
@@ -234,6 +234,84 @@
         "atlas_global_knowledge_indigenous_forest_stewardship"
       ],
       "sourceClass": "institutional"
+    },
+    {
+      "id": "b15-src-013",
+      "title": "Floating gardening in Bangladesh: a sustainable income generating activity in wetland areas",
+      "publisher": "International Journal of Agricultural Research, Innovation and Technology",
+      "url": "https://doi.org/10.3329/ijarit.v10i1.48098",
+      "roles": [
+        "Peer-reviewed field study; evidence on production, labour and farm economics"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_bangladesh_floating_gardens"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b15-src-014",
+      "title": "The impact of agriculture on tropical mountain soils in the western Peruvian Andes: a pedo-geoarchaeological study of terrace agricultural systems in the Laramate region",
+      "publisher": "SOIL (European Geosciences Union)",
+      "url": "https://doi.org/10.5194/soil-10-727-2024",
+      "roles": [
+        "Peer-reviewed open-access research on pre-Hispanic terrace soils and land-use history"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_andean_agriculture"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b15-src-015",
+      "title": "Integrating Agroecological Food Production, Ecological Restoration, Peasants’ Wellbeing, and Agri-Food Biocultural Heritage in Xochimilco, Mexico City",
+      "publisher": "Sustainability",
+      "url": "https://doi.org/10.3390/su14159641",
+      "roles": [
+        "Peer-reviewed research on chinampa agroecology, wetland restoration and local livelihoods"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_chinampa_agriculture"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b15-src-016",
+      "title": "Management of trees and palms in swidden fallows by the Kichwa people in the Ecuadorian Amazon",
+      "publisher": "Environmental Development",
+      "url": "https://doi.org/10.1016/j.envdev.2023.100855",
+      "roles": [
+        "Peer-reviewed field research on tree and palm management in Kichwa chakras"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_amazonian_chakra"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b15-src-017",
+      "title": "Indigenous weather and climate forecasting knowledge among Afar pastoralists of north eastern Ethiopia: Role in adaptation to weather and climate variability",
+      "publisher": "Pastoralism: Research, Policy and Practice",
+      "url": "https://doi.org/10.1186/s13570-019-0143-y",
+      "roles": [
+        "Peer-reviewed case study of weather and climate knowledge among Afar pastoralists"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_african_pastoralist_climate_knowledge"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b15-src-018",
+      "title": "Indigenous and local knowledge in IPBES",
+      "publisher": "Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services",
+      "url": "https://www.ipbes.net/indigenous-local-knowledge",
+      "roles": [
+        "Intergovernmental assessment context for Indigenous and local knowledge, biodiversity and governance"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_indigenous_forest_stewardship"
+      ],
+      "sourceClass": "institutional"
     }
   ],
   "claims": [
@@ -243,7 +321,8 @@
       "claim": "Floating garden farming in parts of southern Bangladesh uses buoyant beds made from aquatic vegetation and plant residues to grow crops in waterlogged or submerged conditions.",
       "sourceIds": [
         "b15-src-001",
-        "b15-src-002"
+        "b15-src-002",
+        "b15-src-013"
       ],
       "claimType": "historical-or-contextual",
       "reviewStatus": "editorial-review-pending",
@@ -255,7 +334,8 @@
       "claim": "The practice is geographically specific and depends on local biomass, seasonal water conditions, farmer knowledge and labour.",
       "sourceIds": [
         "b15-src-001",
-        "b15-src-002"
+        "b15-src-002",
+        "b15-src-013"
       ],
       "claimType": "historical-or-contextual",
       "reviewStatus": "editorial-review-pending",
@@ -267,7 +347,8 @@
       "claim": "Documented Andean agricultural practices include terraces, ridge fields, local irrigation and crops cultivated across different altitude zones.",
       "sourceIds": [
         "b15-src-003",
-        "b15-src-004"
+        "b15-src-004",
+        "b15-src-014"
       ],
       "claimType": "historical-or-contextual",
       "reviewStatus": "editorial-review-pending",
@@ -279,7 +360,8 @@
       "claim": "Terrace agriculture can help manage steep-slope erosion and hydrological conditions, but outcomes depend on local design and maintenance.",
       "sourceIds": [
         "b15-src-003",
-        "b15-src-004"
+        "b15-src-004",
+        "b15-src-014"
       ],
       "claimType": "historical-or-contextual",
       "reviewStatus": "editorial-review-pending",
@@ -291,7 +373,8 @@
       "claim": "The chinampa system in Mexico City links cultivated plots with canals, managed vegetation and wetland habitats.",
       "sourceIds": [
         "b15-src-005",
-        "b15-src-006"
+        "b15-src-006",
+        "b15-src-015"
       ],
       "claimType": "historical-or-contextual",
       "reviewStatus": "editorial-review-pending",
@@ -303,7 +386,8 @@
       "claim": "Chinampa agriculture is a managed wetland landscape, not simply a set of floating beds; its continuity is affected by urban and environmental pressures.",
       "sourceIds": [
         "b15-src-005",
-        "b15-src-006"
+        "b15-src-006",
+        "b15-src-015"
       ],
       "claimType": "historical-or-contextual",
       "reviewStatus": "editorial-review-pending",
@@ -315,7 +399,8 @@
       "claim": "Amazonian chakra agroforestry in Ecuador's Napo province is managed by Indigenous communities and combines food crops with useful trees and other plants.",
       "sourceIds": [
         "b15-src-007",
-        "b15-src-008"
+        "b15-src-008",
+        "b15-src-016"
       ],
       "claimType": "historical-or-contextual",
       "reviewStatus": "editorial-review-pending",
@@ -327,7 +412,8 @@
       "claim": "Chakra management includes locally developed knowledge of crop diversity, forest succession, seed conservation and soil care.",
       "sourceIds": [
         "b15-src-007",
-        "b15-src-008"
+        "b15-src-008",
+        "b15-src-016"
       ],
       "claimType": "historical-or-contextual",
       "reviewStatus": "editorial-review-pending",
@@ -339,7 +425,8 @@
       "claim": "Pastoralist knowledge holders in multiple African countries use locally observed environmental indicators to interpret weather and guide livelihood decisions.",
       "sourceIds": [
         "b15-src-009",
-        "b15-src-010"
+        "b15-src-010",
+        "b15-src-017"
       ],
       "claimType": "historical-or-contextual",
       "reviewStatus": "editorial-review-pending",
@@ -351,7 +438,8 @@
       "claim": "Indigenous and local knowledge can contribute to climate adaptation and early warning, but its indicators and interpretation are specific to communities and places.",
       "sourceIds": [
         "b15-src-009",
-        "b15-src-010"
+        "b15-src-010",
+        "b15-src-017"
       ],
       "claimType": "historical-or-contextual",
       "reviewStatus": "editorial-review-pending",
@@ -363,7 +451,8 @@
       "claim": "Indigenous Peoples' forest-related knowledge includes locally specific practices and governance shaped by long relationships with forests and ecosystems.",
       "sourceIds": [
         "b15-src-011",
-        "b15-src-012"
+        "b15-src-012",
+        "b15-src-018"
       ],
       "claimType": "historical-or-contextual",
       "reviewStatus": "editorial-review-pending",
@@ -375,7 +464,8 @@
       "claim": "Respect for community rights, participation and knowledge holders is essential when documenting or applying Indigenous forest knowledge.",
       "sourceIds": [
         "b15-src-011",
-        "b15-src-012"
+        "b15-src-012",
+        "b15-src-018"
       ],
       "claimType": "historical-or-contextual",
       "reviewStatus": "editorial-review-pending",
