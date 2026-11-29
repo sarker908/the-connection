@@ -107,3 +107,19 @@
 .explore-toolbar{grid-template-columns:minmax(220px,2fr) repeat(2,minmax(145px,1fr))}
 @media(max-width:900px){.explore-toolbar{grid-template-columns:1fr 1fr}.explore-search{grid-column:1/-1}}
 @media(max-width:560px){.explore-toolbar{grid-template-columns:1fr}.explore-search{grid-column:auto}}
+
+
+/* Phase 2: subject reader navigation and clearer discovery feedback */
+.reader-toc{margin:15px 0 2px;padding:12px 0 13px;border-bottom:1px solid var(--rule)}
+.reader-toc-label{display:block;margin-bottom:8px;font:8px var(--mono);letter-spacing:1.1px;color:#898579}
+.reader-toc-links{display:flex;gap:6px;overflow-x:auto;padding:1px 1px 5px;scrollbar-width:thin;scrollbar-color:#c9c1b3 transparent}
+.reader-toc-links a{flex:0 0 auto;padding:7px 10px;border:1px solid #d9d2c5;background:#f8f6f0;color:#66665e;text-decoration:none;font:9px var(--sans);white-space:nowrap;transition:background .16s,color .16s,border-color .16s}
+.reader-toc-links a:hover,.reader-toc-links a:focus-visible{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.reader-section[id],.reader-sources[id]{scroll-margin-top:18px}
+.reader-related-empty{padding:12px 0}
+.reader-toc-links a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media(max-width:650px){
+ .reader-toc{margin:12px 0 0;padding:11px 0}
+ .reader-toc-links a{padding:8px 11px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){.reader-toc-links a{transition:none}}
