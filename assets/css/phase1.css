@@ -123,3 +123,14 @@
  .reader-toc-links a{padding:8px 11px;font-size:10px}
 }
 @media(prefers-reduced-motion:reduce){.reader-toc-links a{transition:none}}
+
+
+/* Phase 3: collection previews and saved-only browsing */
+.collection-tile-examples{display:block;margin-top:9px;font:8px/1.55 var(--mono);letter-spacing:.15px;color:#77756d}
+.collection-search-tools{display:flex;align-items:center;gap:14px;width:min(430px,100%)}
+.collection-search-tools .collection-search{flex:1;width:auto;min-width:0}
+.collection-saved-toggle{flex:0 0 auto;border:1px solid #c9c1b3;background:transparent;color:#66665e;padding:10px 12px;font:8px var(--mono);white-space:nowrap;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
+.collection-saved-toggle:hover,.collection-saved-toggle.is-active{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.collection-saved-toggle:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media(max-width:650px){.collection-search-tools{width:100%;gap:10px}.collection-search-tools .collection-search{flex:1}.collection-saved-toggle{padding:10px 9px}}
+@media(prefers-reduced-motion:reduce){.collection-saved-toggle{transition:none}}
