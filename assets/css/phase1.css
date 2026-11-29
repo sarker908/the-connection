@@ -91,3 +91,14 @@
 @media(prefers-reduced-motion:reduce){.explore-subject-card,.explore-category-card{transition:none}}
 
 @media(max-width:700px){.back-to-top{bottom:calc(82px + env(safe-area-inset-bottom))}}
+
+/* Phase 1 finishing: keyboard clarity, search affordance and compact A-Z expansion */
+.explore-search input:focus-visible,.explore-select select:focus-visible,.explore-mode:focus-visible,.explore-view:focus-visible,.explore-subject-card:focus-visible,.explore-category-card:focus-visible,.explore-letter-item:focus-visible,.explore-alpha-more:focus-visible,.explore-more:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.explore-search #exploreClear{border:0;background:transparent;color:#77756d;font-size:20px;line-height:1;padding:3px 7px;cursor:pointer}
+.explore-search #exploreClear[hidden]{display:none}
+.explore-letter-group h3 small{font:8px var(--mono);color:#8a8579;vertical-align:middle}
+.explore-alpha-more{margin:12px 0 4px;padding:9px 12px;border:1px solid #d8d0c2;background:transparent;color:#6b675e;font:8px var(--mono);letter-spacing:.3px}
+.explore-alpha-more:hover{border-color:var(--red);color:var(--red)}
+.explore-search-result:focus-visible,.mobile-explore-dock a:focus-visible,.mobile-explore-dock button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media(max-width:700px){.explore-alpha-more{width:100%;padding:11px}.explore-results-meta{align-items:flex-start;flex-direction:column;gap:5px}}
+@media(prefers-reduced-motion:reduce){.explore-category-card,.explore-subject-card{transition:none;scroll-behavior:auto}}
