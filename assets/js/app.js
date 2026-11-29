@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s);
 let nodes=[],edges=[],sourcesData={sources:[]},claimsData={claims:[]},selectedCollection="all",collectionQuery="",collectionExpanded=false,collectionSavedOnly=false,historyData={events:[],people:[],eras:[]},activeEra="all";
-let saved=JSON.parse(localStorage.getItem("tc-saved")||"[]");
+let saved=(()=>{try{const value=JSON.parse(localStorage.getItem("tc-saved")||"[]");return Array.isArray(value)?value:[]}catch(error){return []}})();
 let recentlyViewed=(()=>{try{return JSON.parse(localStorage.getItem("tc-recent")||"[]")}catch(error){return []}})();
 let discoveryOffset=0;
 const colors={Technology:"#657d86",Science:"#a16b52",History:"#9a7851",Culture:"#75836b",Geography:"#64858a",Humanity:"#9a6d78",Mathematics:"#8575a6",Medicine:"#a66f78",Space:"#617c9c","Arts & Literature":"#a07855","Politics & Society":"#88745f",Environment:"#66836a"};
