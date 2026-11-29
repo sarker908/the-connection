@@ -251,3 +251,18 @@ The batch adds ten institutional source records from WHO, CDC/ATSDR and the US E
 ### Next research priority
 
 Continue with another ten-subject starter collection. Prefer clusters where a coherent set of primary and institutional sources can be gathered, and add at least two independent sources per subject where practical. Run both the atlas validator and editorial quality audit after every batch. Structural validation is not a substitute for factual or expert review.
+
+
+### Batch 021: 100-subject cross-disciplinary enrichment
+
+**Completed:** 30 November 2026
+
+One hundred existing starter subjects were upgraded in a single research batch across 34 specialist areas spanning mathematics, physics, astronomy, chemistry, materials science, biology, genomics, microbiology, medicine, neuroscience, psychology, Earth science, atmospheric science and oceanography. The selection was made from the effective catalogue after applying batches 006–020, so previously enriched subjects were excluded.
+
+Each entry received an original subject-specific introduction, five key terms and two exploration questions. The batch adds 34 source records and 200 claim-level provenance records. Existing subject IDs, categories and graph relationships were preserved. All claims remain editorial-review-pending.
+
+**Editorial limitation:** the 34 sources are one principal source per represented specialist area, shared across the foundations, methods and applications entries for that area. This is a broad first-pass enrichment, not a systematic review or independent expert review. Some sources are institutional overviews or educational resources rather than direct evidence for every claim. The next pass should add a second independent, topic-specific source for each subject and review claims individually before changing any review status.
+
+### Next research milestone
+
+Continue upgrading subjects in larger, coherent batches, prioritising the highest-value remaining starter clusters. Keep subject IDs and graph relationships stable, attach claim-level provenance, and report the difference between structural validation, research enrichment and independent editorial review. Do not mark content reviewed until a documented review has occurred.
