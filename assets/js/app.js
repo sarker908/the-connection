@@ -268,8 +268,10 @@ async function renderOnThisDay(){
  dateLabel.textContent=now.toLocaleDateString("en",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
  status.textContent="GATHERING STORIES FROM THIS DATE";
  host.innerHTML='<p class="on-this-day-loading">Looking through the historical record…</p>';
+ const controller=new AbortController();
+ const feedTimeout=window.setTimeout(()=>controller.abort(),10000);
  try{
-  const response=await fetch("https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/events/"+month+"/"+day,{headers:{"Accept":"application/json"}});
+  const response=await fetch("https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/events/"+month+"/"+day,{headers:{"Accept":"application/json"},signal:controller.signal});
   if(!response.ok)throw new Error("The history feed is temporarily unavailable.");
   const payload=await response.json();
   const events=(payload.events||[]).filter(e=>e.text&&e.year).sort((a,b)=>b.year-a.year);
@@ -292,6 +294,8 @@ async function renderOnThisDay(){
  }catch(error){
   host.innerHTML='<p class="on-this-day-empty">The live history feed could not be reached just now. Try again later, or explore the full historical archive below.</p>';
   status.textContent="HISTORICAL FEED TEMPORARILY UNAVAILABLE";
+ }finally{
+  window.clearTimeout(feedTimeout);
  }
 }
 
