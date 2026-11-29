@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "batch": "batch-008",
   "updated": "2026-11-29",
-  "editorialNote": "Additive expansion introducing 12 subject collections and 48 introductory subjects. Each subject is linked to two OpenStax academic textbook references whose book pages provide free PDF downloads. Entries are review-pending: source links support further reading but do not constitute claim-level verification or expert review.",
+  "editorialNote": "Additive expansion introducing 12 subject collections and 48 introductory subjects. Each subject is linked to two OpenStax academic textbook references whose book pages provide free PDF downloads. Entries are review-pending: source links support further reading but do not constitute claim-level verification or expert review. Incorrect World History links previously grouped with World Literature were removed because that textbook is not a direct literature reference. Batch 010 supplies verified deep links to exact OpenStax sections only where the textbook has relevant coverage; unsupported topics are not given fabricated OpenStax links.",
   "nodes": [
     {
       "id": "atlas008_data_science",
@@ -1213,40 +1213,6 @@
       "format": "PDF available"
     },
     {
-      "id": "src-b008-017",
-      "title": "OpenStax: World History Volume 2: from 1400 (free textbook and PDF access)",
-      "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/world-history-volume-2-from-1400/pages/preface",
-      "roles": [
-        "Open textbook reference; the book page provides a free PDF download"
-      ],
-      "topicIds": [
-        "atlas008_world_literature",
-        "atlas008_literary_translation",
-        "atlas008_oral_literature",
-        "atlas008_comparative_literature"
-      ],
-      "sourceClass": "academic",
-      "format": "PDF available"
-    },
-    {
-      "id": "src-b008-018",
-      "title": "OpenStax: World History Volume 2: from 1400, introductory chapter",
-      "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/world-history-volume-2-from-1400/pages/1-introduction",
-      "roles": [
-        "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
-      ],
-      "topicIds": [
-        "atlas008_world_literature",
-        "atlas008_literary_translation",
-        "atlas008_oral_literature",
-        "atlas008_comparative_literature"
-      ],
-      "sourceClass": "academic",
-      "format": "PDF available"
-    },
-    {
       "id": "src-b008-019",
       "title": "OpenStax: Psychology 2e (free textbook and PDF access)",
       "publisher": "OpenStax, Rice University",
@@ -1347,6 +1313,258 @@
       ],
       "sourceClass": "academic",
       "format": "PDF available"
+    },
+    {
+      "id": "src-b010-001",
+      "title": "OpenStax: Stem-and-Leaf Graphs, Line Graphs and Bar Graphs",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-1-stem-and-leaf-graphs-stemplots-line-graphs-and-bar-graphs",
+      "roles": [
+        "Exact topic link · Introductory Statistics 2e · Section 2.1"
+      ],
+      "topicIds": [
+        "atlas008_data_visualization"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-002",
+      "title": "OpenStax: Data, Sampling and Variation",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling",
+      "roles": [
+        "Exact topic link · Introductory Statistics 2e · Section 1.2"
+      ],
+      "topicIds": [
+        "atlas008_sampling"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-003",
+      "title": "OpenStax: Null and Alternative Hypotheses",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses",
+      "roles": [
+        "Exact topic link · Introductory Statistics 2e · Section 9.1"
+      ],
+      "topicIds": [
+        "atlas008_statistical_inference"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-004",
+      "title": "OpenStax: The Human Body",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-1-overview-of-anatomy-and-physiology",
+      "roles": [
+        "Exact topic link · Anatomy and Physiology 2e · Section 1.1"
+      ],
+      "topicIds": [
+        "atlas008_human_anatomy"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-005",
+      "title": "OpenStax: Barrier Defenses and the Innate Immune Response",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "roles": [
+        "Exact topic link · Anatomy and Physiology 2e · Section 21.2"
+      ],
+      "topicIds": [
+        "atlas008_infection_prevention"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-006",
+      "title": "OpenStax: Designing the Business Model",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/entrepreneurship/pages/11-2-designing-the-business-model",
+      "roles": [
+        "Exact topic link · Entrepreneurship · Section 11.2"
+      ],
+      "topicIds": [
+        "atlas008_business_models"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-007",
+      "title": "OpenStax: Entrepreneurship",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/entrepreneurship/pages/1-introduction",
+      "roles": [
+        "Exact topic link · Entrepreneurship · Chapter 1 introduction"
+      ],
+      "topicIds": [
+        "atlas008_entrepreneurship"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-008",
+      "title": "OpenStax: Bureaucracy and the Evolution of Public Administration",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/american-government-4e/pages/15-1-bureaucracy-and-the-evolution-of-public-administration",
+      "roles": [
+        "Exact topic link · American Government 4e · Section 15.1"
+      ],
+      "topicIds": [
+        "atlas008_public_administration"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-009",
+      "title": "OpenStax: What Is Public Policy?",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/american-government-4e/pages/16-1-what-is-public-policy",
+      "roles": [
+        "Exact topic link · American Government 4e · Section 16.1"
+      ],
+      "topicIds": [
+        "atlas008_policy_analysis"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-010",
+      "title": "OpenStax: Budgeting and Tax Policy",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/american-government-4e/pages/16-5-budgeting-and-tax-policy",
+      "roles": [
+        "Exact topic link · American Government 4e · Section 16.5"
+      ],
+      "topicIds": [
+        "atlas008_public_budgeting"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-011",
+      "title": "OpenStax: The Biodiversity Crisis",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/biology-2e/pages/47-1-the-biodiversity-crisis",
+      "roles": [
+        "Exact topic link · Biology 2e · Section 47.1"
+      ],
+      "topicIds": [
+        "atlas008_conservation_biology"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-012",
+      "title": "OpenStax: The Importance of Biodiversity to Human Life",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/biology-2e/pages/47-2-the-importance-of-biodiversity-to-human-life",
+      "roles": [
+        "Exact topic link · Biology 2e · Section 47.2"
+      ],
+      "topicIds": [
+        "atlas008_ecosystem_services"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-013",
+      "title": "OpenStax: The Biodiversity Crisis",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/biology-2e/pages/47-1-the-biodiversity-crisis",
+      "roles": [
+        "Exact topic link · Biology 2e · Section 47.1"
+      ],
+      "topicIds": [
+        "atlas008_biodiversity_monitoring"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-014",
+      "title": "OpenStax: Overview of Our Planetary System",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/astronomy-2e/pages/7-1-overview-of-our-planetary-system",
+      "roles": [
+        "Exact topic link · Astronomy 2e · Section 7.1"
+      ],
+      "topicIds": [
+        "atlas008_solar_system"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-015",
+      "title": "OpenStax: Further Evolution of Stars",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/astronomy-2e/pages/22-4-further-evolution-of-stars",
+      "roles": [
+        "Exact topic link · Astronomy 2e · Section 22.4"
+      ],
+      "topicIds": [
+        "atlas008_stellar_evolution"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-016",
+      "title": "OpenStax: Planets beyond the Solar System",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/astronomy-2e/pages/21-4-planets-beyond-the-solar-system-search-and-discovery",
+      "roles": [
+        "Exact topic link · Astronomy 2e · Section 21.4"
+      ],
+      "topicIds": [
+        "atlas008_exoplanets"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-017",
+      "title": "OpenStax: A Model of the Universe",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/astronomy-2e/pages/29-2-a-model-of-the-universe",
+      "roles": [
+        "Exact topic link · Astronomy 2e · Section 29.2"
+      ],
+      "topicIds": [
+        "atlas008_cosmology"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
+    },
+    {
+      "id": "src-b010-018",
+      "title": "OpenStax: Microeconomics and Macroeconomics",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-2-microeconomics-and-macroeconomics",
+      "roles": [
+        "Exact topic link · Principles of Economics 3e · Section 1.2"
+      ],
+      "topicIds": [
+        "atlas008_microeconomics"
+      ],
+      "sourceClass": "academic",
+      "format": "HTML chapter section"
     }
   ],
   "claims": []
