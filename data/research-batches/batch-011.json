@@ -12,12 +12,12 @@
     {
       "name": "International Development",
       "description": "The institutions, strategies and debates shaping social and economic development.",
-      "subjectCount": 10
+      "subjectCount": 9
     },
     {
       "name": "Finance & Banking",
       "description": "The systems, institutions and instruments through which money is saved, invested and transferred.",
-      "subjectCount": 10
+      "subjectCount": 9
     },
     {
       "name": "Accounting & Auditing",
@@ -47,7 +47,7 @@
     {
       "name": "Tourism & Hospitality",
       "description": "The places, services and cultural encounters that shape travel and hospitality.",
-      "subjectCount": 10
+      "subjectCount": 9
     },
     {
       "name": "Sports Science",
@@ -62,7 +62,7 @@
     {
       "name": "Climate Science",
       "description": "The physical processes, evidence and projections used to understand climate.",
-      "subjectCount": 10
+      "subjectCount": 8
     },
     {
       "name": "Disaster Risk & Resilience",
@@ -72,12 +72,12 @@
     {
       "name": "Water Resources",
       "description": "The science and management of freshwater systems and water infrastructure.",
-      "subjectCount": 10
+      "subjectCount": 9
     },
     {
       "name": "Sustainable Development",
       "description": "Approaches that connect environmental limits, human wellbeing and long-term prosperity.",
-      "subjectCount": 10
+      "subjectCount": 9
     },
     {
       "name": "Renewable Energy Systems",
@@ -92,27 +92,27 @@
     {
       "name": "Aerospace Engineering",
       "description": "The design, analysis and operation of aircraft and spacecraft.",
-      "subjectCount": 10
+      "subjectCount": 9
     },
     {
       "name": "Biomedical Engineering",
       "description": "The application of engineering principles to biology, medicine and healthcare.",
-      "subjectCount": 10
+      "subjectCount": 9
     },
     {
       "name": "Environmental Engineering",
       "description": "Engineering methods for protecting ecosystems and public health.",
-      "subjectCount": 10
+      "subjectCount": 9
     },
     {
       "name": "Industrial Engineering",
       "description": "The design and improvement of complex production and service systems.",
-      "subjectCount": 10
+      "subjectCount": 5
     },
     {
       "name": "Software Engineering",
       "description": "Methods for designing, building, testing and maintaining dependable software.",
-      "subjectCount": 10
+      "subjectCount": 5
     },
     {
       "name": "Data Science",
@@ -132,7 +132,7 @@
     {
       "name": "Library & Information Science",
       "description": "How knowledge is organised, preserved, discovered and shared.",
-      "subjectCount": 10
+      "subjectCount": 9
     },
     {
       "name": "Journalism & News Literacy",
@@ -142,7 +142,7 @@
     {
       "name": "Public Relations & Strategic Communication",
       "description": "How institutions build relationships and communicate with their audiences.",
-      "subjectCount": 10
+      "subjectCount": 9
     },
     {
       "name": "Language Learning & Acquisition",
@@ -157,17 +157,17 @@
     {
       "name": "Religious Studies",
       "description": "Comparative and historical approaches to religions, traditions and lived belief.",
-      "subjectCount": 10
+      "subjectCount": 8
     },
     {
       "name": "Ethics & Applied Philosophy",
       "description": "Philosophical reasoning about values, duties and real-world dilemmas.",
-      "subjectCount": 10
+      "subjectCount": 9
     },
     {
       "name": "Logic & Critical Thinking",
       "description": "Tools for evaluating arguments, evidence and formal reasoning.",
-      "subjectCount": 10
+      "subjectCount": 8
     },
     {
       "name": "History of Science",
@@ -182,7 +182,7 @@
     {
       "name": "Global & Regional Studies",
       "description": "Interdisciplinary ways to understand regions, identities and global change.",
-      "subjectCount": 10
+      "subjectCount": 9
     },
     {
       "name": "African Studies",
@@ -237,7 +237,7 @@
     {
       "name": "Human Rights & Humanitarian Action",
       "description": "The principles, institutions and practices that protect human dignity.",
-      "subjectCount": 10
+      "subjectCount": 9
     },
     {
       "name": "Peace & Conflict Studies",
@@ -252,7 +252,7 @@
     {
       "name": "Design & Creative Practice",
       "description": "The methods and ideas behind designing useful, meaningful and expressive things.",
-      "subjectCount": 10
+      "subjectCount": 9
     },
     {
       "name": "Animation & Visual Effects",
