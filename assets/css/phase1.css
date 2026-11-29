@@ -356,3 +356,18 @@ body.atlas-menu-open{overflow:hidden}
  .reader-source-link strong{font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){.detail-panel{transition:none}}
+
+
+/* Phase 10: learning layers for researched subject entries */
+.reader-learning-section{background:linear-gradient(180deg,#f0ede4 0%,#f7f4ec 100%);margin:25px -18px 0;padding:24px 18px 26px;border:1px solid #e0d9cc}
+.reader-learning-section .reader-section-label{margin-bottom:13px}
+.reader-key-terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;margin:0;border-top:1px solid #dcd5c9}
+.reader-key-term{min-width:0;padding:14px 0 13px;border-bottom:1px solid #dcd5c9}
+.reader-key-term dt{font:600 13px/1.4 var(--sans);color:var(--ink);margin:0 0 5px}
+.reader-key-term dd{margin:0;color:#5f6058;font:12px/1.7 var(--sans)}
+.reader-question-block{margin-top:23px;padding-top:18px;border-top:1px solid #dcd5c9}
+.reader-question-block h3{font-size:21px;margin-bottom:11px}
+.reader-questions{margin:0;padding-left:21px;color:#4f514a}
+.reader-questions li{padding:7px 0 7px 4px;font:13px/1.7 var(--sans)}
+.reader-questions li::marker{color:var(--red);font-family:var(--mono);font-size:10px}
+@media(max-width:650px){.reader-learning-section{margin:20px -10px 0;padding:20px 13px 22px}.reader-key-terms{grid-template-columns:1fr}.reader-key-term{padding:12px 0}.reader-key-term dd{font-size:13px}.reader-questions li{font-size:13px}}
