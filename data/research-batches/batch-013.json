@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "batch": "batch-013",
+  "updated": "2026-11-29",
+  "editorialNote": "42 explanatory cross-disciplinary relationships connecting the 25 subjects enriched in Batch 012 with established climate, ecology, geography, water, disaster-risk and energy subjects. Labels describe the direction and nature of each relationship; they are navigation aids, not standalone research claims.",
+  "connectionMethod": "Prefer directional, explanatory labels over generic related-topic wording. Add links only when the subject relationship is causal, evidential, methodological, operational, resource-based or clearly contextual. Regional examples are illustrative rather than universal.",
+  "connections": [
+    {
+      "id": "b013-001",
+      "from": "atlas_climate_science_climate_system_components",
+      "to": "climate",
+      "label": "Connects the atmosphere, ocean, land, ice and living systems into one interacting Earth system",
+      "kind": "systems"
+    },
+    {
+      "id": "b013-002",
+      "from": "atlas_climate_science_climate_system_components",
+      "to": "oceancurrents",
+      "label": "Ocean circulation redistributes heat and carbon within the climate system",
+      "kind": "physical-process"
+    },
+    {
+      "id": "b013-003",
+      "from": "atlas_climate_science_greenhouse_effect",
+      "to": "carboncycle",
+      "label": "Carbon-cycle changes alter atmospheric greenhouse-gas concentrations",
+      "kind": "physical-process"
+    },
+    {
+      "id": "b013-004",
+      "from": "atlas_climate_science_greenhouse_effect",
+      "to": "climate",
+      "label": "The greenhouse effect is a central mechanism behind Earth's energy balance",
+      "kind": "foundation"
+    },
+    {
+      "id": "b013-005",
+      "from": "atlas_climate_science_paleoclimate_evidence",
+      "to": "climate",
+      "label": "Past climate records provide long-term context for modern climate change",
+      "kind": "evidence"
+    },
+    {
+      "id": "b013-006",
+      "from": "atlas_climate_science_paleoclimate_evidence",
+      "to": "atlas_glaciology_glaciers",
+      "label": "Ice cores preserve records of past atmospheric composition and climate",
+      "kind": "evidence"
+    },
+    {
+      "id": "b013-007",
+      "from": "atlas_climate_science_climate_variability",
+      "to": "monsoon",
+      "label": "Large-scale climate variability influences monsoon timing and rainfall patterns",
+      "kind": "regional-process"
+    },
+    {
+      "id": "b013-008",
+      "from": "atlas_climate_science_climate_variability",
+      "to": "oceancurrents",
+      "label": "Ocean-atmosphere interactions redistribute heat and drive important climate fluctuations",
+      "kind": "physical-process"
+    },
+    {
+      "id": "b013-009",
+      "from": "atlas_climate_science_extreme_weather_attribution",
+      "to": "atlas_disaster_risk_and_resilience_hazard_assessment",
+      "label": "Attribution studies help assess how climate change alters the likelihood or intensity of specific hazards",
+      "kind": "method"
+    },
+    {
+      "id": "b013-010",
+      "from": "atlas_climate_science_extreme_weather_attribution",
+      "to": "climate",
+      "label": "Compares observed extremes with counterfactual climates to estimate human influence",
+      "kind": "method"
+    },
+    {
+      "id": "b013-011",
+      "from": "atlas_climate_science_climate_sensitivity",
+      "to": "atlas_climate_science_greenhouse_effect",
+      "label": "Climate sensitivity measures the temperature response to changes in radiative forcing",
+      "kind": "concept"
+    },
+    {
+      "id": "b013-012",
+      "from": "atlas_climate_science_climate_sensitivity",
+      "to": "carboncycle",
+      "label": "Carbon-cycle feedbacks can amplify or moderate long-term climate responses",
+      "kind": "feedback"
+    },
+    {
+      "id": "b013-013",
+      "from": "atlas_climate_science_regional_climate_projections",
+      "to": "atlas_climate_science_climate_observations",
+      "label": "Observations are used to evaluate and interpret regional climate projections",
+      "kind": "method"
+    },
+    {
+      "id": "b013-014",
+      "from": "atlas_climate_science_regional_climate_projections",
+      "to": "atlas_disaster_risk_and_resilience_flood_risk_planning",
+      "label": "Regional rainfall and extreme-event projections inform long-term flood-risk planning",
+      "kind": "application"
+    },
+    {
+      "id": "b013-015",
+      "from": "atlas_climate_science_climate_observations",
+      "to": "climate",
+      "label": "Long-term observations reveal trends, variability and changes in the climate system",
+      "kind": "evidence"
+    },
+    {
+      "id": "b013-016",
+      "from": "atlas_disaster_risk_and_resilience_hazard_assessment",
+      "to": "atlas_disaster_risk_and_resilience_early_warning_systems",
+      "label": "Hazard assessments help identify which threats an early-warning system must monitor",
+      "kind": "application"
+    },
+    {
+      "id": "b013-017",
+      "from": "atlas_disaster_risk_and_resilience_early_warning_systems",
+      "to": "atlas_disaster_risk_and_resilience_emergency_management",
+      "label": "Warnings trigger preparedness actions, evacuation and emergency response",
+      "kind": "operational"
+    },
+    {
+      "id": "b013-018",
+      "from": "atlas_disaster_risk_and_resilience_early_warning_systems",
+      "to": "monsoon",
+      "label": "Seasonal forecasts and monitoring can support early action for monsoon-related hazards",
+      "kind": "application"
+    },
+    {
+      "id": "b013-019",
+      "from": "atlas_disaster_risk_and_resilience_emergency_management",
+      "to": "atlas_disaster_risk_and_resilience_community_resilience",
+      "label": "Effective response and recovery can strengthen community capacity to withstand future shocks",
+      "kind": "social"
+    },
+    {
+      "id": "b013-020",
+      "from": "atlas_disaster_risk_and_resilience_community_resilience",
+      "to": "sundarbans",
+      "label": "Local knowledge, livelihoods and ecosystem stewardship are important to resilience in delta communities",
+      "kind": "regional-context"
+    },
+    {
+      "id": "b013-021",
+      "from": "atlas_disaster_risk_and_resilience_flood_risk_planning",
+      "to": "atlas_water_resources_river_basin_planning",
+      "label": "Flood planning depends on basin-scale river flows, land use and drainage",
+      "kind": "planning"
+    },
+    {
+      "id": "b013-022",
+      "from": "atlas_disaster_risk_and_resilience_flood_risk_planning",
+      "to": "monsoon",
+      "label": "Seasonal monsoon rainfall is a major factor in flood-risk assessment across South Asia",
+      "kind": "regional-process"
+    },
+    {
+      "id": "b013-023",
+      "from": "atlas_disaster_risk_and_resilience_cyclone_preparedness",
+      "to": "atlas_disaster_risk_and_resilience_early_warning_systems",
+      "label": "Cyclone preparedness relies on timely forecasts, warnings and last-mile communication",
+      "kind": "operational"
+    },
+    {
+      "id": "b013-024",
+      "from": "atlas_disaster_risk_and_resilience_cyclone_preparedness",
+      "to": "sundarbans",
+      "label": "Cyclone preparedness is central to reducing risk in exposed coastal delta communities",
+      "kind": "regional-context"
+    },
+    {
+      "id": "b013-025",
+      "from": "atlas_disaster_risk_and_resilience_earthquake_preparedness",
+      "to": "plate",
+      "label": "Tectonic plate interactions generate many of the earthquakes preparedness plans address",
+      "kind": "physical-process"
+    },
+    {
+      "id": "b013-026",
+      "from": "atlas_disaster_risk_and_resilience_disaster_governance",
+      "to": "atlas_disaster_risk_and_resilience_emergency_management",
+      "label": "Governance sets the institutions, responsibilities and coordination rules for emergency management",
+      "kind": "institutional"
+    },
+    {
+      "id": "b013-027",
+      "from": "atlas_water_resources_groundwater_hydrology",
+      "to": "atlas_hydrology_the_water_cycle",
+      "label": "Groundwater is a major store and pathway within the wider hydrological cycle",
+      "kind": "system"
+    },
+    {
+      "id": "b013-028",
+      "from": "atlas_water_resources_groundwater_hydrology",
+      "to": "atlas_water_resources_drought_management",
+      "label": "Groundwater availability can buffer drought, but over-abstraction can deepen water stress",
+      "kind": "resource"
+    },
+    {
+      "id": "b013-029",
+      "from": "atlas_water_resources_river_basin_planning",
+      "to": "atlas_hydrology_the_water_cycle",
+      "label": "Basin planning coordinates water flows across rivers, land and the atmosphere",
+      "kind": "system"
+    },
+    {
+      "id": "b013-030",
+      "from": "atlas_water_resources_river_basin_planning",
+      "to": "atlas_disaster_risk_and_resilience_flood_risk_planning",
+      "label": "Basin-wide land and water decisions influence downstream flood exposure",
+      "kind": "planning"
+    },
+    {
+      "id": "b013-031",
+      "from": "atlas_water_resources_drinking_water_treatment",
+      "to": "atlas_water_resources_water_quality_monitoring",
+      "label": "Monitoring identifies contaminants and helps verify treatment performance",
+      "kind": "quality-control"
+    },
+    {
+      "id": "b013-032",
+      "from": "atlas_water_resources_water_quality_monitoring",
+      "to": "atlas_water_resources_groundwater_hydrology",
+      "label": "Groundwater monitoring tracks quality changes and contamination risks",
+      "kind": "monitoring"
+    },
+    {
+      "id": "b013-033",
+      "from": "atlas_water_resources_drought_management",
+      "to": "atlas_water_resources_river_basin_planning",
+      "label": "Drought plans coordinate demand, storage and allocation across a river basin",
+      "kind": "planning"
+    },
+    {
+      "id": "b013-034",
+      "from": "atlas_renewable_energy_systems_solar_photovoltaics",
+      "to": "atlas_renewable_energy_systems_renewable_energy_integration",
+      "label": "Variable solar generation requires grid flexibility, forecasting and balancing",
+      "kind": "grid-integration"
+    },
+    {
+      "id": "b013-035",
+      "from": "atlas_renewable_energy_systems_onshore_wind_energy",
+      "to": "atlas_renewable_energy_systems_renewable_energy_integration",
+      "label": "Wind variability creates forecasting and balancing needs for power systems",
+      "kind": "grid-integration"
+    },
+    {
+      "id": "b013-036",
+      "from": "atlas_renewable_energy_systems_hydropower_systems",
+      "to": "atlas_renewable_energy_systems_renewable_energy_integration",
+      "label": "Reservoir hydropower can provide dispatchable flexibility alongside variable renewables",
+      "kind": "grid-integration"
+    },
+    {
+      "id": "b013-037",
+      "from": "atlas_renewable_energy_systems_hydropower_systems",
+      "to": "atlas_water_resources_river_basin_planning",
+      "label": "Hydropower planning must account for river flows, competing water uses and ecosystems",
+      "kind": "resource-management"
+    },
+    {
+      "id": "b013-038",
+      "from": "atlas_renewable_energy_systems_renewable_energy_integration",
+      "to": "battery",
+      "label": "Energy storage can shift electricity across time and help balance variable generation",
+      "kind": "technology"
+    },
+    {
+      "id": "b013-039",
+      "from": "atlas_renewable_energy_systems_solar_photovoltaics",
+      "to": "climate",
+      "label": "Solar power can reduce power-sector emissions when it displaces fossil-fuel generation",
+      "kind": "mitigation"
+    },
+    {
+      "id": "b013-040",
+      "from": "atlas_renewable_energy_systems_onshore_wind_energy",
+      "to": "climate",
+      "label": "Wind power can reduce power-sector emissions when it displaces fossil-fuel generation",
+      "kind": "mitigation"
+    },
+    {
+      "id": "b013-041",
+      "from": "atlas_water_resources_river_basin_planning",
+      "to": "agriculture",
+      "label": "Agriculture is a major water user considered in basin allocation and planning",
+      "kind": "cross-sector"
+    },
+    {
+      "id": "b013-042",
+      "from": "atlas_disaster_risk_and_resilience_hazard_assessment",
+      "to": "atlas_climate_science_regional_climate_projections",
+      "label": "Climate projections provide one input to future-facing hazard assessments",
+      "kind": "evidence-to-action"
+    }
+  ]
+}
