@@ -70,7 +70,7 @@
   const overlay=$("#atlasMenu"),toggle=$("#atlasMenuToggle");if(!overlay)return;
   overlay.hidden=false;document.body.classList.add("atlas-menu-open");
   toggle?.setAttribute("aria-expanded","true");toggle?.setAttribute("aria-label","Close website menu");
-  renderAtlasMenuTopics();$("#atlasMenuSearch")?.focus();
+  renderAtlasMenuTopics();
  }
  function filtered(){
   const q=($("#exploreQuery")?.value||"").trim().toLowerCase();
