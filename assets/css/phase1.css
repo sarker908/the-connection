@@ -413,3 +413,9 @@ body.atlas-menu-open{overflow:hidden}
 .reader[data-field-theme] .reader-facts>div{background:var(--field-tint);border-color:var(--collection-rule)}
 .reader[data-field-theme] .reader-learning-section{background:var(--field-tint);border-color:var(--collection-rule)}
 @media(max-width:650px){.collection-results[data-field-theme]{padding:12px}.collection-results[data-field-theme] .collection-results-head{padding:14px}}
+
+/* Dark-mode refinements for the complete discovery interface */
+:root[data-theme="dark"] .explore-category-card,:root[data-theme="dark"] .explore-subject-card,:root[data-theme="dark"] .explore-letter-item,:root[data-theme="dark"] .atlas-menu-panel .atlas-menu-link{background:#222b27;color:#e8e8df;border-color:#414d46}
+:root[data-theme="dark"] .explore-category-examples,:root[data-theme="dark"] .explore-card-meta,:root[data-theme="dark"] .explore-control-label,:root[data-theme="dark"] .collection-more{color:#aeb9af}
+:root[data-theme="dark"] .atlas-menu-head,:root[data-theme="dark"] .atlas-menu-section{border-color:#39443e}
+:root[data-theme="dark"] .atlas-menu-toggle>span{background:#e8e8df}
