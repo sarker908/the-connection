@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=25">
-  <link rel="stylesheet" href="assets/css/phase1.css?v=11">
+  <link rel="stylesheet" href="assets/css/phase1.css?v=12">
 </head>
 <body>
   <header class="masthead">
@@ -89,6 +89,12 @@
       <div class="path-finder"><label for="fromTopic">START WITH</label><select id="fromTopic"></select><div class="path-down">↓</div><label for="toTopic">END WITH</label><select id="toTopic"></select><div class="path-action-row"><button id="findPath" class="solid-link path-button">Trace the connection <span>↗</span></button><button id="randomConnection" class="path-surprise-button" type="button">↝ Surprise me</button></div><div id="pathResult" class="path-result"></div></div>
     </section>
 
+    <section class="network-explorer-section" id="connection-map">
+      <div class="network-explorer-heading"><div><p class="kicker">SEE THE ATLAS AS A LIVING NETWORK</p><h2>Explore the <em>connections.</em></h2><p class="section-deck">Choose a subject to reveal the people, ideas and discoveries directly linked to it. Select any node to open its field note.</p></div><div class="network-controls"><label for="networkSubjectSelect">CENTRE THE MAP ON</label><select id="networkSubjectSelect" aria-label="Choose the central subject"></select><button id="networkBuildButton" type="button">Redraw map ↻</button></div></div>
+      <div class="network-map-frame"><div id="networkGraph" class="network-graph" aria-live="polite"><p class="network-empty">Loading the atlas network…</p></div></div>
+      <div class="network-map-footer"><span><i class="network-dot network-dot-center"></i> CENTRAL SUBJECT</span><span><i class="network-dot"></i> CONNECTED SUBJECT</span><p id="networkStatus" aria-live="polite">Preparing the connection map…</p></div>
+    </section>
+
     <section class="timeline-section" id="timeline">
       <div class="section-top"><div><p class="kicker">A SENSE OF TIME</p><h2>History doesn't happen <em>in isolation.</em></h2><p class="section-deck history-intro">A growing world-history timeline, from early human societies to the present. Explore civilisations, empires, ideas, revolutions and turning points across continents, alongside a dedicated Bengal and Bangladesh chronology. Each entry links to a reference.</p></div></div>
       <div class="history-archive"><div class="history-controls"><label class="history-search-control"><span>SEARCH THE ARCHIVE</span><input id="historySearch" type="search" placeholder="Event, place or keyword…" aria-label="Search historical events"></label><label><span>PERIOD</span><select id="historyEraSelect" aria-label="Filter history by period"><option value="all">All periods</option></select></label><label><span>REGION</span><select id="historyRegionSelect" aria-label="Filter history by region"><option value="all">All regions</option></select></label><p id="historyResultCount" aria-live="polite"></p></div><div class="timeline-list" id="timelineList"></div><div class="history-people-heading"><div><p>PEOPLE WHO SHAPED THE STORY</p><h2>Lives behind the <em>turning points.</em></h2></div></div><div class="people-region-controls"><label for="peopleRegionSelect">BROWSE BY REGION</label><select id="peopleRegionSelect" aria-label="Filter people by region"><option value="all">All regions</option></select><p id="peopleCount" aria-live="polite"></p></div><div class="history-people-grid" id="peopleGrid"></div></div>
@@ -103,7 +109,7 @@
   <aside class="detail-panel" id="detailPanel"><div class="reader-progress-track" aria-label="Article reading progress"><span id="readerProgressBar"></span></div><button class="detail-close" id="closeDetail" aria-label="Close details">×</button><div id="detailContent"></div></aside>
   <div class="toast" id="toast"></div>
   <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" aria-hidden="true">↑<span>Back to top</span></button>
-  <script src="assets/js/app.js?v=43"></script>
+  <script src="assets/js/app.js?v=44"></script>
   <script src="assets/js/phase1.js?v=8"></script>
 </body>
 </html>
