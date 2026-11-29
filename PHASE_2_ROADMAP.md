@@ -36,7 +36,7 @@ Structural checks currently pass: no duplicate subject IDs, duplicate source URL
 
 ## Phase 2 workstreams
 
-1. **Editorial transparency:** let visitors filter by research status and understand what each label means.
+1. **Editorial transparency:** retain editorial status metadata for internal quality tracking; keep the public Explore interface focused on browsing rather than status labels or filters.
 2. **Research batches:** deepen existing starter and review-pending entries in auditable groups of no more than 25 subjects.
 3. **Claim traceability:** connect each factual claim to the specific sources that support it; keep review state separate from subject status.
 4. **Relationship quality:** improve explanatory labels and add only meaningful causal, historical, conceptual, methodological, technological or contextual links.
@@ -95,10 +95,10 @@ The first Phase 2 research batch will deepen 25 existing starter subjects. It wi
 ## Delivery sequence
 
 - [x] Add an automated editorial content audit to CI.
-- [x] Add editorial-status filtering to the subject explorer.
-- [x] Explain the meaning and limits of editorial labels to visitors.
+- [x] Keep editorial status metadata available for internal quality checks.
+- [x] Remove public editorial-status filters and topic-card labels to keep browsing uncluttered.
 - [x] Publish the Phase 2 research scope before editing the subject content.
-- [ ] Complete Batch 012 research and claim-level references.
+- [x] Complete Batch 012 research and claim-level references for 25 existing subjects.
 - [ ] Improve or add only well-supported cross-disciplinary relationships.
 - [ ] Run structural, editorial and deployment checks.
 - [ ] Conduct independent review before marking any subject as reviewed.
