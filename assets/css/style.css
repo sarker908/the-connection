@@ -483,3 +483,11 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
 .reader-discovery-link small{font:10px/1.45 var(--mono);color:#77776f}
 .reader-discovery-link span{font:9px var(--mono);color:var(--red);margin-top:3px}
 @media(max-width:650px){.reader-discovery-grid{grid-template-columns:1fr}}
+
+
+/* Topic-specific research links in the History archive */
+.history-research{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line,rgba(120,120,120,.18))}
+.history-research>span{width:100%;font-size:.62rem;letter-spacing:.12em;font-weight:700;color:var(--muted,#858585)}
+.history-research a{display:inline-flex;align-items:center;gap:4px;padding:6px 9px;border:1px solid var(--line,rgba(120,120,120,.2));border-radius:999px;color:var(--text,#333);font-size:.68rem;text-decoration:none;transition:background .2s,border-color .2s}
+.history-research a:hover{background:var(--surface-2,rgba(120,120,120,.09));border-color:var(--accent,#9a7851)}
+@media(max-width:600px){.history-research{gap:6px}.history-research a{font-size:.64rem;padding:6px 8px}}
