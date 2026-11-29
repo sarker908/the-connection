@@ -102,6 +102,16 @@ The first Phase 2 research batch will deepen 25 existing starter subjects. It wi
 
 The records are navigation relationships, not independently reviewed factual claims. Their labels describe the connection and should be refined if subject-level editorial review identifies a more precise relationship.
 
+## Research Batch 014 · Subject quality improvement
+
+- [x] Refine nine existing water-resource and renewable-energy subjects without adding duplicate subject records.
+- [x] Clarify operational limits, monitoring requirements, system trade-offs and decision-relevant context.
+- [x] Add nine claim-level traceability records linked to the subject-specific institutional references already recorded in Batch 012.
+- [x] Preserve source aliases and keep every new claim marked pending independent editorial review.
+- [x] Integrate Batch 014 updates and claims into the website loader, structural validator and content-quality audit.
+
+The batch reuses existing references rather than duplicating source-register entries. The revisions improve explanatory precision but do not constitute independent peer review.
+
 ## Delivery sequence
 
 - [x] Add an automated editorial content audit to CI.
@@ -110,7 +120,7 @@ The records are navigation relationships, not independently reviewed factual cla
 - [x] Publish the Phase 2 research scope before editing the subject content.
 - [x] Complete Batch 012 research and claim-level references for 25 existing subjects.
 - [x] Improve or add only well-supported cross-disciplinary relationships (Batch 013: 42 explanatory links).
-- [ ] Run structural, editorial and deployment checks for Batch 013.
+- [ ] Run structural, editorial and deployment checks for Batch 013 and Batch 014.
 - [ ] Conduct independent review before marking any subject as reviewed.
 
 ## Sources used to establish the initial research direction
