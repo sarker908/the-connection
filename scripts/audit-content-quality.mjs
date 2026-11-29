@@ -6,7 +6,7 @@ const coreNodes = read("data/nodes.json");
 const coreEdges = read("data/connections.json");
 const coreSources = read("data/sources.json").sources || [];
 const coreClaims = read("data/claims.json").claims || [];
-const batchNames = ["006", "007", "008", "009", "010", "011", "012", "013", "014", "015", "016", "017", "018"];
+const batchNames = ["006", "007", "008", "009", "010", "011", "012", "013", "014", "015", "016", "017", "018", "019"];
 const batches = batchNames.map((number) => read(`data/research-batches/batch-${number}.json`));
 const nodeMap = new Map();
 for (const node of [...coreNodes, ...batches.flatMap((batch) => [...(batch.nodes || []), ...(batch.updates || [])])]) nodeMap.set(node.id, { ...(nodeMap.get(node.id) || {}), ...node });
