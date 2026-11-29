@@ -1089,7 +1089,8 @@
         "Exact topic link · Biology 2e · Section 47.1"
       ],
       "topicIds": [
-        "atlas008_conservation_biology"
+        "atlas008_conservation_biology",
+        "atlas008_biodiversity_monitoring"
       ],
       "sourceClass": "academic",
       "format": "HTML chapter section"
@@ -1104,20 +1105,6 @@
       ],
       "topicIds": [
         "atlas008_ecosystem_services"
-      ],
-      "sourceClass": "academic",
-      "format": "HTML chapter section"
-    },
-    {
-      "id": "src-b010-013",
-      "title": "OpenStax: The Biodiversity Crisis",
-      "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/biology-2e/pages/47-1-the-biodiversity-crisis",
-      "roles": [
-        "Exact topic link · Biology 2e · Section 47.1"
-      ],
-      "topicIds": [
-        "atlas008_biodiversity_monitoring"
       ],
       "sourceClass": "academic",
       "format": "HTML chapter section"
