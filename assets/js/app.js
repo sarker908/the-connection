@@ -143,6 +143,7 @@ async function openTopic(id){
  '<div class="reader-image-wrap"><div class="detail-image reader-image" id="detailImage"></div><span class="reader-image-caption" id="imageCaption">A visual reference for this subject</span></div>'+
  '<div class="reader-body">'+
  '<div class="reader-eyebrow"><span>'+esc(n.category.toUpperCase())+'</span><span>FIELD NOTES · '+esc((n.type||"SUBJECT").toUpperCase())+'</span><span> '+readMinutes+' MIN READ</span></div>'+
+ '<nav class="reader-breadcrumbs" aria-label="Subject location"><a href="#explore" class="reader-breadcrumb-home">Explore subjects</a><span aria-hidden="true">/</span><a href="#atlas" class="reader-breadcrumb-category" data-reader-category="'+esc(n.category)+'">'+esc(n.category)+'</a><span aria-hidden="true">/</span><span aria-current="page">'+esc(n.title)+'</span></nav>'+
  '<h2 class="reader-title">'+esc(n.title)+'</h2><p class="reader-deck">'+esc(n.short||n.description)+'</p>'+
  '<div class="reader-facts reader-facts-expanded">'+
  '<div><small>DATE / PERIOD</small><strong>'+esc(year)+'</strong></div>'+
@@ -166,8 +167,10 @@ async function openTopic(id){
  const panel=$("#detailPanel");panel.classList.add("open");panel.scrollTop=0;
  // Phase 2: a compact, context-aware contents rail for long subject articles.
  const readerBody=$("#detailContent .reader-body");
+ const tocSections=[];
  if(readerBody){
   const sections=[...readerBody.querySelectorAll(":scope > .reader-section, :scope > .reader-sources")];
+  tocSections.push(...sections);
   const tocItems=sections.map((section,index)=>{
    const heading=section.querySelector("h3");
    const label=section.querySelector(".reader-section-label");
@@ -188,8 +191,27 @@ async function openTopic(id){
    else readerBody.prepend(toc);
   }
  }
+ const breadcrumb=$("#detailContent .reader-breadcrumbs");
+ breadcrumb?.addEventListener("click",event=>{
+  const categoryLink=event.target.closest("[data-reader-category]");
+  if(categoryLink){event.preventDefault();const category=categoryLink.dataset.readerCategory;closeDetail();selectCollection(category,true);return}
+  if(event.target.closest(".reader-breadcrumb-home"))closeDetail();
+ });
  const progress=$("#readerProgressBar");
- const updateProgress=()=>{const max=panel.scrollHeight-panel.clientHeight;const ratio=max>0?Math.min(1,Math.max(0,panel.scrollTop/max)):0;if(progress)progress.style.width=(ratio*100)+"%";};
+ const tocLinks=[...document.querySelectorAll("#detailContent .reader-toc-links a")];
+ const updateProgress=()=>{
+  const max=panel.scrollHeight-panel.clientHeight;
+  const ratio=max>0?Math.min(1,Math.max(0,panel.scrollTop/max)):0;
+  if(progress)progress.style.width=(ratio*100)+"%";
+  let activeSection=tocSections[0];
+  const panelTop=panel.getBoundingClientRect().top+120;
+  tocSections.forEach(section=>{if(section.getBoundingClientRect().top<=panelTop)activeSection=section});
+  tocLinks.forEach(link=>{
+   const active=!!activeSection&&link.getAttribute("href")==="#"+activeSection.id;
+   link.classList.toggle("is-current",active);
+   if(active)link.setAttribute("aria-current","location");else link.removeAttribute("aria-current");
+  });
+ };
  panel.onscroll=updateProgress;updateProgress();
  $("#saveTopic").onclick=()=>toggleSave(id);
  loadMedia(n,$("#detailImage")).then(media=>{
