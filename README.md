@@ -4,11 +4,13 @@
 
 ## Current collection
 
-- **2354 subjects** across **512 collections**
-- **1775 relationships** connecting subjects across disciplines
+- **2,854 subjects** across **565 collections**
+- **1,775 relationships** connecting subjects across disciplines
 - **132 historical milestones**
 - **81 biographical profiles**
-- **2615 unique source records** in the structured source register
+- **2,608 source-register records** (including alternate reading formats, not all independent sources)
+
+The catalogue is not a quality score. The latest automated audit records 163 research-enriched subjects, 958 review-pending subjects and 1,733 starter subjects. All 310 claim records still await independent editorial review. The audit also identifies 500 starter outlines that need substantive research. See the [Phase 2 editorial roadmap](PHASE_2_ROADMAP.md) for the next research batch and quality standards.
 
 The atlas includes global history, science, culture and technology alongside a deeper collection on Bengal and Bangladesh.
 
