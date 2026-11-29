@@ -55,6 +55,21 @@ const report = {
 };
 console.log("THE CONNECTION · CONTENT QUALITY AUDIT");
 console.log(JSON.stringify(report, null, 2));
+console.log("\nNEXT 100 STARTER SUBJECTS FOR RESEARCH");
+const starterBacklog = nodes
+  .filter((node) => node.contentStatus === "starter")
+  .sort((a, b) => (a.category || "").localeCompare(b.category || "") || (a.title || "").localeCompare(b.title || ""))
+  .slice(0, 100);
+for (const node of starterBacklog) {
+  console.log(JSON.stringify({
+    id: node.id,
+    title: node.title,
+    category: node.category,
+    short: node.short,
+    description: node.description,
+    wiki: node.wiki
+  }));
+}
 console.log("\nCOLLECTIONS WITH THE MOST STARTER CONTENT");
 for (const row of categoryRows.slice(0, 20)) {
   console.log(`${row.category}: ${row.starter}/${row.count} starter subjects`);
