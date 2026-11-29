@@ -208,22 +208,22 @@ Six additional references were added: five peer-reviewed research articles and o
 
 ### Current content-quality snapshot
 
-The automated audit on 30 November 2026 reported:
+The automated audit after Batch 021 on 30 November 2026 reported:
 
 | Measure | Current count |
 | --- | ---: |
 | Subjects | 2,866 |
 | Collections | 565 |
 | Relationships | 1,817 |
-| Source records | 2,687 |
-| Claim-level records | 415 |
-| Starter subjects | 1,692 |
+| Source records | 2,731 |
+| Claim-level records | 635 |
+| Starter subjects | 1,582 |
 | Review-pending subjects | 958 |
-| Research-enriched subjects | 216 |
-| Generic starter descriptions | 1,227 |
+| Research-enriched subjects | 326 |
+| Generic starter descriptions | 1,117 |
 | Wikipedia search-only subject links | 490 |
-| Academic source records | 119 |
-| Institutional source records | 263 |
+| Academic source records | 127 |
+| Institutional source records | 297 |
 
 Structural checks found no missing required subject fields, duplicate subject IDs, duplicate source URLs or broken claim references. These checks confirm data integrity, not the factual correctness of all content.
 
