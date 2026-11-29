@@ -5,7 +5,7 @@ function applySiteTheme(theme){
  document.documentElement.dataset.theme=dark?"dark":"light";
  try{localStorage.setItem("tc-theme",dark?"dark":"light")}catch(error){}
  const button=$("#themeToggle"),meta=$("#themeColorMeta");
- if(button){button.setAttribute("aria-pressed",String(dark));button.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");const icon=button.querySelector(".theme-toggle-icon"),label=button.querySelector(".theme-toggle-label");if(icon)icon.textContent=dark?"☀":"☾";if(label)label.textContent=dark?"Light":"Dark"}
+ if(button){button.setAttribute("aria-checked",String(dark));button.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode")}
  if(meta)meta.setAttribute("content",dark?"#171c1b":"#f4f2e9");
 }
 function initSiteTheme(){
