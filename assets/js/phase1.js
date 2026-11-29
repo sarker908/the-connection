@@ -70,7 +70,7 @@
   return list;
  }
   function card(n){
-   return '<button type="button" class="explore-subject-card" data-explore-subject="'+safe(n.id)+'"><span class="explore-card-meta">'+safe(n.category||"General")+(n.year?" · "+safe(n.year):"")+'</span><strong>'+safe(n.title)+'</strong><span class="explore-card-summary">'+safe(n.short||n.description||"Open this subject to explore its story and connections.")+'</span><span class="explore-card-open">Explore subject ↗</span></button>';
+   return '<button type="button" class="explore-subject-card" data-explore-subject="'+safe(n.id)+'" data-field-theme="'+fieldTheme(n.category)+'"'+fieldStyle(n.category)+'><span class="explore-card-meta">'+safe(n.category||"General")+(n.year?" · "+safe(n.year):"")+'</span><strong>'+safe(n.title)+'</strong><span class="explore-card-summary">'+safe(n.short||n.description||"Open this subject to explore its story and connections.")+'</span><span class="explore-card-open">Explore subject ↗</span></button>';
   }
  function render(){
   const host=$("#exploreContent"),count=$("#exploreResultCount"),hint=$("#exploreModeHint"),more=$("#exploreMoreWrap");
@@ -83,7 +83,7 @@
   if(mode==="categories"&&!q){
    const grouped=new Map();list.forEach(n=>{const name=n.category||"Uncategorised";grouped.set(name,(grouped.get(name)||[]).concat(n))});
    const cards=[...grouped.entries()].filter(([name])=>(activeCategory==="all"||name===activeCategory));
-   host.innerHTML='<div class="explore-category-grid">'+cards.map(([name,items])=>'<button type="button" class="explore-category-card" data-explore-category="'+safe(name)+'"><span class="explore-category-letter">'+safe(name.slice(0,1))+'</span><strong>'+safe(name)+'</strong><small>'+items.length.toLocaleString()+' SUBJECTS</small><span class="explore-category-examples">'+items.slice(0,3).map(n=>safe(n.title)).join(" · ")+'</span></button>').join("")+'</div>';
+   host.innerHTML='<div class="explore-category-grid">'+cards.map(([name,items])=>'<button type="button" class="explore-category-card" data-explore-category="'+safe(name)+'" data-field-theme="'+fieldTheme(name)+'"'+fieldStyle(name)+'><span class="explore-category-letter">'+safe(name.slice(0,1))+'</span><strong>'+safe(name)+'</strong><small>'+items.length.toLocaleString()+' SUBJECTS</small><span class="explore-category-examples">'+items.slice(0,3).map(n=>safe(n.title)).join(" · ")+'</span></button>').join("")+'</div>';
    return;
   }
   if(mode==="alphabet"&&!q){
