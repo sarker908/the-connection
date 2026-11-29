@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "batch": "batch-014",
+  "updated": "2026-11-29",
+  "editorialNote": "Editorial refinement of nine existing water-resource and renewable-energy subjects. Revisions strengthen operational distinctions, limitations, monitoring requirements and planning trade-offs. Nine additional traceability claims reuse the subject-specific institutional references already recorded in Batch 012; no duplicate source records are introduced. All claims remain pending independent editorial review.",
+  "method": "Retain the original subject scope and source aliases. Improve explanations with decision-relevant context and limitations; do not imply that installed capacity equals output, that well yield proves sustainable groundwater use, or that treatment alone guarantees safe water at the point of consumption.",
+  "updates": [
+    {
+      "id": "atlas_water_resources_groundwater_hydrology",
+      "title": "Groundwater hydrology",
+      "category": "Water Resources",
+      "type": "Historical development",
+      "icon": "💧",
+      "short": "Groundwater hydrology examines how water enters, moves through and leaves saturated soil and rock. Aquifers store and transmit water through connected pores and fractures, while recharge, permeability and geological structure govern flow. Groundwater may sustain wells, springs, wetlands and river baseflow, but pumping can lower water tables, reduce streamflow, draw in saline water or contribute to land subsidence. A well that produces water today is not proof that abstraction is sustainable. Assessment therefore combines water-level trends, pumping records, recharge estimates, water quality and links to surface water.",
+      "description": "Groundwater hydrology examines how water enters, moves through and leaves saturated soil and rock. Aquifers store and transmit water through connected pores and fractures, while recharge, permeability and geological structure govern flow. Groundwater may sustain wells, springs, wetlands and river baseflow, but pumping can lower water tables, reduce streamflow, draw in saline water or contribute to land subsidence. A well that produces water today is not proof that abstraction is sustainable. Assessment therefore combines water-level trends, pumping records, recharge estimates, water quality and links to surface water.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Groundwater%20hydrology",
+      "collectionDescription": "The science and management of freshwater systems and water infrastructure.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-014"
+    },
+    {
+      "id": "atlas_water_resources_river_basin_planning",
+      "title": "River basin planning",
+      "category": "Water Resources",
+      "type": "Methods and approaches",
+      "icon": "💧",
+      "short": "A river basin is the land area draining to a shared river network and outlet. Water, sediment, pollution and ecological effects move through this connected system, so upstream land and infrastructure decisions can change downstream flows and risks. Basin planning coordinates water allocation, environmental flows, pollution control, flood and drought management, land use and community participation. It must account for seasonal variability, competing needs and cross-border governance where rivers are shared. A plan is an adaptive process supported by monitoring and negotiated institutions, not a one-time engineering blueprint.",
+      "description": "A river basin is the land area draining to a shared river network and outlet. Water, sediment, pollution and ecological effects move through this connected system, so upstream land and infrastructure decisions can change downstream flows and risks. Basin planning coordinates water allocation, environmental flows, pollution control, flood and drought management, land use and community participation. It must account for seasonal variability, competing needs and cross-border governance where rivers are shared. A plan is an adaptive process supported by monitoring and negotiated institutions, not a one-time engineering blueprint.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=River%20basin%20planning",
+      "collectionDescription": "The science and management of freshwater systems and water infrastructure.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-014"
+    },
+    {
+      "id": "atlas_water_resources_drinking_water_treatment",
+      "title": "Drinking water treatment",
+      "category": "Water Resources",
+      "type": "Practical applications",
+      "icon": "💧",
+      "short": "Drinking-water treatment uses source protection and multiple barriers to reduce microbial, chemical and physical hazards. Depending on the raw water, treatment may include screening, coagulation, sedimentation, filtration, disinfection and specialized contaminant removal. The correct process depends on local water chemistry, pathogens, operating capacity and distribution conditions. Treatment at a plant is not enough if water is re-contaminated during storage or delivery. WHO's risk-based approach links health targets, water safety plans, operational monitoring and independent surveillance from catchment to consumer.",
+      "description": "Drinking-water treatment uses source protection and multiple barriers to reduce microbial, chemical and physical hazards. Depending on the raw water, treatment may include screening, coagulation, sedimentation, filtration, disinfection and specialized contaminant removal. The correct process depends on local water chemistry, pathogens, operating capacity and distribution conditions. Treatment at a plant is not enough if water is re-contaminated during storage or delivery. WHO's risk-based approach links health targets, water safety plans, operational monitoring and independent surveillance from catchment to consumer.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Drinking%20water%20treatment",
+      "collectionDescription": "The science and management of freshwater systems and water infrastructure.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-014"
+    },
+    {
+      "id": "atlas_water_resources_water_quality_monitoring",
+      "title": "Water quality monitoring",
+      "category": "Water Resources",
+      "type": "Tools and techniques",
+      "icon": "💧",
+      "short": "Water-quality monitoring measures whether water is suitable for a defined use, such as drinking, irrigation, industry, recreation or ecosystem health. Programmes select parameters and sampling locations based on likely pollution sources and the decisions results must support. Measurements may include microbes, turbidity, pH, dissolved oxygen, nutrients, salinity, metals and organic contaminants. A single sample is only a snapshot: rainfall, tides, seasons and discharge events can change conditions. Reliable interpretation requires documented methods, laboratory quality assurance, repeated sampling and comparison with relevant health or environmental criteria.",
+      "description": "Water-quality monitoring measures whether water is suitable for a defined use, such as drinking, irrigation, industry, recreation or ecosystem health. Programmes select parameters and sampling locations based on likely pollution sources and the decisions results must support. Measurements may include microbes, turbidity, pH, dissolved oxygen, nutrients, salinity, metals and organic contaminants. A single sample is only a snapshot: rainfall, tides, seasons and discharge events can change conditions. Reliable interpretation requires documented methods, laboratory quality assurance, repeated sampling and comparison with relevant health or environmental criteria.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Water%20quality%20monitoring",
+      "collectionDescription": "The science and management of freshwater systems and water infrastructure.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-014"
+    },
+    {
+      "id": "atlas_water_resources_drought_management",
+      "title": "Drought management",
+      "category": "Water Resources",
+      "type": "Current challenges",
+      "icon": "💧",
+      "short": "Drought develops over time and can affect rainfall, soil moisture, rivers, reservoirs, groundwater, crops, ecosystems and health at different rates. Meteorological, agricultural and hydrological drought describe related but distinct conditions, so one indicator cannot represent every impact. Effective management combines monitoring and early warning with demand planning, efficient irrigation, protection of essential supplies and support for affected livelihoods. Groundwater may buffer a short dry spell, but prolonged pumping can shift the problem into aquifer depletion. Plans should specify triggers, responsible institutions and priorities before shortages become acute.",
+      "description": "Drought develops over time and can affect rainfall, soil moisture, rivers, reservoirs, groundwater, crops, ecosystems and health at different rates. Meteorological, agricultural and hydrological drought describe related but distinct conditions, so one indicator cannot represent every impact. Effective management combines monitoring and early warning with demand planning, efficient irrigation, protection of essential supplies and support for affected livelihoods. Groundwater may buffer a short dry spell, but prolonged pumping can shift the problem into aquifer depletion. Plans should specify triggers, responsible institutions and priorities before shortages become acute.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Drought%20management",
+      "collectionDescription": "The science and management of freshwater systems and water infrastructure.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-014"
+    },
+    {
+      "id": "atlas_renewable_energy_systems_solar_photovoltaics",
+      "title": "Solar photovoltaics",
+      "category": "Renewable Energy Systems",
+      "type": "Foundations and key ideas",
+      "icon": "☀️",
+      "short": "Solar photovoltaic (PV) cells convert sunlight directly into electricity using semiconductor materials. Modules combine cells, while inverters convert direct current into alternating current for buildings or the grid. Output changes with sunlight, temperature, shading, orientation and equipment condition, so installed capacity is not the same as electricity generated. Project planning also considers rooftops or land availability, grid connection, maintenance, panel end-of-life and supply chains. PV can serve homes, businesses and utility-scale plants, but high deployment requires system planning for variable output and network capacity.",
+      "description": "Solar photovoltaic (PV) cells convert sunlight directly into electricity using semiconductor materials. Modules combine cells, while inverters convert direct current into alternating current for buildings or the grid. Output changes with sunlight, temperature, shading, orientation and equipment condition, so installed capacity is not the same as electricity generated. Project planning also considers rooftops or land availability, grid connection, maintenance, panel end-of-life and supply chains. PV can serve homes, businesses and utility-scale plants, but high deployment requires system planning for variable output and network capacity.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Solar%20photovoltaics",
+      "collectionDescription": "Technologies and systems for generating energy from replenishable sources.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-014"
+    },
+    {
+      "id": "atlas_renewable_energy_systems_onshore_wind_energy",
+      "title": "Onshore wind energy",
+      "category": "Renewable Energy Systems",
+      "type": "Methods and approaches",
+      "icon": "☀️",
+      "short": "Onshore wind turbines use aerodynamic forces on rotor blades to drive a generator. Electricity output depends strongly on wind speed and turbine operating limits, making resource measurement and site selection central to project design. Wind farms also need transmission access, transport routes, construction planning and engagement with nearby communities. Environmental assessment considers birds, bats, habitats, noise and cumulative effects. Because wind output varies over time and location, reliable integration uses forecasting, transmission, flexible demand, storage where useful and coordination with other generators.",
+      "description": "Onshore wind turbines use aerodynamic forces on rotor blades to drive a generator. Electricity output depends strongly on wind speed and turbine operating limits, making resource measurement and site selection central to project design. Wind farms also need transmission access, transport routes, construction planning and engagement with nearby communities. Environmental assessment considers birds, bats, habitats, noise and cumulative effects. Because wind output varies over time and location, reliable integration uses forecasting, transmission, flexible demand, storage where useful and coordination with other generators.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Onshore%20wind%20energy",
+      "collectionDescription": "Technologies and systems for generating energy from replenishable sources.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-014"
+    },
+    {
+      "id": "atlas_renewable_energy_systems_hydropower_systems",
+      "title": "Hydropower systems",
+      "category": "Renewable Energy Systems",
+      "type": "Practical applications",
+      "icon": "☀️",
+      "short": "Hydropower converts the energy of flowing or falling water into electricity through turbines and generators. Reservoir, run-of-river and pumped-storage facilities serve different purposes and have different operating patterns. Generation depends on water flow and hydraulic head, so drought, seasonal rainfall, sediment and competing water demands affect output. Assessment must consider river connectivity, fish, sediment transport, land and livelihood impacts, dam safety and cumulative basin effects. Hydropower can provide flexible generation or storage, but benefits and environmental and social costs vary substantially by site and design.",
+      "description": "Hydropower converts the energy of flowing or falling water into electricity through turbines and generators. Reservoir, run-of-river and pumped-storage facilities serve different purposes and have different operating patterns. Generation depends on water flow and hydraulic head, so drought, seasonal rainfall, sediment and competing water demands affect output. Assessment must consider river connectivity, fish, sediment transport, land and livelihood impacts, dam safety and cumulative basin effects. Hydropower can provide flexible generation or storage, but benefits and environmental and social costs vary substantially by site and design.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Hydropower%20systems",
+      "collectionDescription": "Technologies and systems for generating energy from replenishable sources.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-014"
+    },
+    {
+      "id": "atlas_renewable_energy_systems_renewable_energy_integration",
+      "title": "Renewable energy integration",
+      "category": "Renewable Energy Systems",
+      "type": "Emerging directions",
+      "icon": "☀️",
+      "short": "Renewable-energy integration is the planning and operation needed to use growing amounts of variable generation, especially solar and wind, while maintaining reliable electricity. Options include stronger transmission and distribution, better forecasting, flexible generation and demand, storage, interconnection, updated grid codes and market changes. No single measure solves every system's needs: the best mix depends on when and where electricity is generated and consumed, existing network constraints and available resources. Integration is a system-wide challenge involving technology, institutions, investment and operations.",
+      "description": "Renewable-energy integration is the planning and operation needed to use growing amounts of variable generation, especially solar and wind, while maintaining reliable electricity. Options include stronger transmission and distribution, better forecasting, flexible generation and demand, storage, interconnection, updated grid codes and market changes. No single measure solves every system's needs: the best mix depends on when and where electricity is generated and consumed, existing network constraints and available resources. Integration is a system-wide challenge involving technology, institutions, investment and operations.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Renewable%20energy%20integration",
+      "collectionDescription": "Technologies and systems for generating energy from replenishable sources.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-014"
+    }
+  ],
+  "claims": [
+    {
+      "id": "b14-clm-001",
+      "subjectId": "atlas_water_resources_groundwater_hydrology",
+      "claim": "Groundwater sustainability cannot be judged from well yield alone; abstraction must be considered alongside recharge, water-level trends, water quality and connections to surface water.",
+      "sourceIds": [
+        "b12-src-015",
+        "b12-src-016"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b14-clm-002",
+      "subjectId": "atlas_water_resources_river_basin_planning",
+      "claim": "River-basin decisions should be evaluated across upstream and downstream users, environmental flows, water quality and seasonal changes rather than by individual projects alone.",
+      "sourceIds": [
+        "b12-src-017",
+        "b12-src-018"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b14-clm-003",
+      "subjectId": "atlas_water_resources_drinking_water_treatment",
+      "claim": "Safe drinking water requires risk management across the whole supply chain; treatment-plant performance alone cannot prevent contamination during distribution, transport or household storage.",
+      "sourceIds": [
+        "b12-src-019",
+        "b12-src-020"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b14-clm-004",
+      "subjectId": "atlas_water_resources_water_quality_monitoring",
+      "claim": "A water-quality result is meaningful only when sampling design, analytical quality, timing and the intended use of the water are considered together.",
+      "sourceIds": [
+        "b12-src-019",
+        "b12-src-021"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b14-clm-005",
+      "subjectId": "atlas_water_resources_drought_management",
+      "claim": "Drought indicators describe different parts of the water system and can reach critical levels at different times; monitoring should combine rainfall, soil moisture, streamflow and groundwater where relevant.",
+      "sourceIds": [
+        "b12-src-022",
+        "b12-src-017"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b14-clm-006",
+      "subjectId": "atlas_renewable_energy_systems_solar_photovoltaics",
+      "claim": "Solar PV capacity and actual electricity generation are different measures because output varies with sunlight, temperature, shading, orientation and system availability.",
+      "sourceIds": [
+        "b12-src-023",
+        "b12-src-024"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b14-clm-007",
+      "subjectId": "atlas_renewable_energy_systems_onshore_wind_energy",
+      "claim": "Wind-farm feasibility depends on more than average wind speed; grid access, transport, environmental effects, community impacts and variability all influence project outcomes.",
+      "sourceIds": [
+        "b12-src-025",
+        "b12-src-026"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b14-clm-008",
+      "subjectId": "atlas_renewable_energy_systems_hydropower_systems",
+      "claim": "Hydropower's dispatchability and storage potential are site- and design-dependent; reservoir operations, river ecology, sediment and competing water uses must be assessed together.",
+      "sourceIds": [
+        "b12-src-027",
+        "b12-src-024"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b14-clm-009",
+      "subjectId": "atlas_renewable_energy_systems_renewable_energy_integration",
+      "claim": "The value of storage, transmission, demand response and flexible generation depends on the timing and location of renewable output and electricity demand, not simply on installed renewable capacity.",
+      "sourceIds": [
+        "b12-src-026",
+        "b12-src-024"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    }
+  ]
+}
