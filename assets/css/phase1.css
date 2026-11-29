@@ -419,3 +419,79 @@ body.atlas-menu-open{overflow:hidden}
 :root[data-theme="dark"] .explore-category-examples,:root[data-theme="dark"] .explore-card-meta,:root[data-theme="dark"] .explore-control-label,:root[data-theme="dark"] .collection-more{color:#aeb9af}
 :root[data-theme="dark"] .atlas-menu-head,:root[data-theme="dark"] .atlas-menu-section{border-color:#39443e}
 :root[data-theme="dark"] .atlas-menu-toggle>span{background:#e8e8df}
+
+
+/* Dark-mode contrast fixes for discovery, reader and navigation layers */
+:root[data-theme="dark"] .explore-select span,
+:root[data-theme="dark"] .explore-control-label,
+:root[data-theme="dark"] .explore-results-meta,
+:root[data-theme="dark"] .explore-empty,
+:root[data-theme="dark"] .explore-alpha a,
+:root[data-theme="dark"] .explore-alpha-more,
+:root[data-theme="dark"] .explore-search-result span,
+:root[data-theme="dark"] .reader-toc-label,
+:root[data-theme="dark"] .collection-tile-examples,
+:root[data-theme="dark"] .collection-saved-toggle,
+:root[data-theme="dark"] .reader-related-filter,
+:root[data-theme="dark"] .reader-bridge-path strong,
+:root[data-theme="dark"] .reader-bridge-path>span,
+:root[data-theme="dark"] .reader-bridge-card>small,
+:root[data-theme="dark"] .network-controls label,
+:root[data-theme="dark"] .network-map-footer,
+:root[data-theme="dark"] .atlas-menu-category summary small,
+:root[data-theme="dark"] .atlas-menu-empty,
+:root[data-theme="dark"] .reader-breadcrumbs,
+:root[data-theme="dark"] .reader-breadcrumbs a,
+:root[data-theme="dark"] .reader-key-term dd,
+:root[data-theme="dark"] .reader-questions{color:#bdc9c0!important}
+:root[data-theme="dark"] .explore-subject-card .explore-card-meta,
+:root[data-theme="dark"] .explore-category-letter,
+:root[data-theme="dark"] .explore-letter-group h3,
+:root[data-theme="dark"] .explore-search-group>small,
+:root[data-theme="dark"] .explore-letter-item span:last-child,
+:root[data-theme="dark"] .mobile-explore-dock a span:first-child,
+:root[data-theme="dark"] .mobile-explore-dock button span:first-child,
+:root[data-theme="dark"] .reader-bridge-index,
+:root[data-theme="dark"] .personalized-card-index,
+:root[data-theme="dark"] .reader-section-label{color:#f0a27f!important}
+:root[data-theme="dark"] .explore-search input,
+:root[data-theme="dark"] .explore-select select,
+:root[data-theme="dark"] .network-controls select,
+:root[data-theme="dark"] .atlas-menu-search input{background:#18211d!important;color:#f1f4ef!important;border-color:#65776a!important}
+:root[data-theme="dark"] .explore-search input::placeholder,
+:root[data-theme="dark"] .atlas-menu-search input::placeholder{color:#b5c0b7!important}
+:root[data-theme="dark"] .explore-mode,
+:root[data-theme="dark"] .explore-view,
+:root[data-theme="dark"] .personalized-refresh,
+:root[data-theme="dark"] .atlas-menu-toggle,
+:root[data-theme="dark"] .atlas-menu-close,
+:root[data-theme="dark"] .atlas-menu-footer button,
+:root[data-theme="dark"] .path-surprise-button,
+:root[data-theme="dark"] .reader-toc-links a,
+:root[data-theme="dark"] .reader-related-filter,
+:root[data-theme="dark"] .collection-saved-toggle{background:#26312c!important;color:#eaf0e9!important;border-color:#58685d!important}
+:root[data-theme="dark"] .explore-mode[aria-pressed=true],
+:root[data-theme="dark"] .explore-view[aria-pressed=true],
+:root[data-theme="dark"] .atlas-menu-footer button:last-child,
+:root[data-theme="dark"] .reader-toc-links a.is-current,
+:root[data-theme="dark"] .reader-related-filter.is-active,
+:root[data-theme="dark"] .collection-saved-toggle.is-active{background:#d98f70!important;color:#171c1b!important;border-color:#d98f70!important}
+:root[data-theme="dark"] .explore-subject-card .explore-card-summary,
+:root[data-theme="dark"] .personalized-card-summary,
+:root[data-theme="dark"] .personalized-privacy,
+:root[data-theme="dark"] .reader-prose,
+:root[data-theme="dark"] .reader-deck,
+:root[data-theme="dark"] .atlas-menu-intro,
+:root[data-theme="dark"] .atlas-menu-links a,
+:root[data-theme="dark"] .atlas-menu-topic-list button,
+:root[data-theme="dark"] .collection-subject-summary{color:#cbd5cd!important}
+:root[data-theme="dark"] .network-edge-label{fill:#d3ded5;stroke:#222b27}
+:root[data-theme="dark"] .network-node-category,
+:root[data-theme="dark"] .network-center-caption{fill:#c4d0c6}
+:root[data-theme="dark"] .network-controls select option{background:#202825;color:#e8e8df}
+:root[data-theme="dark"] .reader-bridge-path button,
+:root[data-theme="dark"] .reader-related-item,
+:root[data-theme="dark"] .reader-source-link{color:#edf3ed}
+:root[data-theme="dark"] .reader-bridge-path button:hover,
+:root[data-theme="dark"] .atlas-menu-links a:hover,
+:root[data-theme="dark"] .atlas-menu-topic-list button:hover{color:#ffd0ad}
