@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "batch": "batch-016",
+  "updated": "2026-11-29",
+  "editorialNote": "Regional knowledge systems: six additional place-specific agricultural, water-management and pastoral systems documented by FAO and public agencies. Coverage spans Sri Lanka, Kerala and Odisha in India, Tanzania, Kenya and São Tomé and Príncipe. These entries distinguish community-specific practices and their contemporary pressures; all claims remain pending independent editorial review.",
+  "method": "Use FAO GIAHS documentation and government sources as institutional starting points. Avoid flattening diverse communities into single traditions, romanticizing systems, or separating technical practices from their political and livelihood contexts. Independent and community-informed review remains required.",
+  "nodes": [
+    {
+      "id": "atlas_global_knowledge_sri_lanka_tank_cascade",
+      "title": "Sri Lankan tank cascade systems",
+      "category": "Geography",
+      "type": "Traditional water-management system",
+      "icon": "💧",
+      "short": "Interconnected village reservoirs in Sri Lanka's dry zone that collect, store and distribute seasonal water across a shared watershed.",
+      "description": "Sri Lanka's dry-zone tank cascade systems link a sequence of small reservoirs along natural drainage lines within a micro-catchment. Water overflowing from an upstream tank can enter the next reservoir, while sluices distribute stored water to paddy fields and other uses. The wider landscape includes forests, village settlements, home gardens, upland fields and ecological buffer areas. The system has developed through long interaction between communities and their environment, and its operation depends on maintenance, local institutions, rainfall patterns and the condition of connected habitats. It is not simply a chain of reservoirs: the watershed and its land uses are part of the water-management system.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Tank+cascade+system+Sri+Lanka",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-016"
+    },
+    {
+      "id": "atlas_global_knowledge_kuttanad_below_sea_farming",
+      "title": "Kuttanad below-sea-level farming",
+      "category": "Food & Agriculture",
+      "type": "Wetland agricultural system",
+      "icon": "🌾",
+      "short": "A farming and fishing landscape in Kerala, India, where paddy is cultivated in reclaimed low-lying wetlands protected by managed bunds.",
+      "description": "Kuttanad in Kerala is a wetland landscape where rice cultivation takes place in reclaimed fields below sea level. The system combines paddy areas, garden lands, canals, backwaters and inland fisheries. Farmers construct and maintain bunds around polders, remove water when needed and coordinate field-level management through local institutions. Rice cultivation is connected with fishing, livestock and home gardens, so the landscape cannot be understood as a single-crop system. Flood exposure, salinity, water quality, infrastructure and the cost of maintaining bunds and pumping all shape its future. Its practices are locally adapted and should not be copied elsewhere without hydrological and social assessment.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Kuttanad+Below+Sea+Level+Farming+System",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-016"
+    },
+    {
+      "id": "atlas_global_knowledge_koraput_traditional_agriculture",
+      "title": "Koraput traditional agriculture",
+      "category": "Food & Agriculture",
+      "type": "Indigenous agricultural knowledge system",
+      "icon": "🌱",
+      "short": "A diverse farming and forest-use landscape in Odisha, India, shaped by the knowledge and practices of local Adivasi communities.",
+      "description": "Koraput in Odisha is recognized by FAO as a Globally Important Agricultural Heritage System. Its locally varied agricultural practices connect small fields, rice and millet diversity, forest resources and community knowledge. FAO documentation describes farmer-maintained crop diversity, seed selection, food gathering and the relationship between cultivated land and surrounding forests. The region includes distinct Adivasi communities whose practices should not be collapsed into one generic tradition. Documentation also records pressures such as mining, deforestation, changing land use and rural poverty. Any account of the system must foreground community rights, livelihood needs and the role of local custodians in decisions about conservation and development.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Koraput+traditional+agriculture",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-016"
+    },
+    {
+      "id": "atlas_global_knowledge_kihamba_agroforestry",
+      "title": "Kihamba agroforestry of the Chagga",
+      "category": "Environment",
+      "type": "Indigenous agroforestry system",
+      "icon": "🌳",
+      "short": "A multilayered home-garden and farming system on Mount Kilimanjaro that combines trees, crops, livestock and managed water channels.",
+      "description": "The Kihamba system is associated with Chagga communities on the slopes of Mount Kilimanjaro in Tanzania. Farms are arranged in multiple vegetation layers, with trees providing shade and useful products above crops such as coffee, bananas, yams and other food plants. Livestock and forest resources are integrated into the wider livelihood system, while water channels support cultivation on the mountain slopes. The system reflects detailed local knowledge and long-term adaptation to a particular montane environment. Its continuity is affected by land pressure, changing livelihoods, water availability and the ability of younger generations to sustain farming knowledge. It should be described as a living community-managed system, not as an unchanging relic.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Kihamba+agroforestry+Chagga",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-016"
+    },
+    {
+      "id": "atlas_global_knowledge_maasai_pastoralist_heritage",
+      "title": "Maasai pastoralist heritage in East Africa",
+      "category": "Culture",
+      "type": "Pastoralist knowledge and livelihood system",
+      "icon": "🐄",
+      "short": "Community-specific pastoral and agro-pastoral practices in Kenya and Tanzania that respond to variable grazing, water and wildlife conditions.",
+      "description": "FAO documents designated Maasai pastoralist heritage systems in southern Kenya and northern Tanzania. These systems combine livestock keeping with detailed knowledge of grazing conditions, water availability, wildlife and seasonal variation. Mobility, herd composition and social rules can help households respond to variable resources, although the strategies differ between communities and places. Pastoralism is also shaped by land tenure, conservation policy, infrastructure, markets, conflict and climate pressures. It is inaccurate to treat all Maasai communities as having one uniform system or to romanticize mobility while overlooking contemporary constraints and political rights.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Maasai+pastoralism",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-016"
+    },
+    {
+      "id": "atlas_global_knowledge_sao_tome_cocoa_agroforestry",
+      "title": "Cocoa agroforestry in São Tomé and Príncipe",
+      "category": "Food & Agriculture",
+      "type": "Tropical agroforestry system",
+      "icon": "🍫",
+      "short": "A multilayered cocoa-growing system that combines shade trees, food crops and local farming knowledge across the islands.",
+      "description": "The cocoa agroforestry system of São Tomé and Príncipe was designated by FAO as a Globally Important Agricultural Heritage System in 2024. Cocoa is cultivated within a diverse landscape that can include shade trees, bananas, breadfruit, taro and other useful plants. The layered arrangement supports multiple products and connects export production with household food and livelihoods. The system's history is inseparable from Portuguese colonial rule, forced labour and unequal plantation economies; current cooperative and farmer-led initiatives operate within that legacy. Biodiversity and livelihood benefits depend on land access, fair value distribution, farm management and the continuing agency of local producers.",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Sao+Tome+and+Principe+cocoa+agroforestry",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-016"
+    }
+  ],
+  "sources": [
+    {
+      "id": "b16-src-001",
+      "title": "The Cascaded Tank-Village System in the Dry Zone of Sri Lanka",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/giahs/giahs-around-the-world/sri-lanka-cascaded-tank-village-system/en",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_sri_lanka_tank_cascade"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b16-src-002",
+      "title": "Tank cascade systems of Sri Lanka: Resilient rural landscapes for people, food and nature",
+      "publisher": "FAO; CGIAR; GEF Healthy Landscapes Project",
+      "url": "https://www.fao.org/family-farming/detail/en/c/1756975/",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_sri_lanka_tank_cascade"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b16-src-003",
+      "title": "Kuttanad Below Sea Level Farming System",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/giahs/giahs-around-the-world/india-kuttanad-farming-system/en",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_kuttanad_below_sea_farming"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b16-src-004",
+      "title": "Kuttanad Below Sea Level Farming System",
+      "publisher": "Food and Agriculture Organization of the United Nations; M. S. Swaminathan Research Foundation",
+      "url": "https://www.fao.org/agroecology/in-action/detail/kuttanad-below-sea-level-farming-system/en",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_kuttanad_below_sea_farming"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b16-src-005",
+      "title": "Koraput Traditional Agriculture",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/giahs/giahs-around-the-world/india-koraput/en",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_koraput_traditional_agriculture"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b16-src-006",
+      "title": "National Policy to Promote Globally Important Agricultural Heritage Systems Sites in India",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2158029&lang=2&noshow=1&reg=48",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_koraput_traditional_agriculture"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b16-src-007",
+      "title": "Shimbwe Juu Kihamba Agro-forestry Heritage Site",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/giahs/around-the-world/detail/tanzania-shimbwe/",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_kihamba_agroforestry"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b16-src-008",
+      "title": "Traditional knowledge secures a future for young farmers: Kihamba protect the future of forests and farmers on the slopes of Kilimanjaro",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/newsroom/story/Traditional-knowledge-secures-a-future-for-young-farmers/",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_kihamba_agroforestry"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b16-src-009",
+      "title": "Oldonyonokie/Olkeri Maasai Pastoralist Heritage, Kenya",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/giahs/giahs-around-the-world/kenya-maasai/en",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_maasai_pastoralist_heritage"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b16-src-010",
+      "title": "Engaresero Maasai Pastoralist Heritage Area, Tanzania",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/giahs/around-the-world/detail/tanzania-maasai-system/en",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_maasai_pastoralist_heritage"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b16-src-011",
+      "title": "Cocoa Agroforestry System in Sao Tome and Principe",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/giahs/giahs-around-the-world/sao-tome-and-principe-cocoa-agroforestry-system/en",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_sao_tome_cocoa_agroforestry"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b16-src-012",
+      "title": "Sao Tome and Principe among three new sites recognized as Globally Important Agricultural Heritage Systems",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/africa/news-stories/news-detail/sao-tome-and-principe-among-three-new-sites-recognized-as-globally-important-agricultural-heritage-systems-%28giahs%29/",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_global_knowledge_sao_tome_cocoa_agroforestry"
+      ],
+      "sourceClass": "institutional"
+    }
+  ],
+  "claims": [
+    {
+      "id": "b16-clm-001",
+      "subjectId": "atlas_global_knowledge_sri_lanka_tank_cascade",
+      "claim": "Sri Lanka's dry-zone tank cascade systems connect a sequence of reservoirs along natural drainage lines within a micro-catchment.",
+      "sourceIds": [
+        "b16-src-001",
+        "b16-src-002"
+      ],
+      "claimType": "historical-or-contextual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b16-clm-002",
+      "subjectId": "atlas_global_knowledge_sri_lanka_tank_cascade",
+      "claim": "The wider cascade landscape includes paddy fields, forests, settlements and ecological buffer areas that contribute to system function.",
+      "sourceIds": [
+        "b16-src-001",
+        "b16-src-002"
+      ],
+      "claimType": "historical-or-contextual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b16-clm-003",
+      "subjectId": "atlas_global_knowledge_kuttanad_below_sea_farming",
+      "claim": "Kuttanad combines below-sea-level paddy cultivation with fisheries, gardens and a network of wetlands and waterways.",
+      "sourceIds": [
+        "b16-src-003",
+        "b16-src-004"
+      ],
+      "claimType": "historical-or-contextual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b16-clm-004",
+      "subjectId": "atlas_global_knowledge_kuttanad_below_sea_farming",
+      "claim": "Bund maintenance, water control and coordination among farmers are important components of the Kuttanad farming system.",
+      "sourceIds": [
+        "b16-src-003",
+        "b16-src-004"
+      ],
+      "claimType": "historical-or-contextual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b16-clm-005",
+      "subjectId": "atlas_global_knowledge_koraput_traditional_agriculture",
+      "claim": "FAO recognizes Koraput traditional agriculture as a heritage system linking local farming practices, crop diversity and forest management.",
+      "sourceIds": [
+        "b16-src-005",
+        "b16-src-006"
+      ],
+      "claimType": "historical-or-contextual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b16-clm-006",
+      "subjectId": "atlas_global_knowledge_koraput_traditional_agriculture",
+      "claim": "Koraput includes distinct Adivasi communities and agricultural practices; it should not be represented as a single uniform tradition.",
+      "sourceIds": [
+        "b16-src-005",
+        "b16-src-006"
+      ],
+      "claimType": "historical-or-contextual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b16-clm-007",
+      "subjectId": "atlas_global_knowledge_kihamba_agroforestry",
+      "claim": "The Chagga Kihamba system on Mount Kilimanjaro uses multilayered agroforestry that combines food crops, trees and other livelihood resources.",
+      "sourceIds": [
+        "b16-src-007",
+        "b16-src-008"
+      ],
+      "claimType": "historical-or-contextual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b16-clm-008",
+      "subjectId": "atlas_global_knowledge_kihamba_agroforestry",
+      "claim": "FAO documents Kihamba farms as a locally adapted system shaped by traditional knowledge and water channels on the mountain slopes.",
+      "sourceIds": [
+        "b16-src-007",
+        "b16-src-008"
+      ],
+      "claimType": "historical-or-contextual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b16-clm-009",
+      "subjectId": "atlas_global_knowledge_maasai_pastoralist_heritage",
+      "claim": "FAO documents Maasai agro-pastoral heritage systems in southern Kenya and northern Tanzania, shaped by local grazing, water and wildlife conditions.",
+      "sourceIds": [
+        "b16-src-009",
+        "b16-src-010"
+      ],
+      "claimType": "historical-or-contextual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b16-clm-010",
+      "subjectId": "atlas_global_knowledge_maasai_pastoralist_heritage",
+      "claim": "Maasai pastoralist livelihoods are shaped by contemporary land, policy, market and climate pressures as well as environmental knowledge.",
+      "sourceIds": [
+        "b16-src-009",
+        "b16-src-010"
+      ],
+      "claimType": "historical-or-contextual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b16-clm-011",
+      "subjectId": "atlas_global_knowledge_sao_tome_cocoa_agroforestry",
+      "claim": "São Tomé and Príncipe's cocoa agroforestry system combines cocoa with shade trees and other crops and was designated a FAO GIAHS in 2024.",
+      "sourceIds": [
+        "b16-src-011",
+        "b16-src-012"
+      ],
+      "claimType": "historical-or-contextual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b16-clm-012",
+      "subjectId": "atlas_global_knowledge_sao_tome_cocoa_agroforestry",
+      "claim": "The system's history includes colonial exploitation and unequal plantation economies, while contemporary farmer initiatives shape its future.",
+      "sourceIds": [
+        "b16-src-011",
+        "b16-src-012"
+      ],
+      "claimType": "historical-or-contextual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    }
+  ]
+}
