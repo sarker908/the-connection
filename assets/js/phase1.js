@@ -22,6 +22,14 @@
     const link=document.createElement("a");link.href="#explore";link.textContent="Explore";nav.prepend(link);
    }
   }
+  const masthead=$(".masthead");
+  if(masthead&&!$("#atlasMenuToggle")){
+   const toggle=document.createElement("button");toggle.id="atlasMenuToggle";toggle.type="button";toggle.className="atlas-menu-toggle";toggle.setAttribute("aria-label","Open website menu");toggle.setAttribute("aria-expanded","false");toggle.setAttribute("aria-controls","atlasMenu");toggle.innerHTML='<span></span><span></span><span></span><b>Menu</b>';
+   masthead.insertBefore(toggle,masthead.firstChild);
+   const drawer=document.createElement("div");drawer.id="atlasMenu";drawer.className="atlas-menu-overlay";drawer.hidden=true;
+   drawer.innerHTML='<aside class="atlas-menu-panel" role="dialog" aria-modal="true" aria-labelledby="atlasMenuTitle"><div class="atlas-menu-head"><div><p class="kicker">THE CONNECTION DIRECTORY</p><h2 id="atlasMenuTitle">Explore <em>everything.</em></h2><p class="atlas-menu-intro">Every subject, field and major destination in one place.</p></div><button type="button" class="atlas-menu-close" aria-label="Close menu">×</button></div><nav class="atlas-menu-links" aria-label="Website sections"><a href="#daily">Today’s discovery</a><a href="#on-this-day">On this day</a><a href="#journeys">Follow a thread</a><a href="#stories">Editor’s picks</a><a href="#your-discoveries">Your next discoveries</a><a href="#explore">All subjects directory</a><a href="#atlas">Collections</a><a href="#connection-map">Connection map</a><a href="#timeline">History & people</a></nav><div class="atlas-menu-directory"><div class="atlas-menu-directory-head"><div><small>THE COMPLETE SUBJECT INDEX</small><strong id="atlasMenuCount">All topics</strong></div><label class="atlas-menu-search"><span>⌕</span><input id="atlasMenuSearch" type="search" placeholder="Search all topics..." autocomplete="off" aria-label="Search all topics in menu"></label></div><div id="atlasMenuTopics" class="atlas-menu-topics"><p>Loading the subject directory…</p></div></div><div class="atlas-menu-footer"><button type="button" id="atlasMenuSaved">♡ Saved subjects</button><button type="button" id="atlasMenuSearchAll">Open full directory ↗</button></div></aside>';
+   document.body.appendChild(drawer);
+  }
   const journeys=$("#journeys"),stories=$("#stories");
   const heroExplore=document.querySelector('.hero-links a.solid-link[href="#stories"]');if(heroExplore)heroExplore.href="#explore";
   if(journeys&&stories&&!$("#explore")){
@@ -41,6 +49,28 @@
   const map=new Map();
   directorySubjects.forEach(n=>{const name=n.category||"Uncategorised";map.set(name,(map.get(name)||[]).concat(n))});
   return [...map.entries()].sort((a,b)=>a[0].localeCompare(b[0]));
+ }
+ function closeAtlasMenu(){
+  const overlay=$("#atlasMenu"),toggle=$("#atlasMenuToggle");
+  if(!overlay||overlay.hidden)return;
+  overlay.hidden=true;document.body.classList.remove("atlas-menu-open");
+  toggle?.setAttribute("aria-expanded","false");toggle?.setAttribute("aria-label","Open website menu");toggle?.focus();
+ }
+ function renderAtlasMenuTopics(){
+  const host=$("#atlasMenuTopics"),count=$("#atlasMenuCount");if(!host)return;
+  const q=$("#atlasMenuSearch")?.value||"";
+  const groups=categories().map(([name,items])=>[name,items.filter(n=>matchesQuery([n.title,n.category,n.short,n.description,n.type],q))]).filter(([,items])=>items.length);
+  const total=groups.reduce((sum,[,items])=>sum+items.length,0);
+  if(count)count.textContent=total.toLocaleString()+" of "+directorySubjects.length.toLocaleString()+" topics";
+  if(!total){host.innerHTML='<p class="atlas-menu-empty">No topics match that search. Try another keyword.</p>';return}
+  host.innerHTML=groups.map(([name,items])=>'<details class="atlas-menu-category"><summary><span>'+safe(name)+'</span><small>'+items.length.toLocaleString()+' topics</small></summary><div class="atlas-menu-topic-list">'+items.map(n=>'<button type="button" data-menu-topic="'+safe(n.id)+'">'+safe(n.title)+'</button>').join("")+'</div></details>').join("");
+  if(q)host.querySelectorAll("details").forEach(el=>el.open=true);
+ }
+ function openAtlasMenu(){
+  const overlay=$("#atlasMenu"),toggle=$("#atlasMenuToggle");if(!overlay)return;
+  overlay.hidden=false;document.body.classList.add("atlas-menu-open");
+  toggle?.setAttribute("aria-expanded","true");toggle?.setAttribute("aria-label","Close website menu");
+  renderAtlasMenuTopics();$("#atlasMenuSearch")?.focus();
  }
  function filtered(){
   const q=($("#exploreQuery")?.value||"").trim().toLowerCase();
@@ -98,6 +128,19 @@
  function init(){
   directorySubjects=uniqueSubjects();
   if(!directorySubjects.length)return false;
+  $("#atlasMenuToggle")?.addEventListener("click",()=>$("#atlasMenu")?.hidden?openAtlasMenu():closeAtlasMenu());
+  $("#atlasMenu .atlas-menu-close")?.addEventListener("click",closeAtlasMenu);
+  $("#atlasMenu")?.addEventListener("click",e=>{
+   if(e.target===$("#atlasMenu")){closeAtlasMenu();return}
+   const topic=e.target.closest("[data-menu-topic]");
+   if(topic){closeAtlasMenu();openTopic(topic.dataset.menuTopic);return}
+   if(e.target.closest(".atlas-menu-links a"))closeAtlasMenu();
+  });
+  $("#atlasMenuSearch")?.addEventListener("input",renderAtlasMenuTopics);
+  $("#atlasMenuSaved")?.addEventListener("click",()=>{closeAtlasMenu();$("#savedBtn")?.click()});
+  $("#atlasMenuSearchAll")?.addEventListener("click",()=>{closeAtlasMenu();$("#explore")?.scrollIntoView({behavior:"smooth"});$("#exploreQuery")?.focus()});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#atlasMenu")?.hidden)closeAtlasMenu()});
+
   const count=$("#exploreCount");if(count)count.textContent=directorySubjects.length.toLocaleString()+"+";
   const select=$("#exploreCategory");
   if(select)select.innerHTML='<option value="all">All fields</option>'+categories().map(([name,items])=>'<option value="'+safe(name)+'">'+safe(name)+' · '+items.length+'</option>').join("");
