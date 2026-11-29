@@ -120,8 +120,18 @@ The batch reuses existing references rather than duplicating source-register ent
 - [x] Publish the Phase 2 research scope before editing the subject content.
 - [x] Complete Batch 012 research and claim-level references for 25 existing subjects.
 - [x] Improve or add only well-supported cross-disciplinary relationships (Batch 013: 42 explanatory links).
-- [ ] Run structural, editorial and deployment checks for Batch 013 and Batch 014.
+- [x] Run structural and editorial checks for Batch 013 and Batch 014; GitHub Actions integrity and Pages deployment completed successfully on 29 November 2026.
 - [ ] Conduct independent review before marking any subject as reviewed.
+
+## Research Batch 015 · Global knowledge coverage
+
+- [x] Add six regionally grounded subjects covering Bangladesh, the Andes, Mexico, Ecuador and African pastoralist communities, plus a global framing of Indigenous forest stewardship.
+- [x] Add 12 institutional references and 12 claim-level traceability records.
+- [x] Include place-specific context and limitations; avoid treating distinct knowledge traditions as interchangeable or timeless.
+- [x] Integrate Batch 015 subjects, sources and claims into the website loader, structural validator and content-quality audit.
+- [ ] Conduct community-informed and independent editorial review before marking any claim or subject as reviewed.
+
+The batch is a focused first step in global coverage, not an exhaustive survey of Indigenous or regional knowledge systems. Documentation should respect community rights, consent and knowledge ownership.
 
 ## Sources used to establish the initial research direction
 
