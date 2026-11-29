@@ -1,0 +1,147 @@
+/* The Connection · Phase 1 discovery layer */
+(()=>{
+ "use strict";
+ const $=s=>document.querySelector(s);
+ const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ const uniqueSubjects=()=>{
+  const seen=new Set();
+  return (Array.isArray(nodes)?nodes:[]).filter(n=>n&&n.id&&n.title&&!seen.has(n.id)&&seen.add(n.id));
+ };
+ let mode="all",view="grid",limit=48,activeCategory="all";
+ let directorySubjects=[];
+ function injectLayout(){
+  const nav=$(".main-nav");
+  if(nav){
+   const discover=nav.querySelector('a[href="#stories"]');
+   if(discover){discover.href="#explore";discover.textContent="Explore";}
+   if(!nav.querySelector('a[href="#explore"]')){
+    const link=document.createElement("a");link.href="#explore";link.textContent="Explore";nav.prepend(link);
+   }
+  }
+  const journeys=$("#journeys"),stories=$("#stories");
+  if(journeys&&stories&&!$("#explore")){
+   const section=document.createElement("section");
+   section.id="explore";section.className="explore-section";
+   section.innerHTML='<div class="explore-inner"><div class="explore-heading"><div><p class="kicker">THE OPEN KNOWLEDGE DIRECTORY</p><h2>Find your next <em>curiosity.</em></h2><p>Browse the atlas your way. Start with a field of knowledge, jump to a letter, or explore every subject in one searchable directory.</p></div><div class="explore-total"><strong id="exploreCount">—</strong><span>SUBJECTS TO EXPLORE</span></div></div><div class="explore-toolbar"><label class="explore-search"><span>⌕</span><input id="exploreQuery" type="search" placeholder="Search every subject..." autocomplete="off" aria-label="Search all subjects in the directory"></label><label class="explore-select"><span>FILTER BY FIELD</span><select id="exploreCategory"><option value="all">All fields</option></select></label><label class="explore-select"><span>SORT SUBJECTS</span><select id="exploreSort"><option value="az">A to Z</option><option value="za">Z to A</option><option value="category">By field</option></select></label></div><div class="explore-mode-row"><div class="explore-modes" role="group" aria-label="Choose browsing mode"><button class="explore-mode" data-mode="all" aria-pressed="true">All subjects</button><button class="explore-mode" data-mode="categories" aria-pressed="false">By category</button><button class="explore-mode" data-mode="alphabet" aria-pressed="false">A–Z index</button></div><div class="explore-view-switch" role="group" aria-label="Choose subject layout"><button class="explore-view" data-view="grid" aria-pressed="true">Grid</button><button class="explore-view" data-view="list" aria-pressed="false">List</button></div></div><div class="explore-results-meta"><span id="exploreResultCount" aria-live="polite">Loading subjects...</span><span id="exploreModeHint">Browse the full atlas</span></div><div id="exploreContent"></div><div class="explore-more-wrap" id="exploreMoreWrap"></div></div>';
+   stories.parentNode.insertBefore(section,stories);
+  }
+  if(!$(".mobile-explore-dock")){
+   const dock=document.createElement("nav");dock.className="mobile-explore-dock";dock.setAttribute("aria-label","Quick navigation");
+   dock.innerHTML='<a href="#"><span>⌂</span><span>Home</span></a><a href="#explore"><span>⌕</span><span>Explore</span></a><a href="#atlas"><span>▦</span><span>Collections</span></a><button type="button" id="mobileSavedShortcut"><span>♡</span><span>Saved</span></button>';
+   document.body.appendChild(dock);
+   $("#mobileSavedShortcut").addEventListener("click",()=>$("#savedBtn")?.click());
+  }
+ }
+ function categories(){
+  const map=new Map();
+  directorySubjects.forEach(n=>{const name=n.category||"Uncategorised";map.set(name,(map.get(name)||[]).concat(n))});
+  return [...map.entries()].sort((a,b)=>a[0].localeCompare(b[0]));
+ }
+ function filtered(){
+  const q=($("#exploreQuery")?.value||"").trim().toLowerCase();
+  const category=$("#exploreCategory")?.value||"all";
+  let list=directorySubjects.filter(n=>(category==="all"||(n.category||"Uncategorised")===category)&&(!q||[n.title,n.short,n.description,n.category,n.type,n.year].filter(Boolean).join(" ").toLowerCase().includes(q)));
+  const sort=$("#exploreSort")?.value||"az";
+  list.sort((a,b)=>sort==="za"?b.title.localeCompare(a.title):sort==="category"?(String(a.category).localeCompare(String(b.category))||a.title.localeCompare(b.title)):a.title.localeCompare(b.title));
+  return list;
+ }
+ function card(n){
+  return '<button type="button" class="explore-subject-card" data-explore-subject="'+safe(n.id)+'"><span class="explore-card-meta">'+safe(n.category||"General")+(n.year?" · "+safe(n.year):"")+'</span><strong>'+safe(n.title)+'</strong><span class="explore-card-summary">'+safe(n.short||n.description||"Open this subject to explore its story and connections.")+'</span><span class="explore-card-open">Explore subject ↗</span></button>';
+ }
+ function render(){
+  const host=$("#exploreContent"),count=$("#exploreResultCount"),hint=$("#exploreModeHint"),more=$("#exploreMoreWrap");
+  if(!host)return;
+  const list=filtered(),q=($("#exploreQuery")?.value||"").trim();
+  count.textContent=list.length.toLocaleString()+" subjects"+(activeCategory!=="all"?" in "+activeCategory:"");
+  hint.textContent=q?"Search results":mode==="categories"?"Choose a field to explore":mode==="alphabet"?"Jump to a letter":"Browse the full atlas";
+  more.innerHTML="";
+  host.className="";
+  if(mode==="categories"&&!q){
+   const cards=categories().filter(([name,items])=>(activeCategory==="all"||name===activeCategory));
+   host.innerHTML='<div class="explore-category-grid">'+cards.map(([name,items])=>'<button type="button" class="explore-category-card" data-explore-category="'+safe(name)+'"><span class="explore-category-letter">'+safe(name.slice(0,1))+'</span><strong>'+safe(name)+'</strong><small>'+items.length.toLocaleString()+' SUBJECTS</small><span class="explore-category-examples">'+items.slice(0,3).map(n=>safe(n.title)).join(" · ")+'</span></button>').join("")+'</div>';
+   return;
+  }
+  if(mode==="alphabet"&&!q){
+   const groups=new Map();
+   list.forEach(n=>{const letter=(n.title.trim()[0]||"#").toUpperCase();if(!groups.has(letter))groups.set(letter,[]);groups.get(letter).push(n)});
+   const letters=[...groups.keys()].sort((a,b)=>a.localeCompare(b));
+   host.innerHTML='<nav class="explore-alpha" aria-label="Jump to subject letter">'+letters.map(letter=>'<a href="#explore-letter-'+encodeURIComponent(letter)+'">'+safe(letter)+'</a>').join("")+'</nav>'+letters.map(letter=>'<section class="explore-letter-group" id="explore-letter-'+safe(letter)+'"><h3>'+safe(letter)+'</h3><div class="explore-letter-items">'+groups.get(letter).map(n=>'<button type="button" class="explore-letter-item" data-explore-subject="'+safe(n.id)+'"><span>'+safe(n.title)+'</span><span>↗</span></button>').join("")+'</div></section>').join("");
+   return;
+  }
+  const shown=list.slice(0,limit);
+  host.className="explore-subject-grid"+(view==="list"?" is-list":"");
+  host.innerHTML=shown.map(card).join("")||'<div class="explore-empty">No subjects match those filters. Try another search or clear the field filter.</div>';
+  if(list.length>limit){
+   const button=document.createElement("button");button.className="explore-more";button.type="button";button.textContent="Show "+Math.min(48,list.length-limit)+" more subjects";
+   button.addEventListener("click",()=>{limit+=48;render()});more.appendChild(button);
+  }
+  const note=document.createElement("span");note.className="explore-control-label";note.textContent="Showing "+Math.min(limit,list.length)+" of "+list.length;more.appendChild(note);
+ }
+ function setMode(next){
+  mode=next;limit=48;
+  document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.mode===mode)));
+  const viewSwitch=$(".explore-view-switch");if(viewSwitch)viewSwitch.hidden=mode!=="all";
+  render();
+ }
+ function openCategory(name){
+  activeCategory=name;
+  const select=$("#exploreCategory");if(select)select.value=name;
+  setMode("all");
+  $("#explore")?.scrollIntoView({behavior:"smooth",block:"start"});
+ }
+ function init(){
+  directorySubjects=uniqueSubjects();
+  if(!directorySubjects.length)return false;
+  const count=$("#exploreCount");if(count)count.textContent=directorySubjects.length.toLocaleString()+"+";
+  const select=$("#exploreCategory");
+  if(select)select.innerHTML='<option value="all">All fields</option>'+categories().map(([name,items])=>'<option value="'+safe(name)+'">'+safe(name)+' · '+items.length+'</option>').join("");
+  render();
+  $("#exploreQuery")?.addEventListener("input",()=>{limit=48;render()});
+  select?.addEventListener("change",()=>{activeCategory=select.value;limit=48;render()});
+  $("#exploreSort")?.addEventListener("change",()=>{limit=48;render()});
+  document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.mode)));
+  document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>{view=b.dataset.view;document.querySelectorAll("[data-view]").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.view===view)));render()}));
+  $("#exploreContent")?.addEventListener("click",e=>{
+   const subject=e.target.closest("[data-explore-subject]");if(subject){openTopic(subject.dataset.exploreSubject);return}
+   const category=e.target.closest("[data-explore-category]");if(category)openCategory(category.dataset.exploreCategory);
+  });
+  $("#exploreMoreWrap")?.addEventListener("click",e=>{if(e.target.closest(".explore-more"))return});
+  const searchInput=$("#globalSearch");
+  if(searchInput){
+   searchInput.oninput=()=>renderGlobalSearch(searchInput.value);
+  }
+  const searchResults=$("#searchResults");
+  if(searchResults)searchResults.addEventListener("click",e=>{
+   const item=e.target.closest("[data-global-kind]");if(!item)return;
+   const kind=item.dataset.globalKind,id=item.dataset.id,category=item.dataset.category;
+   if(kind==="subject"&&id){closeSearch();openTopic(id)}
+   else if(kind==="collection"&&category){closeSearch();selectCollection(category,true)}
+   else if(kind==="history"&&id){const event=(historyData.events||[]).find(x=>String(x.sort)===id);if(event?.topicId){closeSearch();openTopic(event.topicId)}}
+   else if(kind==="person"&&id){const person=(historyData.people||[]).find((x,i)=>String(i)===id);if(person?.topicId){closeSearch();openTopic(person.topicId)}}
+  });
+  const savedBtn=$("#savedBtn");if(savedBtn)savedBtn.setAttribute("aria-label","Open saved subjects and recently viewed topics");
+  return true;
+ }
+ function renderGlobalSearch(value){
+  const host=$("#searchResults");if(!host)return;
+  const q=String(value||"").trim().toLowerCase();
+  if(!q){host.innerHTML='<p>Search across subjects, collections, people and historical events. Try “printing press”, “Buddhism” or “Alan Turing”.</p>';return}
+  const subjects=directorySubjects.filter(n=>[n.title,n.short,n.description,n.category,n.type].filter(Boolean).join(" ").toLowerCase().includes(q)).slice(0,6);
+  const collectionMatches=categories().filter(([name])=>name.toLowerCase().includes(q)).slice(0,4);
+  const people=(historyData.people||[]).map((p,i)=>({...p,__index:i})).filter(p=>(p.name+" "+p.role+" "+p.bio).toLowerCase().includes(q)).slice(0,4);
+  const events=(historyData.events||[]).map(e=>({...e,__key:String(e.sort)})).filter(e=>(e.title+" "+e.summary+" "+e.date+" "+(e.region||"")).toLowerCase().includes(q)).slice(0,4);
+  const group=(label,items,markup)=>items.length?'<section class="explore-search-group"><small>'+label+'</small>'+items.map(markup).join("")+'</section>':"";
+  host.innerHTML='<div class="explore-search-results">'+
+   group("Subjects",subjects,n=>'<button class="explore-search-result" data-global-kind="subject" data-id="'+safe(n.id)+'"><strong>'+safe(n.title)+'</strong><span>'+safe(n.category||"Subject")+'</span></button>')+
+   group("Collections",collectionMatches,([name,items])=>'<button class="explore-search-result" data-global-kind="collection" data-category="'+safe(name)+'"><strong>'+safe(name)+'</strong><span>'+items.length+' subjects</span></button>')+
+   group("People",people,p=>'<button class="explore-search-result" data-global-kind="person" data-id="'+p.__index+'"><strong>'+safe(p.name)+'</strong><span>'+safe(p.role||"Person")+'</span></button>')+
+   group("Historical events",events,e=>'<button class="explore-search-result" data-global-kind="history" data-id="'+safe(e.__key)+'"><strong>'+safe(e.title)+'</strong><span>'+safe(e.date||e.region||"History")+'</span></button>')+
+   '</div>'+(subjects.length+collectionMatches.length+people.length+events.length?"":'<p>No matches yet. Try a broader word or a different spelling.</p>');
+ }
+ injectLayout();
+ const start=()=>{
+  if(init())return;
+  requestAnimationFrame(start);
+ };
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
+})();
