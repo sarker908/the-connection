@@ -4,11 +4,11 @@
 
 ## Current collection
 
-- **2306 subjects** across **500 collections**
-- **1723 relationships** connecting subjects across disciplines
+- **2354 subjects** across **512 collections**
+- **1783 relationships** connecting subjects across disciplines
 - **132 historical milestones**
 - **81 biographical profiles**
-- **1435 unique source records** in the structured source register
+- **1459 unique source records** in the structured source register
 
 The atlas includes global history, science, culture and technology alongside a deeper collection on Bengal and Bangladesh.
 
@@ -161,3 +161,16 @@ This additive batch expands coverage of Southeast Asian political and maritime h
 ## Research batch 007: cross-disciplinary foundations
 
 Batch 007 adds 30 meaningful relationships and 22 claim-level source records across 11 existing foundational subjects: the Internet, the Web, Internet protocols, AI, semiconductors, climate, agriculture, evolution, DNA, writing and paper. It strengthens links between computing, communication, natural science, food systems and the history of knowledge without duplicating existing subject entries. Claims remain marked `editorial-review-pending`; references support traceability and further reading, not automatic verification. The batch is loaded additively by the existing application loader.
+
+
+## Research Batch 008: twelve new collections and open textbook references
+
+**Completed:** 29 November 2026  
+**New collections:** 12  
+**New subjects:** 48  
+**New relationships:** 60  
+**New source records:** 24
+
+Batch 008 adds collections in data science, nursing and allied health, business administration, accounting and finance, public administration and policy, environmental conservation, Earth systems, astronomy and space science, world literature, research methods, chemistry and materials science, and economics and development studies. Each new subject has two subject-mapped academic textbook references from OpenStax. The linked textbook pages provide free downloadable PDF editions, with availability and formats controlled by the publisher.
+
+**Editorial status:** review-pending. These are introductory subject entries with source pathways, not expert-reviewed articles. The source links do not imply that every statement has been independently verified. Claim-level provenance has not been asserted for this batch.
