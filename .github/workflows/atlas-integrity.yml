@@ -20,6 +20,6 @@ jobs:
         with:
           node-version: 22
       - name: Check JavaScript syntax
-        run: node --check assets/js/app.js
+        run: node --check assets/js/app.js && node --check assets/js/phase1.js
       - name: Validate atlas data and references
         run: node scripts/validate-atlas.mjs
