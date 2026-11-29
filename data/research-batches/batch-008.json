@@ -1,0 +1,1353 @@
+{
+  "schemaVersion": 1,
+  "batch": "batch-008",
+  "updated": "2026-11-29",
+  "editorialNote": "Additive expansion introducing 12 subject collections and 48 introductory subjects. Each subject is linked to two OpenStax academic textbook references whose book pages provide free PDF downloads. Entries are review-pending: source links support further reading but do not constitute claim-level verification or expert review.",
+  "nodes": [
+    {
+      "id": "atlas008_data_science",
+      "title": "Data Science",
+      "category": "Data Science & Analytics",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "An interdisciplinary field that combines statistics, computing and domain knowledge to extract useful insight from data.",
+      "description": "Data science uses structured processes to formulate questions, collect and prepare data, analyse patterns, evaluate uncertainty and communicate results. Its methods range from descriptive statistics to predictive modelling, and responsible practice includes privacy, bias and reproducibility.",
+      "wiki": "https://en.wikipedia.org/wiki/Data_Science",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How data is collected, analysed and interpreted to discover patterns and support decisions."
+    },
+    {
+      "id": "atlas008_data_visualization",
+      "title": "Data Visualization",
+      "category": "Data Science & Analytics",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The practice of representing data visually to reveal patterns, comparisons and uncertainty.",
+      "description": "Charts, maps and interactive graphics can make complex datasets easier to inspect. Effective visualisation matches the graphic to the data, labels scales clearly and avoids design choices that distort comparisons.",
+      "wiki": "https://en.wikipedia.org/wiki/Data_Visualization",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How data is collected, analysed and interpreted to discover patterns and support decisions."
+    },
+    {
+      "id": "atlas008_sampling",
+      "title": "Sampling and Survey Design",
+      "category": "Data Science & Analytics",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "Methods for selecting observations so that conclusions can be drawn about a larger population.",
+      "description": "Sampling design determines which members of a population can enter a study. Probability sampling supports defensible estimates when selection probabilities are known, while nonresponse, coverage gaps and measurement error can still bias results.",
+      "wiki": "https://en.wikipedia.org/wiki/Sampling_and_Survey_Design",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How data is collected, analysed and interpreted to discover patterns and support decisions."
+    },
+    {
+      "id": "atlas008_statistical_inference",
+      "title": "Statistical Inference",
+      "category": "Data Science & Analytics",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "Methods for using sample data to estimate quantities and assess hypotheses about populations.",
+      "description": "Statistical inference uses probability models to quantify uncertainty about population parameters. Confidence intervals and hypothesis tests depend on assumptions that should be examined rather than treated as automatic guarantees.",
+      "wiki": "https://en.wikipedia.org/wiki/Statistical_Inference",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How data is collected, analysed and interpreted to discover patterns and support decisions."
+    },
+    {
+      "id": "atlas008_human_anatomy",
+      "title": "Human Anatomy",
+      "category": "Nursing & Allied Health",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The study of the structures of the human body and how its parts are organised.",
+      "description": "Human anatomy examines the body from cells and tissues to organs and interacting systems. Structural knowledge supports clinical assessment, communication and understanding how injury or disease affects function.",
+      "wiki": "https://en.wikipedia.org/wiki/Human_Anatomy",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The knowledge, practice and systems involved in caring for people and improving health."
+    },
+    {
+      "id": "atlas008_human_physiology",
+      "title": "Human Physiology",
+      "category": "Nursing & Allied Health",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The study of how the body's cells, organs and systems perform their functions.",
+      "description": "Physiology explains processes such as circulation, respiration, digestion, movement and regulation. Body systems work together through feedback mechanisms that help maintain internal conditions within viable ranges.",
+      "wiki": "https://en.wikipedia.org/wiki/Human_Physiology",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The knowledge, practice and systems involved in caring for people and improving health."
+    },
+    {
+      "id": "atlas008_nursing_practice",
+      "title": "Nursing Practice",
+      "category": "Nursing & Allied Health",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "A professional discipline centred on evidence-informed care, safety and support for people across health settings.",
+      "description": "Nursing practice combines clinical knowledge, assessment, communication, ethical judgement and coordinated care. Professional standards emphasise patient dignity, safety, accurate documentation and continuing learning.",
+      "wiki": "https://en.wikipedia.org/wiki/Nursing_Practice",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The knowledge, practice and systems involved in caring for people and improving health."
+    },
+    {
+      "id": "atlas008_infection_prevention",
+      "title": "Infection Prevention and Control",
+      "category": "Nursing & Allied Health",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "Practices that reduce the spread of infectious agents in healthcare and community settings.",
+      "description": "Infection prevention combines hand hygiene, appropriate protective equipment, cleaning, vaccination, safe procedures and surveillance. Measures should be selected according to transmission routes and current public-health guidance.",
+      "wiki": "https://en.wikipedia.org/wiki/Infection_Prevention_and_Control",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The knowledge, practice and systems involved in caring for people and improving health."
+    },
+    {
+      "id": "atlas008_business_models",
+      "title": "Business Models",
+      "category": "Business Administration",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "Frameworks describing how an organisation creates, delivers and captures value.",
+      "description": "A business model explains the customers an organisation serves, the value it offers, the activities and resources required, and how revenue and costs fit together. Models change as technology, competition and customer needs evolve.",
+      "wiki": "https://en.wikipedia.org/wiki/Business_Models",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How organisations create value, coordinate people and make decisions in changing markets."
+    },
+    {
+      "id": "atlas008_entrepreneurship",
+      "title": "Entrepreneurship",
+      "category": "Business Administration",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The process of identifying opportunities and organising resources to create a new venture.",
+      "description": "Entrepreneurship involves testing assumptions, understanding customers, assembling resources and managing uncertainty. A promising idea becomes a viable venture only when evidence supports demand and a sustainable operating model.",
+      "wiki": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How organisations create value, coordinate people and make decisions in changing markets."
+    },
+    {
+      "id": "atlas008_operations_management",
+      "title": "Operations Management",
+      "category": "Business Administration",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The design and improvement of processes that produce goods or deliver services.",
+      "description": "Operations management coordinates capacity, quality, inventory, supply chains and workflows. Its central challenge is to deliver reliable outcomes while balancing cost, speed, flexibility and responsible use of resources.",
+      "wiki": "https://en.wikipedia.org/wiki/Operations_Management",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How organisations create value, coordinate people and make decisions in changing markets."
+    },
+    {
+      "id": "atlas008_organisational_strategy",
+      "title": "Organisational Strategy",
+      "category": "Business Administration",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The long-term choices through which an organisation positions itself and allocates resources.",
+      "description": "Strategy connects an organisation's purpose and external environment to a coherent set of choices. Analysis is useful only when it informs priorities, trade-offs, implementation and review.",
+      "wiki": "https://en.wikipedia.org/wiki/Organisational_Strategy",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How organisations create value, coordinate people and make decisions in changing markets."
+    },
+    {
+      "id": "atlas008_financial_accounting",
+      "title": "Financial Accounting",
+      "category": "Accounting & Finance",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The system for recording and reporting an organisation's financial activities.",
+      "description": "Financial accounting applies recognised standards to transactions and presents information through statements such as the balance sheet, income statement and cash-flow statement. Reports help users evaluate performance and financial position.",
+      "wiki": "https://en.wikipedia.org/wiki/Financial_Accounting",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How financial information is recorded, interpreted and used to allocate capital and manage risk."
+    },
+    {
+      "id": "atlas008_managerial_accounting",
+      "title": "Managerial Accounting",
+      "category": "Accounting & Finance",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The use of financial and operational information to support internal planning and decisions.",
+      "description": "Managerial accounting provides budgets, cost analysis, forecasts and performance measures for managers. Unlike general-purpose external reporting, its tools are designed around the decisions and needs of an organisation.",
+      "wiki": "https://en.wikipedia.org/wiki/Managerial_Accounting",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How financial information is recorded, interpreted and used to allocate capital and manage risk."
+    },
+    {
+      "id": "atlas008_corporate_finance",
+      "title": "Corporate Finance",
+      "category": "Accounting & Finance",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The study of how organisations fund operations, invest and manage financial resources.",
+      "description": "Corporate finance examines investment appraisal, financing choices, working capital and distributions. Decisions are shaped by expected cash flows, risk, time value of money and the interests of stakeholders.",
+      "wiki": "https://en.wikipedia.org/wiki/Corporate_Finance",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How financial information is recorded, interpreted and used to allocate capital and manage risk."
+    },
+    {
+      "id": "atlas008_financial_markets",
+      "title": "Financial Markets",
+      "category": "Accounting & Finance",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "Institutions and systems through which financial assets are issued, traded and priced.",
+      "description": "Financial markets connect savers, borrowers, investors and institutions. They support capital formation and risk transfer, while market stability depends on information, regulation, liquidity and trust.",
+      "wiki": "https://en.wikipedia.org/wiki/Financial_Markets",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How financial information is recorded, interpreted and used to allocate capital and manage risk."
+    },
+    {
+      "id": "atlas008_public_administration",
+      "title": "Public Administration",
+      "category": "Public Administration & Policy",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The organisation and management of public institutions and government programmes.",
+      "description": "Public administration turns laws and policy decisions into services, regulation and public programmes. It involves budgeting, personnel, accountability, implementation and coordination across levels of government.",
+      "wiki": "https://en.wikipedia.org/wiki/Public_Administration",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How public institutions design, implement and evaluate collective decisions and services."
+    },
+    {
+      "id": "atlas008_policy_analysis",
+      "title": "Policy Analysis",
+      "category": "Public Administration & Policy",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The systematic comparison of policy options, evidence, costs and likely consequences.",
+      "description": "Policy analysis defines a public problem, identifies alternatives and evaluates evidence about outcomes, distributional effects, feasibility and uncertainty. Transparent assumptions help decision-makers understand trade-offs.",
+      "wiki": "https://en.wikipedia.org/wiki/Policy_Analysis",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How public institutions design, implement and evaluate collective decisions and services."
+    },
+    {
+      "id": "atlas008_governance",
+      "title": "Governance",
+      "category": "Public Administration & Policy",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The processes and institutions through which collective decisions are made and authority is exercised.",
+      "description": "Governance includes formal government as well as the relationships among public agencies, communities, civil society and private organisations. Accountability, participation, rule of law and institutional capacity shape its quality.",
+      "wiki": "https://en.wikipedia.org/wiki/Governance",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How public institutions design, implement and evaluate collective decisions and services."
+    },
+    {
+      "id": "atlas008_public_budgeting",
+      "title": "Public Budgeting",
+      "category": "Public Administration & Policy",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The process of raising, allocating and monitoring public financial resources.",
+      "description": "Public budgets translate policy priorities into revenue and expenditure plans. Budget analysis considers fiscal sustainability, service needs, transparency and how spending benefits are distributed.",
+      "wiki": "https://en.wikipedia.org/wiki/Public_Budgeting",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How public institutions design, implement and evaluate collective decisions and services."
+    },
+    {
+      "id": "atlas008_conservation_biology",
+      "title": "Conservation Biology",
+      "category": "Environmental Science & Conservation",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The scientific study of biodiversity and approaches to preventing its loss.",
+      "description": "Conservation biology investigates threats to species, genetic diversity and ecosystems. It combines ecological research with protected areas, restoration, sustainable use and community participation.",
+      "wiki": "https://en.wikipedia.org/wiki/Conservation_Biology",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The interactions among living systems, human activity and the physical environment."
+    },
+    {
+      "id": "atlas008_ecosystem_services",
+      "title": "Ecosystem Services",
+      "category": "Environmental Science & Conservation",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The benefits people obtain from functioning ecosystems.",
+      "description": "Ecosystems support food production, water purification, climate regulation, pollination, cultural values and other benefits. The concept helps make human dependence on ecological processes visible in planning and policy.",
+      "wiki": "https://en.wikipedia.org/wiki/Ecosystem_Services",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The interactions among living systems, human activity and the physical environment."
+    },
+    {
+      "id": "atlas008_restoration_ecology",
+      "title": "Restoration Ecology",
+      "category": "Environmental Science & Conservation",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The science and practice of assisting the recovery of damaged ecosystems.",
+      "description": "Restoration ecology uses reference conditions, ecological processes and long-term monitoring to guide recovery. Successful projects account for local context, climate pressures, invasive species and the needs of affected communities.",
+      "wiki": "https://en.wikipedia.org/wiki/Restoration_Ecology",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The interactions among living systems, human activity and the physical environment."
+    },
+    {
+      "id": "atlas008_biodiversity_monitoring",
+      "title": "Biodiversity Monitoring",
+      "category": "Environmental Science & Conservation",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The repeated observation of species and ecosystems to understand ecological change.",
+      "description": "Monitoring programmes use field surveys, remote sensing, acoustic tools and genetic methods to track biodiversity. Consistent methods and transparent uncertainty are essential for interpreting trends.",
+      "wiki": "https://en.wikipedia.org/wiki/Biodiversity_Monitoring",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The interactions among living systems, human activity and the physical environment."
+    },
+    {
+      "id": "atlas008_earth_system",
+      "title": "Earth System Science",
+      "category": "Earth Systems Science",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "An integrated approach to understanding interactions among Earth's major physical and biological systems.",
+      "description": "Earth system science studies exchanges of energy and matter among the atmosphere, hydrosphere, geosphere, cryosphere and biosphere. Feedbacks and human influences can produce changes across regional and global scales.",
+      "wiki": "https://en.wikipedia.org/wiki/Earth_System_Science",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The interconnected physical processes that shape Earth's land, oceans, atmosphere and climate."
+    },
+    {
+      "id": "atlas008_hydrologic_cycle",
+      "title": "The Hydrologic Cycle",
+      "category": "Earth Systems Science",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The continuous movement of water through the atmosphere, land, oceans and living systems.",
+      "description": "Water moves through evaporation, transpiration, condensation, precipitation, infiltration, runoff and storage. The cycle links weather, ecosystems, agriculture and freshwater availability.",
+      "wiki": "https://en.wikipedia.org/wiki/The_Hydrologic_Cycle",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The interconnected physical processes that shape Earth's land, oceans, atmosphere and climate."
+    },
+    {
+      "id": "atlas008_plate_tectonics",
+      "title": "Plate Tectonics",
+      "category": "Earth Systems Science",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The theory that Earth's outer shell is divided into moving plates.",
+      "description": "Plate tectonics explains the distribution of earthquakes, volcanoes, mountain belts and ocean basins through the movement and interaction of lithospheric plates. Evidence comes from geology, seafloor studies and geophysical measurements.",
+      "wiki": "https://en.wikipedia.org/wiki/Plate_Tectonics",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The interconnected physical processes that shape Earth's land, oceans, atmosphere and climate."
+    },
+    {
+      "id": "atlas008_climate_system",
+      "title": "The Climate System",
+      "category": "Earth Systems Science",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The interacting atmosphere, oceans, land, ice and living systems that determine Earth's climate.",
+      "description": "Climate emerges from exchanges of energy, water and carbon among Earth's systems. Natural variability and human activities influence the system, while observations and models help assess changes and their causes.",
+      "wiki": "https://en.wikipedia.org/wiki/The_Climate_System",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The interconnected physical processes that shape Earth's land, oceans, atmosphere and climate."
+    },
+    {
+      "id": "atlas008_solar_system",
+      "title": "Solar System Science",
+      "category": "Astronomy & Space Science",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The study of the Sun, planets, moons, dwarf planets and smaller bodies bound by solar gravity.",
+      "description": "The solar system formed around the Sun and contains diverse worlds with different atmospheres, surfaces and histories. Space missions and telescopic observations reveal how these bodies formed and evolved.",
+      "wiki": "https://en.wikipedia.org/wiki/Solar_System_Science",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The observation and physical study of planets, stars, galaxies and the wider universe."
+    },
+    {
+      "id": "atlas008_stellar_evolution",
+      "title": "Stellar Evolution",
+      "category": "Astronomy & Space Science",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The life cycles of stars as they form, change and end in different ways.",
+      "description": "A star's evolution depends strongly on its initial mass and composition. Nuclear fusion powers much of its life, while its final state may be a white dwarf, neutron star or black hole.",
+      "wiki": "https://en.wikipedia.org/wiki/Stellar_Evolution",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The observation and physical study of planets, stars, galaxies and the wider universe."
+    },
+    {
+      "id": "atlas008_exoplanets",
+      "title": "Exoplanets",
+      "category": "Astronomy & Space Science",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "Planets that orbit stars beyond the Solar System.",
+      "description": "Astronomers detect exoplanets through methods such as transits and radial velocity measurements. Their properties help researchers compare planetary systems and investigate the conditions under which planets form.",
+      "wiki": "https://en.wikipedia.org/wiki/Exoplanets",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The observation and physical study of planets, stars, galaxies and the wider universe."
+    },
+    {
+      "id": "atlas008_cosmology",
+      "title": "Physical Cosmology",
+      "category": "Astronomy & Space Science",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The scientific study of the universe's origin, large-scale structure and evolution.",
+      "description": "Cosmology uses observations and physical theory to investigate the expanding universe, cosmic microwave background, galaxies and large-scale structure. Current models include open questions about dark matter and dark energy.",
+      "wiki": "https://en.wikipedia.org/wiki/Physical_Cosmology",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The observation and physical study of planets, stars, galaxies and the wider universe."
+    },
+    {
+      "id": "atlas008_world_literature",
+      "title": "World Literature",
+      "category": "World Literature & Literary Studies",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "Literary works studied across cultural and linguistic boundaries through translation and exchange.",
+      "description": "World literature explores how texts circulate, are translated and acquire new meanings in different settings. The field considers both local traditions and the networks that connect readers, writers and publishers.",
+      "wiki": "https://en.wikipedia.org/wiki/World_Literature",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "Literary works, forms and traditions examined across languages, periods and cultures."
+    },
+    {
+      "id": "atlas008_literary_translation",
+      "title": "Literary Translation",
+      "category": "World Literature & Literary Studies",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The interpretation and recreation of literary works in another language.",
+      "description": "Literary translation involves choices about meaning, voice, rhythm, style and cultural context. No translation is a simple word-for-word transfer; translators balance fidelity to a work with the possibilities of the receiving language.",
+      "wiki": "https://en.wikipedia.org/wiki/Literary_Translation",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "Literary works, forms and traditions examined across languages, periods and cultures."
+    },
+    {
+      "id": "atlas008_oral_literature",
+      "title": "Oral Literature",
+      "category": "World Literature & Literary Studies",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "Stories, songs, epics and other verbal arts transmitted through performance and memory.",
+      "description": "Oral literature is created and shared through spoken performance, often with variation between tellings. Recording, transcription and community-led scholarship can preserve examples while recognising that performance is a living practice.",
+      "wiki": "https://en.wikipedia.org/wiki/Oral_Literature",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "Literary works, forms and traditions examined across languages, periods and cultures."
+    },
+    {
+      "id": "atlas008_comparative_literature",
+      "title": "Comparative Literature",
+      "category": "World Literature & Literary Studies",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The study of literature across languages, cultures, media and intellectual traditions.",
+      "description": "Comparative literature examines texts in relation to other works, arts and ideas. It can reveal patterns of influence and difference while challenging assumptions that literary histories fit within single national boundaries.",
+      "wiki": "https://en.wikipedia.org/wiki/Comparative_Literature",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "Literary works, forms and traditions examined across languages, periods and cultures."
+    },
+    {
+      "id": "atlas008_research_design",
+      "title": "Research Design",
+      "category": "Research Methods & Scientific Inquiry",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The planning of a study so that its methods can answer a clearly defined question.",
+      "description": "Research design links a question to suitable observations, measurements and analysis. Choices about comparison groups, sampling, timing and measurement affect what conclusions a study can support.",
+      "wiki": "https://en.wikipedia.org/wiki/Research_Design",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How evidence is gathered, evaluated and communicated across the sciences and social sciences."
+    },
+    {
+      "id": "atlas008_experimental_methods",
+      "title": "Experimental Methods",
+      "category": "Research Methods & Scientific Inquiry",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "Approaches that manipulate variables under controlled conditions to investigate causal effects.",
+      "description": "Experiments compare outcomes under defined conditions, often using random assignment to reduce confounding. Ethical limits, external validity and implementation quality remain important when interpreting results.",
+      "wiki": "https://en.wikipedia.org/wiki/Experimental_Methods",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How evidence is gathered, evaluated and communicated across the sciences and social sciences."
+    },
+    {
+      "id": "atlas008_qualitative_research",
+      "title": "Qualitative Research",
+      "category": "Research Methods & Scientific Inquiry",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "Methods for understanding experiences, meanings, practices and social contexts in depth.",
+      "description": "Qualitative research uses approaches such as interviews, observation and document analysis. Researchers explain how participants and settings were selected and how interpretation was developed to support transparency.",
+      "wiki": "https://en.wikipedia.org/wiki/Qualitative_Research",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How evidence is gathered, evaluated and communicated across the sciences and social sciences."
+    },
+    {
+      "id": "atlas008_scientific_reproducibility",
+      "title": "Scientific Reproducibility",
+      "category": "Research Methods & Scientific Inquiry",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The ability to independently repeat or reanalyse research and assess whether findings are robust.",
+      "description": "Reproducibility is strengthened by clear methods, accessible data and code where appropriate, transparent analysis and independent replication. A failure to reproduce a result requires investigation rather than an automatic conclusion of misconduct.",
+      "wiki": "https://en.wikipedia.org/wiki/Scientific_Reproducibility",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How evidence is gathered, evaluated and communicated across the sciences and social sciences."
+    },
+    {
+      "id": "atlas008_chemical_bonding",
+      "title": "Chemical Bonding",
+      "category": "Chemistry & Materials Science",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The interactions that hold atoms and ions together in molecules and solids.",
+      "description": "Chemical bonding arises from electrostatic interactions and the distribution of electrons. Models such as ionic, covalent and metallic bonding help explain material properties, molecular shape and reactivity.",
+      "wiki": "https://en.wikipedia.org/wiki/Chemical_Bonding",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The composition, structure, properties and transformations of matter and materials."
+    },
+    {
+      "id": "atlas008_chemical_kinetics",
+      "title": "Chemical Kinetics",
+      "category": "Chemistry & Materials Science",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The study of reaction rates and the factors that influence them.",
+      "description": "Chemical kinetics investigates how concentration, temperature, catalysts and reaction mechanisms affect reaction rates. Rate laws are determined experimentally and help explain how reactions proceed.",
+      "wiki": "https://en.wikipedia.org/wiki/Chemical_Kinetics",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The composition, structure, properties and transformations of matter and materials."
+    },
+    {
+      "id": "atlas008_thermochemistry",
+      "title": "Thermochemistry",
+      "category": "Chemistry & Materials Science",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The study of heat and energy changes associated with chemical and physical processes.",
+      "description": "Thermochemistry uses concepts such as enthalpy and calorimetry to describe energy transfer. Conservation of energy provides the foundation for analysing heat absorbed or released in a process.",
+      "wiki": "https://en.wikipedia.org/wiki/Thermochemistry",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The composition, structure, properties and transformations of matter and materials."
+    },
+    {
+      "id": "atlas008_materials_science",
+      "title": "Materials Science",
+      "category": "Chemistry & Materials Science",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The study of relationships among the structure, processing, properties and performance of materials.",
+      "description": "Materials science connects atomic and microscopic structure to mechanical, electrical, thermal and chemical behaviour. This knowledge guides the development and selection of metals, ceramics, polymers and composites.",
+      "wiki": "https://en.wikipedia.org/wiki/Materials_Science",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "The composition, structure, properties and transformations of matter and materials."
+    },
+    {
+      "id": "atlas008_microeconomics",
+      "title": "Microeconomics",
+      "category": "Economics & Development Studies",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The study of choices made by households, firms and institutions and how they interact in markets.",
+      "description": "Microeconomics analyses incentives, supply and demand, market structures and resource allocation. Models simplify reality and are useful when their assumptions and limits are made explicit.",
+      "wiki": "https://en.wikipedia.org/wiki/Microeconomics",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How resources, incentives, institutions and policy shape economies and human development."
+    },
+    {
+      "id": "atlas008_macroeconomics",
+      "title": "Macroeconomics",
+      "category": "Economics & Development Studies",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The study of economy-wide outcomes such as output, employment, inflation and growth.",
+      "description": "Macroeconomics examines aggregate production, prices, labour markets, monetary and fiscal policy, and international flows. Different models illuminate different mechanisms and may disagree about policy effects.",
+      "wiki": "https://en.wikipedia.org/wiki/Macroeconomics",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How resources, incentives, institutions and policy shape economies and human development."
+    },
+    {
+      "id": "atlas008_development_economics",
+      "title": "Development Economics",
+      "category": "Economics & Development Studies",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The study of economic change, poverty, inequality and improvements in living standards.",
+      "description": "Development economics investigates how institutions, education, health, infrastructure, markets and public policy influence long-term well-being. Economic growth is one measure, but it does not capture every dimension of development.",
+      "wiki": "https://en.wikipedia.org/wiki/Development_Economics",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How resources, incentives, institutions and policy shape economies and human development."
+    },
+    {
+      "id": "atlas008_behavioural_economics",
+      "title": "Behavioural Economics",
+      "category": "Economics & Development Studies",
+      "type": "Academic subject",
+      "year": "Contemporary field",
+      "short": "The study of how psychological and social factors influence economic decisions.",
+      "description": "Behavioural economics examines how attention, framing, habits, social norms and cognitive limits affect choices. Findings can improve models of decision-making but should be applied with attention to context and evidence.",
+      "wiki": "https://en.wikipedia.org/wiki/Behavioural_Economics",
+      "contentStatus": "review-pending",
+      "researchBatch": "batch-008",
+      "lastResearchUpdate": "2026-11-29",
+      "collectionDescription": "How resources, incentives, institutions and policy shape economies and human development."
+    }
+  ],
+  "connections": [
+    {
+      "from": "atlas008_data_science",
+      "to": "atlas008_data_visualization",
+      "label": "Provides a foundational concept for"
+    },
+    {
+      "from": "atlas008_data_visualization",
+      "to": "atlas008_sampling",
+      "label": "Builds on methods and evidence from"
+    },
+    {
+      "from": "atlas008_sampling",
+      "to": "atlas008_statistical_inference",
+      "label": "Connects theory with applications in"
+    },
+    {
+      "from": "atlas008_human_anatomy",
+      "to": "atlas008_human_physiology",
+      "label": "Provides a foundational concept for"
+    },
+    {
+      "from": "atlas008_human_physiology",
+      "to": "atlas008_nursing_practice",
+      "label": "Builds on methods and evidence from"
+    },
+    {
+      "from": "atlas008_nursing_practice",
+      "to": "atlas008_infection_prevention",
+      "label": "Connects theory with applications in"
+    },
+    {
+      "from": "atlas008_business_models",
+      "to": "atlas008_entrepreneurship",
+      "label": "Provides a foundational concept for"
+    },
+    {
+      "from": "atlas008_entrepreneurship",
+      "to": "atlas008_operations_management",
+      "label": "Builds on methods and evidence from"
+    },
+    {
+      "from": "atlas008_operations_management",
+      "to": "atlas008_organisational_strategy",
+      "label": "Connects theory with applications in"
+    },
+    {
+      "from": "atlas008_financial_accounting",
+      "to": "atlas008_managerial_accounting",
+      "label": "Provides a foundational concept for"
+    },
+    {
+      "from": "atlas008_managerial_accounting",
+      "to": "atlas008_corporate_finance",
+      "label": "Builds on methods and evidence from"
+    },
+    {
+      "from": "atlas008_corporate_finance",
+      "to": "atlas008_financial_markets",
+      "label": "Connects theory with applications in"
+    },
+    {
+      "from": "atlas008_public_administration",
+      "to": "atlas008_policy_analysis",
+      "label": "Provides a foundational concept for"
+    },
+    {
+      "from": "atlas008_policy_analysis",
+      "to": "atlas008_governance",
+      "label": "Builds on methods and evidence from"
+    },
+    {
+      "from": "atlas008_governance",
+      "to": "atlas008_public_budgeting",
+      "label": "Connects theory with applications in"
+    },
+    {
+      "from": "atlas008_conservation_biology",
+      "to": "atlas008_ecosystem_services",
+      "label": "Provides a foundational concept for"
+    },
+    {
+      "from": "atlas008_ecosystem_services",
+      "to": "atlas008_restoration_ecology",
+      "label": "Builds on methods and evidence from"
+    },
+    {
+      "from": "atlas008_restoration_ecology",
+      "to": "atlas008_biodiversity_monitoring",
+      "label": "Connects theory with applications in"
+    },
+    {
+      "from": "atlas008_earth_system",
+      "to": "atlas008_hydrologic_cycle",
+      "label": "Provides a foundational concept for"
+    },
+    {
+      "from": "atlas008_hydrologic_cycle",
+      "to": "atlas008_plate_tectonics",
+      "label": "Builds on methods and evidence from"
+    },
+    {
+      "from": "atlas008_plate_tectonics",
+      "to": "atlas008_climate_system",
+      "label": "Connects theory with applications in"
+    },
+    {
+      "from": "atlas008_solar_system",
+      "to": "atlas008_stellar_evolution",
+      "label": "Provides a foundational concept for"
+    },
+    {
+      "from": "atlas008_stellar_evolution",
+      "to": "atlas008_exoplanets",
+      "label": "Builds on methods and evidence from"
+    },
+    {
+      "from": "atlas008_exoplanets",
+      "to": "atlas008_cosmology",
+      "label": "Connects theory with applications in"
+    },
+    {
+      "from": "atlas008_world_literature",
+      "to": "atlas008_literary_translation",
+      "label": "Provides a foundational concept for"
+    },
+    {
+      "from": "atlas008_literary_translation",
+      "to": "atlas008_oral_literature",
+      "label": "Builds on methods and evidence from"
+    },
+    {
+      "from": "atlas008_oral_literature",
+      "to": "atlas008_comparative_literature",
+      "label": "Connects theory with applications in"
+    },
+    {
+      "from": "atlas008_research_design",
+      "to": "atlas008_experimental_methods",
+      "label": "Provides a foundational concept for"
+    },
+    {
+      "from": "atlas008_experimental_methods",
+      "to": "atlas008_qualitative_research",
+      "label": "Builds on methods and evidence from"
+    },
+    {
+      "from": "atlas008_qualitative_research",
+      "to": "atlas008_scientific_reproducibility",
+      "label": "Connects theory with applications in"
+    },
+    {
+      "from": "atlas008_chemical_bonding",
+      "to": "atlas008_chemical_kinetics",
+      "label": "Provides a foundational concept for"
+    },
+    {
+      "from": "atlas008_chemical_kinetics",
+      "to": "atlas008_thermochemistry",
+      "label": "Builds on methods and evidence from"
+    },
+    {
+      "from": "atlas008_thermochemistry",
+      "to": "atlas008_materials_science",
+      "label": "Connects theory with applications in"
+    },
+    {
+      "from": "atlas008_microeconomics",
+      "to": "atlas008_macroeconomics",
+      "label": "Provides a foundational concept for"
+    },
+    {
+      "from": "atlas008_macroeconomics",
+      "to": "atlas008_development_economics",
+      "label": "Builds on methods and evidence from"
+    },
+    {
+      "from": "atlas008_development_economics",
+      "to": "atlas008_behavioural_economics",
+      "label": "Connects theory with applications in"
+    },
+    {
+      "from": "atlas008_data_visualization",
+      "to": "atlas008_statistical_inference",
+      "label": "Visual summaries help communicate statistical estimates and uncertainty"
+    },
+    {
+      "from": "atlas008_sampling",
+      "to": "atlas008_research_design",
+      "label": "Sampling decisions are part of a study's overall research design"
+    },
+    {
+      "from": "atlas008_human_anatomy",
+      "to": "atlas008_human_physiology",
+      "label": "Body structures and their functions are studied together"
+    },
+    {
+      "from": "atlas008_infection_prevention",
+      "to": "atlas008_public_administration",
+      "label": "Public institutions coordinate infection prevention across populations"
+    },
+    {
+      "from": "atlas008_business_models",
+      "to": "atlas008_financial_accounting",
+      "label": "Business models shape the financial activities that accounting records"
+    },
+    {
+      "from": "atlas008_operations_management",
+      "to": "atlas008_supply_chain",
+      "label": "Operations depend on the movement of materials and information across supply networks"
+    },
+    {
+      "from": "atlas008_corporate_finance",
+      "to": "atlas008_financial_markets",
+      "label": "Organisations obtain capital through financial systems"
+    },
+    {
+      "from": "atlas008_policy_analysis",
+      "to": "atlas008_development_economics",
+      "label": "Policy evaluation considers effects on development and well-being"
+    },
+    {
+      "from": "atlas008_conservation_biology",
+      "to": "atlas008_biodiversity_monitoring",
+      "label": "Monitoring provides evidence for conservation decisions"
+    },
+    {
+      "from": "atlas008_climate_system",
+      "to": "atlas008_earth_system",
+      "label": "Climate is one interacting component of the wider Earth system"
+    },
+    {
+      "from": "atlas008_solar_system",
+      "to": "atlas008_exoplanets",
+      "label": "Comparing planetary systems helps explain how planets form"
+    },
+    {
+      "from": "atlas008_world_literature",
+      "to": "atlas008_literary_translation",
+      "label": "Translation enables literary works to circulate across languages"
+    },
+    {
+      "from": "atlas008_experimental_methods",
+      "to": "atlas008_chemical_kinetics",
+      "label": "Experiments are used to measure reaction rates and test mechanisms"
+    },
+    {
+      "from": "atlas008_materials_science",
+      "to": "atlas008_chemical_bonding",
+      "label": "Atomic bonding helps explain the properties of materials"
+    },
+    {
+      "from": "atlas008_microeconomics",
+      "to": "atlas008_behavioural_economics",
+      "label": "Behavioural evidence refines models of individual economic choices"
+    },
+    {
+      "from": "atlas008_public_budgeting",
+      "to": "atlas008_financial_accounting",
+      "label": "Public budgets rely on transparent financial reporting"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-b008-001",
+      "title": "OpenStax: Introductory Statistics 2e (free textbook and PDF access)",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/preface",
+      "roles": [
+        "Open textbook reference; the book page provides a free PDF download"
+      ],
+      "topicIds": [
+        "atlas008_data_science",
+        "atlas008_data_visualization",
+        "atlas008_sampling",
+        "atlas008_statistical_inference"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-002",
+      "title": "OpenStax: Introductory Statistics 2e, introductory chapter",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/chapter-1-introduction",
+      "roles": [
+        "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
+      ],
+      "topicIds": [
+        "atlas008_data_science",
+        "atlas008_data_visualization",
+        "atlas008_sampling",
+        "atlas008_statistical_inference"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-003",
+      "title": "OpenStax: Anatomy and Physiology 2e (free textbook and PDF access)",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/preface",
+      "roles": [
+        "Open textbook reference; the book page provides a free PDF download"
+      ],
+      "topicIds": [
+        "atlas008_human_anatomy",
+        "atlas008_human_physiology",
+        "atlas008_nursing_practice",
+        "atlas008_infection_prevention"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-004",
+      "title": "OpenStax: Anatomy and Physiology 2e, introductory chapter",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/chapter-1-introduction",
+      "roles": [
+        "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
+      ],
+      "topicIds": [
+        "atlas008_human_anatomy",
+        "atlas008_human_physiology",
+        "atlas008_nursing_practice",
+        "atlas008_infection_prevention"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-005",
+      "title": "OpenStax: Introduction to Business (free textbook and PDF access)",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/introduction-business/pages/preface",
+      "roles": [
+        "Open textbook reference; the book page provides a free PDF download"
+      ],
+      "topicIds": [
+        "atlas008_business_models",
+        "atlas008_entrepreneurship",
+        "atlas008_operations_management",
+        "atlas008_organisational_strategy"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-006",
+      "title": "OpenStax: Introduction to Business, introductory chapter",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/introduction-business/pages/chapter-1-introduction",
+      "roles": [
+        "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
+      ],
+      "topicIds": [
+        "atlas008_business_models",
+        "atlas008_entrepreneurship",
+        "atlas008_operations_management",
+        "atlas008_organisational_strategy"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-007",
+      "title": "OpenStax: Principles of Finance (free textbook and PDF access)",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/principles-of-finance/pages/preface",
+      "roles": [
+        "Open textbook reference; the book page provides a free PDF download"
+      ],
+      "topicIds": [
+        "atlas008_financial_accounting",
+        "atlas008_managerial_accounting",
+        "atlas008_corporate_finance",
+        "atlas008_financial_markets"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-008",
+      "title": "OpenStax: Principles of Finance, introductory chapter",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/principles-of-finance/pages/chapter-1-introduction",
+      "roles": [
+        "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
+      ],
+      "topicIds": [
+        "atlas008_financial_accounting",
+        "atlas008_managerial_accounting",
+        "atlas008_corporate_finance",
+        "atlas008_financial_markets"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-009",
+      "title": "OpenStax: American Government 4e (free textbook and PDF access)",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/american-government-4e/pages/preface",
+      "roles": [
+        "Open textbook reference; the book page provides a free PDF download"
+      ],
+      "topicIds": [
+        "atlas008_public_administration",
+        "atlas008_policy_analysis",
+        "atlas008_governance",
+        "atlas008_public_budgeting"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-010",
+      "title": "OpenStax: American Government 4e, introductory chapter",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/american-government-4e/pages/chapter-1-introduction",
+      "roles": [
+        "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
+      ],
+      "topicIds": [
+        "atlas008_public_administration",
+        "atlas008_policy_analysis",
+        "atlas008_governance",
+        "atlas008_public_budgeting"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-011",
+      "title": "OpenStax: Biology 2e (free textbook and PDF access)",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/biology-2e/pages/preface",
+      "roles": [
+        "Open textbook reference; the book page provides a free PDF download"
+      ],
+      "topicIds": [
+        "atlas008_conservation_biology",
+        "atlas008_ecosystem_services",
+        "atlas008_restoration_ecology",
+        "atlas008_biodiversity_monitoring"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-012",
+      "title": "OpenStax: Biology 2e, introductory chapter",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/biology-2e/pages/chapter-1-introduction",
+      "roles": [
+        "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
+      ],
+      "topicIds": [
+        "atlas008_conservation_biology",
+        "atlas008_ecosystem_services",
+        "atlas008_restoration_ecology",
+        "atlas008_biodiversity_monitoring"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-013",
+      "title": "OpenStax: University Physics Volume 1 (free textbook and PDF access)",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/preface",
+      "roles": [
+        "Open textbook reference; the book page provides a free PDF download"
+      ],
+      "topicIds": [
+        "atlas008_earth_system",
+        "atlas008_hydrologic_cycle",
+        "atlas008_plate_tectonics",
+        "atlas008_climate_system"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-014",
+      "title": "OpenStax: University Physics Volume 1, introductory chapter",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/chapter-1-introduction",
+      "roles": [
+        "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
+      ],
+      "topicIds": [
+        "atlas008_earth_system",
+        "atlas008_hydrologic_cycle",
+        "atlas008_plate_tectonics",
+        "atlas008_climate_system"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-015",
+      "title": "OpenStax: Astronomy 2e (free textbook and PDF access)",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/astronomy-2e/pages/preface",
+      "roles": [
+        "Open textbook reference; the book page provides a free PDF download"
+      ],
+      "topicIds": [
+        "atlas008_solar_system",
+        "atlas008_stellar_evolution",
+        "atlas008_exoplanets",
+        "atlas008_cosmology"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-016",
+      "title": "OpenStax: Astronomy 2e, introductory chapter",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/astronomy-2e/pages/chapter-1-introduction",
+      "roles": [
+        "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
+      ],
+      "topicIds": [
+        "atlas008_solar_system",
+        "atlas008_stellar_evolution",
+        "atlas008_exoplanets",
+        "atlas008_cosmology"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-017",
+      "title": "OpenStax: World History Volume 2: from 1400 (free textbook and PDF access)",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/world-history-volume-2-from-1400/pages/preface",
+      "roles": [
+        "Open textbook reference; the book page provides a free PDF download"
+      ],
+      "topicIds": [
+        "atlas008_world_literature",
+        "atlas008_literary_translation",
+        "atlas008_oral_literature",
+        "atlas008_comparative_literature"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-018",
+      "title": "OpenStax: World History Volume 2: from 1400, introductory chapter",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/world-history-volume-2-from-1400/pages/chapter-1-introduction",
+      "roles": [
+        "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
+      ],
+      "topicIds": [
+        "atlas008_world_literature",
+        "atlas008_literary_translation",
+        "atlas008_oral_literature",
+        "atlas008_comparative_literature"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-019",
+      "title": "OpenStax: Psychology 2e (free textbook and PDF access)",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/psychology-2e/pages/preface",
+      "roles": [
+        "Open textbook reference; the book page provides a free PDF download"
+      ],
+      "topicIds": [
+        "atlas008_research_design",
+        "atlas008_experimental_methods",
+        "atlas008_qualitative_research",
+        "atlas008_scientific_reproducibility"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-020",
+      "title": "OpenStax: Psychology 2e, introductory chapter",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/psychology-2e/pages/chapter-1-introduction",
+      "roles": [
+        "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
+      ],
+      "topicIds": [
+        "atlas008_research_design",
+        "atlas008_experimental_methods",
+        "atlas008_qualitative_research",
+        "atlas008_scientific_reproducibility"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-021",
+      "title": "OpenStax: Chemistry 2e (free textbook and PDF access)",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/chemistry-2e/pages/preface",
+      "roles": [
+        "Open textbook reference; the book page provides a free PDF download"
+      ],
+      "topicIds": [
+        "atlas008_chemical_bonding",
+        "atlas008_chemical_kinetics",
+        "atlas008_thermochemistry",
+        "atlas008_materials_science"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-022",
+      "title": "OpenStax: Chemistry 2e, introductory chapter",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/chemistry-2e/pages/chapter-1-introduction",
+      "roles": [
+        "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
+      ],
+      "topicIds": [
+        "atlas008_chemical_bonding",
+        "atlas008_chemical_kinetics",
+        "atlas008_thermochemistry",
+        "atlas008_materials_science"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-023",
+      "title": "OpenStax: Principles of Economics 3e (free textbook and PDF access)",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/preface",
+      "roles": [
+        "Open textbook reference; the book page provides a free PDF download"
+      ],
+      "topicIds": [
+        "atlas008_microeconomics",
+        "atlas008_macroeconomics",
+        "atlas008_development_economics",
+        "atlas008_behavioural_economics"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    },
+    {
+      "id": "src-b008-024",
+      "title": "OpenStax: Principles of Economics 3e, introductory chapter",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/chapter-1-introduction",
+      "roles": [
+        "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
+      ],
+      "topicIds": [
+        "atlas008_microeconomics",
+        "atlas008_macroeconomics",
+        "atlas008_development_economics",
+        "atlas008_behavioural_economics"
+      ],
+      "sourceClass": "academic",
+      "format": "PDF available"
+    }
+  ],
+  "claims": []
+}
