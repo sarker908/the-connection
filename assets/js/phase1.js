@@ -101,7 +101,6 @@
   const count=$("#exploreCount");if(count)count.textContent=directorySubjects.length.toLocaleString()+"+";
   const select=$("#exploreCategory");
   if(select)select.innerHTML='<option value="all">All fields</option>'+categories().map(([name,items])=>'<option value="'+safe(name)+'">'+safe(name)+' · '+items.length+'</option>').join("");
-  if(statusSelect){const countStatus=status=>directorySubjects.filter(n=>(n.contentStatus||"review-pending")===status).length;statusSelect.innerHTML='<option value="all">All content · '+directorySubjects.length+'</option><option value="research-enriched">Research-enriched · '+countStatus("research-enriched")+'</option><option value="review-pending">Review pending · '+countStatus("review-pending")+'</option><option value="starter">Starter content · '+countStatus("starter")+'</option>'}
   render();
   $("#exploreQuery")?.addEventListener("input",()=>{limit=48;const clear=$("#exploreClear");if(clear)clear.hidden=!$("#exploreQuery").value;render()});
   $("#exploreClear")?.addEventListener("click",()=>{const input=$("#exploreQuery");if(input){input.value="";input.focus()}$("#exploreClear").hidden=true;limit=48;render()});
