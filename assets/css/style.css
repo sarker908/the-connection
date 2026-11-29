@@ -491,3 +491,10 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
 .history-research a{display:inline-flex;align-items:center;gap:4px;padding:6px 9px;border:1px solid var(--line,rgba(120,120,120,.2));border-radius:999px;color:var(--text,#333);font-size:.68rem;text-decoration:none;transition:background .2s,border-color .2s}
 .history-research a:hover{background:var(--surface-2,rgba(120,120,120,.09));border-color:var(--accent,#9a7851)}
 @media(max-width:600px){.history-research{gap:6px}.history-research a{font-size:.64rem;padding:6px 8px}}
+
+
+/* Floating back-to-top control */
+.back-to-top{position:fixed;right:24px;bottom:24px;z-index:80;display:flex;align-items:center;gap:9px;padding:12px 16px;border:1px solid var(--rule);border-radius:999px;background:var(--ink);color:var(--paper);font-size:1rem;box-shadow:0 8px 28px rgba(0,0,0,.16);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,visibility .2s,transform .2s;cursor:pointer}
+.back-to-top.visible{opacity:1;visibility:visible;transform:translateY(0)}
+.back-to-top span{font-size:.72rem;letter-spacing:.04em}
+@media(max-width:600px){.back-to-top{right:14px;bottom:14px;padding:11px 13px}.back-to-top span{display:none}}
