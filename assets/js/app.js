@@ -255,8 +255,58 @@ function showJourney(index){
  box.scrollIntoView({behavior:"smooth",block:"nearest"});
 }
 
-function fillSelects(){const opts=nodes.slice().sort((a,b)=>a.title.localeCompare(b.title)).map(n=>'<option value="'+esc(n.id)+'">'+esc(n.title)+'</option>').join("");$("#fromTopic").innerHTML=opts;$("#toTopic").innerHTML=opts;$("#toTopic").selectedIndex=Math.min(12,nodes.length-1)}
-function findPath(){const start=$("#fromTopic").value,end=$("#toTopic").value,box=$("#pathResult");if(start===end){box.textContent="Choose two different subjects.";return}const queue=[[start]],seen=new Set([start]);let found=null;while(queue.length){const path=queue.shift(),last=path[path.length-1];if(last===end){found=path;break}for(const e of edges){const next=e.from===last?e.to:e.to===last?e.from:null;if(next&&!seen.has(next)){seen.add(next);queue.push([...path,next])}}}if(!found){box.textContent="No recorded route yet. Try another pair.";return}box.innerHTML="<strong>A route through the atlas</strong>"+found.map((id,i)=>{const n=nodes.find(x=>x.id===id),edge=i?edges.find(e=>(e.from===found[i-1]&&e.to===id)||(e.to===found[i-1]&&e.from===id)):null;return'<div class="path-step">'+(edge?'<small>'+esc(edge.label)+'</small>':"")+'<strong>'+esc(n.title)+'</strong></div>'}).join("");}
+function connectedTopics(){
+ const byId=new Map(nodes.map(n=>[n.id,n]));
+ const connectedIds=new Set();
+ edges.forEach(e=>{if(byId.has(e.from)&&byId.has(e.to)){connectedIds.add(e.from);connectedIds.add(e.to)}});
+ return [...connectedIds].map(id=>byId.get(id)).sort((a,b)=>a.title.localeCompare(b.title));
+}
+function buildConnectionGraph(){
+ const graph=new Map();
+ const byId=new Map(nodes.map(n=>[n.id,n]));
+ edges.forEach(e=>{
+  if(!byId.has(e.from)||!byId.has(e.to))return;
+  if(!graph.has(e.from))graph.set(e.from,[]);
+  if(!graph.has(e.to))graph.set(e.to,[]);
+  graph.get(e.from).push({id:e.to,edge:e});
+  graph.get(e.to).push({id:e.from,edge:e});
+ });
+ graph.forEach(list=>list.sort((a,b)=>byId.get(a.id).title.localeCompare(byId.get(b.id).title)));
+ return {graph,byId};
+}
+function fillSelects(){
+ const available=connectedTopics();
+ const opts=available.map(n=>'<option value="'+esc(n.id)+'">'+esc(n.title)+'</option>').join("");
+ $("#fromTopic").innerHTML=opts;
+ $("#toTopic").innerHTML=opts;
+ if(available.length>1)$("#toTopic").selectedIndex=Math.min(12,available.length-1);
+ const box=$("#pathResult");
+ if(box)box.innerHTML='<p class="path-hint">Choose from '+available.length.toLocaleString()+' subjects with at least one recorded connection. Newer subjects will appear here as relationships are added.</p>';
+}
+function findPath(){
+ const start=$("#fromTopic").value,end=$("#toTopic").value,box=$("#pathResult");
+ if(!start||!end){box.textContent="There are not enough connected subjects to trace a route yet.";return}
+ if(start===end){box.textContent="Choose two different subjects.";return}
+ const {graph,byId}=buildConnectionGraph();
+ const queue=[start],previous=new Map([[start,null]]),via=new Map();
+ let cursor=0,found=false;
+ while(cursor<queue.length){
+  const current=queue[cursor++];
+  if(current===end){found=true;break}
+  (graph.get(current)||[]).forEach(link=>{
+   if(previous.has(link.id))return;
+   previous.set(link.id,current);via.set(link.id,link.edge);queue.push(link.id);
+  });
+ }
+ if(!found){box.innerHTML='<p class="path-hint">No recorded route connects these two subjects yet. Try another pair. We only show relationships that have been added to the atlas.</p>';return}
+ const route=[];for(let id=end;id!==null;id=previous.get(id))route.push(id);route.reverse();
+ box.innerHTML='<div class="path-result-heading"><strong>A route through the atlas</strong><span>'+Math.max(0,route.length-1)+' CONNECTIONS</span></div>'+route.map((id,i)=>{
+  const n=byId.get(id),edge=i?via.get(id):null;
+  return (i?'<div class="path-link-label">'+esc(edge?.label||"Connected in the atlas")+'</div>':'')+
+   '<button type="button" class="path-step path-topic-button" data-path-topic="'+esc(id)+'"><span class="path-step-number">'+String(i+1).padStart(2,"0")+'</span><strong>'+esc(n.title)+'</strong><span class="path-open">Open ↗</span></button>';
+ }).join("");
+ box.querySelectorAll("[data-path-topic]").forEach(button=>button.onclick=()=>openTopic(button.dataset.pathTopic));
+}
 function historyResearchLinks(title,kind="event"){
  const topic=String(title||"").trim();
  if(!topic)return "";
