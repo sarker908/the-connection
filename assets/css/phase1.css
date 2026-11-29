@@ -495,3 +495,37 @@ body.atlas-menu-open{overflow:hidden}
 :root[data-theme="dark"] .reader-bridge-path button:hover,
 :root[data-theme="dark"] .atlas-menu-links a:hover,
 :root[data-theme="dark"] .atlas-menu-topic-list button:hover{color:#ffd0ad}
+
+
+/* Dark-mode repair: indirect connection route cards */
+:root[data-theme="dark"] .reader-bridge-section .reader-bridge-card{
+  background:#222b27!important;
+  color:#e8eee8!important;
+  border-color:#46534b!important;
+  box-shadow:0 5px 18px rgba(0,0,0,.14);
+}
+:root[data-theme="dark"] .reader-bridge-section .reader-bridge-index{
+  color:#f0a27f!important;
+}
+:root[data-theme="dark"] .reader-bridge-section .reader-bridge-path strong{
+  color:#c6d0c8!important;
+}
+:root[data-theme="dark"] .reader-bridge-section .reader-bridge-path>span{
+  color:#b4c1b7!important;
+}
+:root[data-theme="dark"] .reader-bridge-section .reader-bridge-path button{
+  color:#f1f4ef!important;
+}
+:root[data-theme="dark"] .reader-bridge-section .reader-bridge-path button:hover{
+  color:#ffd0ad!important;
+}
+:root[data-theme="dark"] .reader-bridge-section .reader-bridge-card>small{
+  color:#bdc9bf!important;
+  border-color:#46534b!important;
+}
+:root[data-theme="dark"] .reader-bridge-section .reader-section-intro{
+  color:#c6d0c8!important;
+}
+:root[data-theme="dark"] .reader-bridge-section .reader-bridge-path button:focus-visible{
+  outline-color:#8bc9d0;
+}
