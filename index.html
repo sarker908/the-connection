@@ -27,7 +27,7 @@
         <h1>Everything is<br><em>connected.</em><br>Follow the thread.</h1>
         <p class="hero-intro">Explore the people, places, inventions and ideas that shape our world. Start anywhere. Follow the connections. See where curiosity takes you.</p>
         <div class="hero-links"><a class="solid-link" href="#stories">Start exploring <span>↗</span></a><button id="randomBtn" class="underlined-link">Take me somewhere unexpected ↗</button></div>
-        <div class="hero-numbers"><div><b id="nodeStat">165</b><span>SUBJECTS</span></div><i></i><div><b id="edgeStat">161</b><span>RELATIONSHIPS</span></div><i></i><div><b id="domainStat">18</b><span>COLLECTIONS</span></div></div>
+        <div class="hero-numbers"><div><b id="nodeStat">2,500+</b><span>SUBJECTS</span></div><i></i><div><b id="edgeStat">1,500+</b><span>RELATIONSHIPS</span></div><i></i><div><b id="domainStat">500+</b><span>COLLECTIONS</span></div></div>
       </div>
       <div class="hero-art" aria-label="Featured discoveries">
         <div class="hero-image hero-image-main" id="heroImageMain"><span class="image-credit">A view of our world</span></div>
@@ -66,14 +66,14 @@
       <p class="on-this-day-credit">Historical entries provided by the Wikipedia On This Day feed. Each story links to its source article.</p>
     </section>
 
-    <section class="journeys-section" id="journeys"><div class="section-top"><div><p class="kicker">CURATED READING PATHS</p><h2>Follow a <em>thread.</em></h2><p class="section-deck">Start with one idea. Follow the people, inventions and turning points that lead somewhere unexpected.</p></div></div><div class="journey-grid" id="journeyGrid"></div><div class="journey-detail" id="journeyDetail" aria-live="polite"></div></section>
+    <section class="journeys-section" id="journeys"><div class="section-top"><div><p class="kicker">CURATED READING PATHS · ROTATES DAILY</p><h2>Follow a <em>thread.</em></h2><p class="section-deck">Six threads are selected from a growing library each day. Return tomorrow for a different route through people, places, inventions and ideas.</p></div></div><div class="journey-grid" id="journeyGrid"></div><div class="journey-detail" id="journeyDetail" aria-live="polite"></div></section>
     <section class="editorial-section" id="stories">
       <div class="section-top"><div><p class="kicker">THE EDITOR'S PICKS</p><h2>Good places to <em>begin.</em></h2></div><a href="#atlas" class="text-link">Explore collections ↗</a></div>
       <div class="story-grid" id="featuredTopics"></div>
     </section>
 
     <section class="atlas-section collection-section" id="atlas">
-<div class="atlas-heading collection-heading"><div><p class="kicker">THE COLLECTIONS</p><h2>Choose a path into <em>the world.</em></h2><p class="section-deck">Eighteen ways to explore human knowledge. Browse every subject, open a collection, and follow the stories connected to it.</p></div><div class="atlas-count"><b id="atlasCount">165</b><span>SUBJECTS<br>TO DISCOVER</span></div></div>
+<div class="atlas-heading collection-heading"><div><p class="kicker">THE COLLECTIONS</p><h2>Choose a path into <em>the world.</em></h2><p class="section-deck">Hundreds of collections open into thousands of subjects. Browse the archive, open a field of knowledge, and follow the stories connected to it.</p></div><div class="atlas-count"><b id="atlasCount">2,500+</b><span>SUBJECTS<br>TO DISCOVER</span></div></div>
 <div class="collection-browser"><div class="collection-grid" id="collectionGrid" aria-label="Knowledge collections"></div><div class="collection-results"><div class="collection-results-head"><div><p class="kicker">BROWSE THE ARCHIVE</p><h3 id="collectionTitle">All subjects</h3><p id="collectionDescription">A little bit of everything, waiting to be explored.</p></div><label class="collection-search"><span>⌕</span><input id="collectionSearch" type="search" placeholder="Find a subject..." aria-label="Find a subject"></label></div><div class="collection-subject-grid" id="collectionSubjects"></div><div class="collection-more" id="collectionMore"></div></div></div>
 </section>
 
@@ -96,5 +96,6 @@
   <aside class="detail-panel" id="detailPanel"><div class="reader-progress-track" aria-label="Article reading progress"><span id="readerProgressBar"></span></div><button class="detail-close" id="closeDetail" aria-label="Close details">×</button><div id="detailContent"></div></aside>
   <div class="toast" id="toast"></div>
   <script src="assets/js/app.js?v=30"></script>
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" aria-hidden="true">↑<span>Back to top</span></button>
 </body>
 </html>
