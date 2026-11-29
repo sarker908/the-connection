@@ -13,8 +13,8 @@ The automated content audit on 29 November 2026 reports:
 | Subjects | 2,866 |
 | Collections | 565 |
 | Relationships | 1,817 |
-| Source-register records | 2,670 |
-| Claim-level records | 405 |
+| Source-register records | 2,681 |
+| Claim-level records | 415 |
 | Historical milestones | 132 |
 | Biographical profiles | 81 |
 
@@ -22,17 +22,17 @@ The automated content audit on 29 November 2026 reports:
 
 | Status | Subjects | Meaning |
 | --- | ---: | --- |
-| Research-enriched | 206 | Rewritten against named references with claim-level provenance; independent review still pending |
+| Research-enriched | 216 | Rewritten against named references with claim-level provenance; independent review still pending |
 | Review-pending | 958 | Existing entry awaiting a documented editorial review |
-| Starter | 1,702 | Introductory outline requiring substantive research |
+| Starter | 1,692 | Introductory outline requiring substantive research |
 
-All 405 claim records remain marked `editorial-review-pending`. No subject is recorded as independently reviewed in the current audit.
+All 415 claim records remain marked `editorial-review-pending`. No subject is recorded as independently reviewed in the current audit.
 
 ### Important quality finding
 
-The corrected template audit identifies 1,227 starter entries whose descriptions still use the generic “introduces one part of” template, alongside 512 Wikipedia search-only links. The earlier 475 figure came from an outdated phrase matcher and understated the template backlog. These are an explicit research backlog, not researched articles. These entries are retained as clearly labelled starter outlines, not represented as researched articles. The 500 generated PDF export records in the source register are alternate reading formats of Wikipedia material, not independent sources. Source-register size must never be treated as a quality score.
+The corrected template audit identifies 1,227 starter entries whose descriptions still use the generic “introduces one part of” template, alongside 502 Wikipedia search-only links. The earlier 475 figure came from an outdated phrase matcher and understated the template backlog. These are an explicit research backlog, not researched articles. These entries are retained as clearly labelled starter outlines, not represented as researched articles. The 500 generated PDF export records in the source register are alternate reading formats of Wikipedia material, not independent sources. Source-register size must never be treated as a quality score.
 
-Structural checks currently pass: no duplicate subject IDs, duplicate source URLs, missing required subject fields or broken claim/source references were detected. The 29 November 2026 audit after Batch 018 reports 2,866 subjects, 565 collections, 1,817 relationships, 2,670 source records and 405 claim records.
+Structural checks currently pass: no duplicate subject IDs, duplicate source URLs, missing required subject fields or broken claim/source references were detected. The 29 November 2026 audit after Batch 019 reports 2,866 subjects, 565 collections, 1,817 relationships, 2,681 source records and 415 claim records.
 
 ## Phase 2 workstreams
 
@@ -160,13 +160,13 @@ The batch is a focused first step in global coverage, not an exhaustive survey o
 
 ## Consolidated completion status
 
-- [x] Complete the planned implementation batches 012–018.
+- [x] Complete the planned implementation batches 012–019.
 - [x] Integrate each batch into the static website and automated data checks.
-- [x] Run structural and content-quality audits on the complete data set (2,866 subjects; 1,817 relationships; 2,670 sources; 405 claims; zero structural failures).
+- [x] Run structural and content-quality audits on the complete data set (2,866 subjects; 1,817 relationships; 2,681 sources; 415 claims; zero structural failures).
 - [x] Run GitHub Actions integrity checks and the production Pages deployment for the final implementation commit (both succeeded on 29 November 2026).
 - [ ] Independent editorial and community review remains an external human task. It cannot be completed or represented as complete by automated code changes.
 
-The implementation phase is complete. The atlas is not editorially certified: all 405 claim records remain pending independent review, and the corrected audit identifies 1,227 generic starter descriptions plus 512 Wikipedia search-only links that still require a sustained research and editorial programme.
+The implementation phase is complete. The atlas is not editorially certified: all 415 claim records remain pending independent review, and the corrected audit identifies 1,227 generic starter descriptions plus 502 Wikipedia search-only links that still require a sustained research and editorial programme.
 
 ## Sources used to establish the initial research direction
 
