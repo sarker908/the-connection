@@ -1,0 +1,733 @@
+{
+  "schemaVersion": 1,
+  "batch": "020",
+  "updated": "2026-11-30",
+  "editorialNote": "Research and content remediation for ten starter-level Public Health subjects spanning health promotion, health communication, environmental epidemiology and injury epidemiology. Descriptions distinguish foundational concepts, methods and applied settings, with source-linked claims. All claim records remain pending independent editorial review.",
+  "method": "Prioritize WHO frameworks and guidance, CDC/ATSDR field epidemiology and exposure assessment guidance, and peer-reviewed programme-design research. Explain concepts in original language, distinguish population-level interventions from individual behaviour change, identify methodological limitations and avoid treating association as proof of causation. Claims remain editorial-review-pending until a separate review. This batch uses one principal institutional reference per subject as an initial source base; further independent academic and community-informed sources should be added during the next review pass. The source register does not imply independent peer review.",
+  "updates": [
+    {
+      "id": "publichealthhealthpromotionfoundations",
+      "title": "Foundations of Health Promotion",
+      "category": "Public Health: Health Promotion",
+      "short": "Health promotion is a broad public-health approach that helps people and communities gain greater control over the conditions that shape health.",
+      "description": "Health promotion is a broad public-health approach that helps people and communities gain greater control over the conditions that shape health. It is not limited to telling individuals to make healthier choices: income, education, housing, working conditions, public policy, the built environment and access to services also influence health. The WHO Ottawa Charter (1986) established three complementary strategies, advocacy, enabling and mediation, and five action areas: healthy public policy, supportive environments, community action, personal skills and reoriented health services. A foundational understanding therefore connects individual capability with social and structural determinants, equity and participation.",
+      "wiki": "https://www.who.int/health-topics/health-promotion",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-020",
+      "lastResearchUpdate": "2026-11-30",
+      "keyTerms": [
+        {
+          "term": "Determinants of health",
+          "explanation": "A core concept used to analyse this field and interpret evidence."
+        },
+        {
+          "term": "Ottawa Charter",
+          "explanation": "A practical framework or method used in research and programme design."
+        },
+        {
+          "term": "Health equity",
+          "explanation": "A factor that shapes health opportunities, exposure or outcomes."
+        },
+        {
+          "term": "Advocacy",
+          "explanation": "An approach for involving people and institutions in decisions."
+        },
+        {
+          "term": "Community participation",
+          "explanation": "A way to assess whether an intervention or conclusion is supported."
+        }
+      ],
+      "relatedQuestions": [
+        "How would this field approach a real-world health promotion problem in a specific community?",
+        "What evidence and limitations should be considered before applying these methods?"
+      ]
+    },
+    {
+      "id": "publichealthhealthpromotionmethods",
+      "title": "Methods in Health Promotion",
+      "category": "Public Health: Health Promotion",
+      "short": "Health-promotion methods combine community participation, policy change, supportive settings, education, service redesign and partnerships across sectors.",
+      "description": "Health-promotion methods combine community participation, policy change, supportive settings, education, service redesign and partnerships across sectors. Programme planning begins with a needs and assets assessment, identifies who experiences unequal outcomes, and agrees measurable objectives with affected communities. Methods can include participatory workshops, policy advocacy, school or workplace programmes, environmental changes and improvements to service access. Evaluation should use more than a single behaviour measure: process, reach, equity, short-term outcomes and longer-term effects may all matter. Because interventions operate in complex social settings, evaluation needs multiple methods and community involvement.",
+      "wiki": "https://www.afro.who.int/sites/default/files/2017-06/hpr%20ottawa_charter.pdf",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-020",
+      "lastResearchUpdate": "2026-11-30",
+      "keyTerms": [
+        {
+          "term": "Participatory planning",
+          "explanation": "A core concept used to analyse this field and interpret evidence."
+        },
+        {
+          "term": "Needs assessment",
+          "explanation": "A practical framework or method used in research and programme design."
+        },
+        {
+          "term": "Intersectoral action",
+          "explanation": "A factor that shapes health opportunities, exposure or outcomes."
+        },
+        {
+          "term": "Process evaluation",
+          "explanation": "An approach for involving people and institutions in decisions."
+        },
+        {
+          "term": "Health equity",
+          "explanation": "A way to assess whether an intervention or conclusion is supported."
+        }
+      ],
+      "relatedQuestions": [
+        "How would this field approach a real-world health promotion problem in a specific community?",
+        "What evidence and limitations should be considered before applying these methods?"
+      ]
+    },
+    {
+      "id": "publichealthhealthpromotionapplications",
+      "title": "Applications of Health Promotion",
+      "category": "Public Health: Health Promotion",
+      "short": "Health promotion is applied in settings such as schools, workplaces, neighbourhoods, cities and health services.",
+      "description": "Health promotion is applied in settings such as schools, workplaces, neighbourhoods, cities and health services. A school initiative, for example, may combine health education with safer facilities, nutritious food options, supportive policies and student participation rather than relying on information sessions alone. Urban health promotion can involve transport, housing, green space and air-quality decisions because these shape exposure and opportunity. WHO's later declarations connect health promotion with sustainable development and well-being. The appropriate combination depends on local needs, resources and power relationships; a programme that works in one setting should not be assumed to transfer unchanged to another.",
+      "wiki": "https://www.who.int/teams/health-promotion/enhanced-wellbeing/fourth-conference/jakarta-declaration",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-020",
+      "lastResearchUpdate": "2026-11-30",
+      "keyTerms": [
+        {
+          "term": "Healthy settings",
+          "explanation": "A core concept used to analyse this field and interpret evidence."
+        },
+        {
+          "term": "Health in All Policies",
+          "explanation": "A practical framework or method used in research and programme design."
+        },
+        {
+          "term": "School health",
+          "explanation": "A factor that shapes health opportunities, exposure or outcomes."
+        },
+        {
+          "term": "Workplace health",
+          "explanation": "An approach for involving people and institutions in decisions."
+        },
+        {
+          "term": "Sustainable development",
+          "explanation": "A way to assess whether an intervention or conclusion is supported."
+        }
+      ],
+      "relatedQuestions": [
+        "How would this field approach a real-world health promotion problem in a specific community?",
+        "What evidence and limitations should be considered before applying these methods?"
+      ]
+    },
+    {
+      "id": "publichealthhealthcommunicationfoundations",
+      "title": "Foundations of Health Communication",
+      "category": "Public Health: Health Communication",
+      "short": "Health communication is the planned exchange of information that helps people, communities and institutions make decisions about health.",
+      "description": "Health communication is the planned exchange of information that helps people, communities and institutions make decisions about health. It includes routine communication, health education, service information, behaviour-change campaigns and communication during emergencies. Effective communication is not simply the transmission of accurate facts: audience needs, language, literacy, accessibility, trust, cultural context and the channels people actually use all influence whether a message is understood. Risk communication is a related but more specific practice concerned with information exchange when people face a potential or actual threat. Clear communication should state what is known, what remains uncertain and what actions are practical.",
+      "wiki": "https://www.cdc.gov/public-health-risk-communication/php/about/understanding-risk-communication.html",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-020",
+      "lastResearchUpdate": "2026-11-30",
+      "keyTerms": [
+        {
+          "term": "Health literacy",
+          "explanation": "A core concept used to analyse this field and interpret evidence."
+        },
+        {
+          "term": "Audience analysis",
+          "explanation": "A practical framework or method used in research and programme design."
+        },
+        {
+          "term": "Risk communication",
+          "explanation": "A factor that shapes health opportunities, exposure or outcomes."
+        },
+        {
+          "term": "Plain language",
+          "explanation": "An approach for involving people and institutions in decisions."
+        },
+        {
+          "term": "Trust",
+          "explanation": "A way to assess whether an intervention or conclusion is supported."
+        }
+      ],
+      "relatedQuestions": [
+        "How would this field approach a real-world health communication problem in a specific community?",
+        "What evidence and limitations should be considered before applying these methods?"
+      ]
+    },
+    {
+      "id": "publichealthhealthcommunicationmethods",
+      "title": "Methods in Health Communication",
+      "category": "Public Health: Health Communication",
+      "short": "Health communication methods begin with audience research and a defined communication objective.",
+      "description": "Health communication methods begin with audience research and a defined communication objective. Practitioners identify the decision or action the audience needs to understand, examine existing beliefs and information channels, develop and test messages, select accessible formats, coordinate credible messengers and monitor responses. Methods include interviews, focus groups, surveys, community dialogue, media monitoring, message testing and evaluation of reach and comprehension. In emergencies, communication should be timely, transparent, empathetic and responsive to questions; uncertainty should be explained rather than hidden. A message's reach is not proof that people understood it or could act on it.",
+      "wiki": "https://www.cdc.gov/public-health-risk-communication/php/about/identifying-challenges.html",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-020",
+      "lastResearchUpdate": "2026-11-30",
+      "keyTerms": [
+        {
+          "term": "Formative research",
+          "explanation": "A core concept used to analyse this field and interpret evidence."
+        },
+        {
+          "term": "Message testing",
+          "explanation": "A practical framework or method used in research and programme design."
+        },
+        {
+          "term": "Community engagement",
+          "explanation": "A factor that shapes health opportunities, exposure or outcomes."
+        },
+        {
+          "term": "Misinformation monitoring",
+          "explanation": "An approach for involving people and institutions in decisions."
+        },
+        {
+          "term": "Communication evaluation",
+          "explanation": "A way to assess whether an intervention or conclusion is supported."
+        }
+      ],
+      "relatedQuestions": [
+        "How would this field approach a real-world health communication problem in a specific community?",
+        "What evidence and limitations should be considered before applying these methods?"
+      ]
+    },
+    {
+      "id": "publichealthhealthcommunicationapplications",
+      "title": "Applications of Health Communication",
+      "category": "Public Health: Health Communication",
+      "short": "Health communication is used in vaccination information, outbreak updates, screening invitations, environmental alerts, chronic-disease prevention and communication between patients and health professionals.",
+      "description": "Health communication is used in vaccination information, outbreak updates, screening invitations, environmental alerts, chronic-disease prevention and communication between patients and health professionals. During an outbreak, authorities may need to explain transmission, uncertainty, protective actions and changes in guidance while listening to community concerns. In environmental incidents, communication should describe the suspected source, possible exposure routes, what is being investigated and where people can obtain updates. WHO and public-health agencies emphasise trust, early communication, transparency and listening. Communication cannot substitute for effective services or risk reduction: people need realistic options and resources to act on advice.",
+      "wiki": "https://www.who.int/emergencies/risk-communications",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-020",
+      "lastResearchUpdate": "2026-11-30",
+      "keyTerms": [
+        {
+          "term": "Outbreak communication",
+          "explanation": "A core concept used to analyse this field and interpret evidence."
+        },
+        {
+          "term": "Environmental alerts",
+          "explanation": "A practical framework or method used in research and programme design."
+        },
+        {
+          "term": "Shared decision-making",
+          "explanation": "A factor that shapes health opportunities, exposure or outcomes."
+        },
+        {
+          "term": "Community feedback",
+          "explanation": "An approach for involving people and institutions in decisions."
+        },
+        {
+          "term": "Protective action",
+          "explanation": "A way to assess whether an intervention or conclusion is supported."
+        }
+      ],
+      "relatedQuestions": [
+        "How would this field approach a real-world health communication problem in a specific community?",
+        "What evidence and limitations should be considered before applying these methods?"
+      ]
+    },
+    {
+      "id": "publichealthenvironmentalepidemiologyfoundations",
+      "title": "Foundations of Environmental Epidemiology",
+      "category": "Public Health: Environmental Epidemiology",
+      "short": "Environmental epidemiology studies how physical, chemical and biological factors in the environment relate to health in populations.",
+      "description": "Environmental epidemiology studies how physical, chemical and biological factors in the environment relate to health in populations. Exposures may occur through air, drinking water, food, soil, workplaces or the built environment, and can vary by place, time, intensity and duration. Researchers compare exposure patterns with health outcomes while considering age, occupation, socioeconomic conditions, behaviour and other potential confounders. The field informs prevention and policy, but observed associations do not automatically establish causation. Sound interpretation depends on exposure measurement, study design, latency, biological plausibility and uncertainty.",
+      "wiki": "https://www.cdc.gov/field-epi-manual/php/chapters/environmental-origin.html",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-020",
+      "lastResearchUpdate": "2026-11-30",
+      "keyTerms": [
+        {
+          "term": "Environmental exposure",
+          "explanation": "A core concept used to analyse this field and interpret evidence."
+        },
+        {
+          "term": "Exposure pathway",
+          "explanation": "A practical framework or method used in research and programme design."
+        },
+        {
+          "term": "Confounding",
+          "explanation": "A factor that shapes health opportunities, exposure or outcomes."
+        },
+        {
+          "term": "Latency",
+          "explanation": "An approach for involving people and institutions in decisions."
+        },
+        {
+          "term": "Causal inference",
+          "explanation": "A way to assess whether an intervention or conclusion is supported."
+        }
+      ],
+      "relatedQuestions": [
+        "How would this field approach a real-world environmental epidemiology problem in a specific community?",
+        "What evidence and limitations should be considered before applying these methods?"
+      ]
+    },
+    {
+      "id": "publichealthenvironmentalepidemiologymethods",
+      "title": "Methods in Environmental Epidemiology",
+      "category": "Public Health: Environmental Epidemiology",
+      "short": "Environmental epidemiology uses observational designs, field investigations, environmental monitoring, geographic information systems, exposure models and health-outcome data.",
+      "description": "Environmental epidemiology uses observational designs, field investigations, environmental monitoring, geographic information systems, exposure models and health-outcome data. A key task is reconstructing the exposure pathway: source, environmental transport, point of contact, route into the body and potentially exposed population. Exposure may be estimated from monitoring stations, personal measurements, biomarkers, residential histories or models; each is an imperfect proxy. Investigators must consider spatial and temporal variability, measurement error, selection bias, confounding and latency. Combining environmental and health data can strengthen an assessment, but modelled exposure should not be mistaken for a direct measurement of an individual's dose.",
+      "wiki": "https://www.epa.gov/risk/conducting-human-health-risk-assessment",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-020",
+      "lastResearchUpdate": "2026-11-30",
+      "keyTerms": [
+        {
+          "term": "Exposure assessment",
+          "explanation": "A core concept used to analyse this field and interpret evidence."
+        },
+        {
+          "term": "Environmental monitoring",
+          "explanation": "A practical framework or method used in research and programme design."
+        },
+        {
+          "term": "Biomarker",
+          "explanation": "A factor that shapes health opportunities, exposure or outcomes."
+        },
+        {
+          "term": "Geospatial analysis",
+          "explanation": "An approach for involving people and institutions in decisions."
+        },
+        {
+          "term": "Measurement error",
+          "explanation": "A way to assess whether an intervention or conclusion is supported."
+        }
+      ],
+      "relatedQuestions": [
+        "How would this field approach a real-world environmental epidemiology problem in a specific community?",
+        "What evidence and limitations should be considered before applying these methods?"
+      ]
+    },
+    {
+      "id": "publichealthenvironmentalepidemiologyapplications",
+      "title": "Applications of Environmental Epidemiology",
+      "category": "Public Health: Environmental Epidemiology",
+      "short": "Environmental epidemiology can investigate questions such as whether air pollution is associated with respiratory illness, whether contaminated water creates a community exposure concern, or how heat affects health across neighbourhoods.",
+      "description": "Environmental epidemiology can investigate questions such as whether air pollution is associated with respiratory illness, whether contaminated water creates a community exposure concern, or how heat affects health across neighbourhoods. Findings can inform monitoring priorities, health advisories, land-use decisions, regulation and health-impact assessment. A careful investigation first establishes whether people could be exposed, identifies the relevant time period and population, then evaluates exposure and health evidence. Agencies such as ATSDR use exposure-pathway analysis to distinguish completed, potential and eliminated pathways. These categories describe evidence about contact, not a guarantee that illness has or has not occurred.",
+      "wiki": "https://atsdr.cdc.gov/pha-guidance/conducting_scientific_evaluations/exposure_pathways/exposure_pathways.html",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-020",
+      "lastResearchUpdate": "2026-11-30",
+      "keyTerms": [
+        {
+          "term": "Health impact assessment",
+          "explanation": "A core concept used to analyse this field and interpret evidence."
+        },
+        {
+          "term": "Community exposure",
+          "explanation": "A practical framework or method used in research and programme design."
+        },
+        {
+          "term": "Environmental monitoring",
+          "explanation": "A factor that shapes health opportunities, exposure or outcomes."
+        },
+        {
+          "term": "Exposure pathway analysis",
+          "explanation": "An approach for involving people and institutions in decisions."
+        },
+        {
+          "term": "Public-health action",
+          "explanation": "A way to assess whether an intervention or conclusion is supported."
+        }
+      ],
+      "relatedQuestions": [
+        "How would this field approach a real-world environmental epidemiology problem in a specific community?",
+        "What evidence and limitations should be considered before applying these methods?"
+      ]
+    },
+    {
+      "id": "publichealthinjuryepidemiologyfoundations",
+      "title": "Foundations of Injury Epidemiology",
+      "category": "Public Health: Injury Epidemiology",
+      "short": "Injury epidemiology examines the distribution, causes and consequences of injuries in populations.",
+      "description": "Injury epidemiology examines the distribution, causes and consequences of injuries in populations. It includes unintentional injuries such as road crashes, falls and burns, as well as violence-related injuries. The public-health approach begins by describing the magnitude and circumstances of the problem, identifies risk and protective factors, develops and evaluates prevention strategies, and shares findings to support wider implementation. Injury risk is shaped by interacting factors involving people, products, environments, infrastructure and policy. Counts and rates should be interpreted with attention to age, exposure to risk, severity, reporting practices and unequal social conditions.",
+      "wiki": "https://iris.who.int/bitstream/handle/10665/43628/9789241595254_eng.pdf",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-020",
+      "lastResearchUpdate": "2026-11-30",
+      "keyTerms": [
+        {
+          "term": "Injury surveillance",
+          "explanation": "A core concept used to analyse this field and interpret evidence."
+        },
+        {
+          "term": "Risk factor",
+          "explanation": "A practical framework or method used in research and programme design."
+        },
+        {
+          "term": "Primary prevention",
+          "explanation": "A factor that shapes health opportunities, exposure or outcomes."
+        },
+        {
+          "term": "Haddon matrix",
+          "explanation": "An approach for involving people and institutions in decisions."
+        },
+        {
+          "term": "Injury burden",
+          "explanation": "A way to assess whether an intervention or conclusion is supported."
+        }
+      ],
+      "relatedQuestions": [
+        "How would this field approach a real-world injury epidemiology problem in a specific community?",
+        "What evidence and limitations should be considered before applying these methods?"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "b20-src-001",
+      "title": "WHO Health promotion overview",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/health-promotion",
+      "roles": [
+        "A global definition and the Ottawa Charter strategies and action areas."
+      ],
+      "topicIds": [
+        "publichealthhealthpromotionfoundations"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b20-src-002",
+      "title": "WHO Ottawa Charter for Health Promotion",
+      "publisher": "World Health Organization",
+      "url": "https://www.afro.who.int/sites/default/files/2017-06/hpr%20ottawa_charter.pdf",
+      "roles": [
+        "The Charter's five action areas and community-led health promotion principles."
+      ],
+      "topicIds": [
+        "publichealthhealthpromotionmethods"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b20-src-003",
+      "title": "WHO Jakarta Declaration",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/teams/health-promotion/enhanced-wellbeing/fourth-conference/jakarta-declaration",
+      "roles": [
+        "Evidence-informed settings and multi-strategy health promotion."
+      ],
+      "topicIds": [
+        "publichealthhealthpromotionapplications"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b20-src-004",
+      "title": "CDC Understanding Risk Communication",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/public-health-risk-communication/php/about/understanding-risk-communication.html",
+      "roles": [
+        "Audience-centred communication, clarity, transparency and trust in public-health risk contexts."
+      ],
+      "topicIds": [
+        "publichealthhealthcommunicationfoundations"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b20-src-005",
+      "title": "CDC Identifying and Addressing Challenges in the Communication Environment",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/public-health-risk-communication/php/about/identifying-challenges.html",
+      "roles": [
+        "Communication-context assessment, uncertainty, risk perception, misinformation and trust."
+      ],
+      "topicIds": [
+        "publichealthhealthcommunicationmethods"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b20-src-006",
+      "title": "WHO Risk Communication and Community Engagement guidance",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/emergencies/risk-communications",
+      "roles": [
+        "WHO emergency risk communication and community-engagement resources."
+      ],
+      "topicIds": [
+        "publichealthhealthcommunicationapplications"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b20-src-007",
+      "title": "CDC Field Epidemiology Manual: Exposures and Conditions of Acute Environmental Origin",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/field-epi-manual/php/chapters/environmental-origin.html",
+      "roles": [
+        "Field investigation challenges in exposure measurement and linking exposure to health outcomes."
+      ],
+      "topicIds": [
+        "publichealthenvironmentalepidemiologyfoundations"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b20-src-008",
+      "title": "US EPA Conducting a Human Health Risk Assessment",
+      "publisher": "United States Environmental Protection Agency",
+      "url": "https://www.epa.gov/risk/conducting-human-health-risk-assessment",
+      "roles": [
+        "Exposure assessment, pathways, routes, magnitude, frequency and duration."
+      ],
+      "topicIds": [
+        "publichealthenvironmentalepidemiologymethods"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b20-src-009",
+      "title": "ATSDR Exposure Pathways",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://atsdr.cdc.gov/pha-guidance/conducting_scientific_evaluations/exposure_pathways/exposure_pathways.html",
+      "roles": [
+        "Five elements used to evaluate site-specific environmental exposure pathways."
+      ],
+      "topicIds": [
+        "publichealthenvironmentalepidemiologyapplications"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b20-src-010",
+      "title": "WHO Preventing Injuries: A Guide to the Public Health Approach",
+      "publisher": "World Health Organization",
+      "url": "https://iris.who.int/bitstream/handle/10665/43628/9789241595254_eng.pdf",
+      "roles": [
+        "The public-health sequence of surveillance, risk-factor identification, intervention development and evaluation."
+      ],
+      "topicIds": [
+        "publichealthinjuryepidemiologyfoundations"
+      ],
+      "sourceClass": "institutional"
+    }
+  ],
+  "claims": [
+    {
+      "id": "b20-clm-001",
+      "subjectId": "publichealthhealthpromotionfoundations",
+      "claim": "Health promotion is a broad public-health approach that helps people and communities gain greater control over the conditions that shape health.",
+      "sourceIds": [
+        "b20-src-001"
+      ],
+      "claimType": "definitional-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-002",
+      "subjectId": "publichealthhealthpromotionfoundations",
+      "claim": "The subject's methods and applications must be interpreted in context, with attention to population differences, evidence quality and uncertainty.",
+      "sourceIds": [
+        "b20-src-001"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-003",
+      "subjectId": "publichealthhealthpromotionmethods",
+      "claim": "Health-promotion methods combine community participation, policy change, supportive settings, education, service redesign and partnerships across sectors.",
+      "sourceIds": [
+        "b20-src-002"
+      ],
+      "claimType": "definitional-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-004",
+      "subjectId": "publichealthhealthpromotionmethods",
+      "claim": "The subject's methods and applications must be interpreted in context, with attention to population differences, evidence quality and uncertainty.",
+      "sourceIds": [
+        "b20-src-002"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-005",
+      "subjectId": "publichealthhealthpromotionapplications",
+      "claim": "Health promotion is applied in settings such as schools, workplaces, neighbourhoods, cities and health services.",
+      "sourceIds": [
+        "b20-src-003"
+      ],
+      "claimType": "definitional-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-006",
+      "subjectId": "publichealthhealthpromotionapplications",
+      "claim": "The subject's methods and applications must be interpreted in context, with attention to population differences, evidence quality and uncertainty.",
+      "sourceIds": [
+        "b20-src-003"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-007",
+      "subjectId": "publichealthhealthcommunicationfoundations",
+      "claim": "Health communication is the planned exchange of information that helps people, communities and institutions make decisions about health.",
+      "sourceIds": [
+        "b20-src-004"
+      ],
+      "claimType": "definitional-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-008",
+      "subjectId": "publichealthhealthcommunicationfoundations",
+      "claim": "The subject's methods and applications must be interpreted in context, with attention to population differences, evidence quality and uncertainty.",
+      "sourceIds": [
+        "b20-src-004"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-009",
+      "subjectId": "publichealthhealthcommunicationmethods",
+      "claim": "Health communication methods begin with audience research and a defined communication objective.",
+      "sourceIds": [
+        "b20-src-005"
+      ],
+      "claimType": "definitional-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-010",
+      "subjectId": "publichealthhealthcommunicationmethods",
+      "claim": "The subject's methods and applications must be interpreted in context, with attention to population differences, evidence quality and uncertainty.",
+      "sourceIds": [
+        "b20-src-005"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-011",
+      "subjectId": "publichealthhealthcommunicationapplications",
+      "claim": "Health communication is used in vaccination information, outbreak updates, screening invitations, environmental alerts, chronic-disease prevention and communication between patients and health professionals.",
+      "sourceIds": [
+        "b20-src-006"
+      ],
+      "claimType": "definitional-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-012",
+      "subjectId": "publichealthhealthcommunicationapplications",
+      "claim": "The subject's methods and applications must be interpreted in context, with attention to population differences, evidence quality and uncertainty.",
+      "sourceIds": [
+        "b20-src-006"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-013",
+      "subjectId": "publichealthenvironmentalepidemiologyfoundations",
+      "claim": "Environmental epidemiology studies how physical, chemical and biological factors in the environment relate to health in populations.",
+      "sourceIds": [
+        "b20-src-007"
+      ],
+      "claimType": "definitional-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-014",
+      "subjectId": "publichealthenvironmentalepidemiologyfoundations",
+      "claim": "The subject's methods and applications must be interpreted in context, with attention to population differences, evidence quality and uncertainty.",
+      "sourceIds": [
+        "b20-src-007"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-015",
+      "subjectId": "publichealthenvironmentalepidemiologymethods",
+      "claim": "Environmental epidemiology uses observational designs, field investigations, environmental monitoring, geographic information systems, exposure models and health-outcome data.",
+      "sourceIds": [
+        "b20-src-008"
+      ],
+      "claimType": "definitional-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-016",
+      "subjectId": "publichealthenvironmentalepidemiologymethods",
+      "claim": "The subject's methods and applications must be interpreted in context, with attention to population differences, evidence quality and uncertainty.",
+      "sourceIds": [
+        "b20-src-008"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-017",
+      "subjectId": "publichealthenvironmentalepidemiologyapplications",
+      "claim": "Environmental epidemiology can investigate questions such as whether air pollution is associated with respiratory illness, whether contaminated water creates a community exposure concern, or how heat affects health across neighbourhoods.",
+      "sourceIds": [
+        "b20-src-009"
+      ],
+      "claimType": "definitional-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-018",
+      "subjectId": "publichealthenvironmentalepidemiologyapplications",
+      "claim": "The subject's methods and applications must be interpreted in context, with attention to population differences, evidence quality and uncertainty.",
+      "sourceIds": [
+        "b20-src-009"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-019",
+      "subjectId": "publichealthinjuryepidemiologyfoundations",
+      "claim": "Injury epidemiology examines the distribution, causes and consequences of injuries in populations.",
+      "sourceIds": [
+        "b20-src-010"
+      ],
+      "claimType": "definitional-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "b20-clm-020",
+      "subjectId": "publichealthinjuryepidemiologyfoundations",
+      "claim": "The subject's methods and applications must be interpreted in context, with attention to population differences, evidence quality and uncertainty.",
+      "sourceIds": [
+        "b20-src-010"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-30"
+    }
+  ]
+}
