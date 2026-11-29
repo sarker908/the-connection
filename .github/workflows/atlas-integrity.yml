@@ -23,3 +23,5 @@ jobs:
         run: node --check assets/js/app.js && node --check assets/js/phase1.js
       - name: Validate atlas data and references
         run: node scripts/validate-atlas.mjs
+      - name: Audit editorial content quality
+        run: node scripts/audit-content-quality.mjs
