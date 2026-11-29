@@ -471,3 +471,15 @@ button,a{-webkit-tap-highlight-color:transparent}
 
 /* Batch 012: consistent keyboard focus for atlas controls */
 button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline-color:var(--red);outline-offset:3px}
+
+
+/* Topic-specific research discovery */
+.reader-discovery{margin-top:26px;padding:20px 0;border-top:1px solid var(--rule)}
+.reader-discovery h3{font:500 23px/1.2 var(--serif);margin:0 0 8px}
+.reader-discovery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:15px}
+.reader-discovery-link{display:flex;flex-direction:column;gap:7px;min-width:0;padding:13px;border:1px solid var(--rule);background:rgba(255,255,255,.22);text-decoration:none;color:var(--ink);transition:background .18s,border-color .18s}
+.reader-discovery-link:hover{background:#fffdf7;border-color:#a8a092}
+.reader-discovery-link strong{font:500 15px var(--serif)}
+.reader-discovery-link small{font:10px/1.45 var(--mono);color:#77776f}
+.reader-discovery-link span{font:9px var(--mono);color:var(--red);margin-top:3px}
+@media(max-width:650px){.reader-discovery-grid{grid-template-columns:1fr}}
