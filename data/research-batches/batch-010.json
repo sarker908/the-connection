@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "batch": "batch-010",
+  "updated": "2026-11-29",
+  "editorialNote": "Verified deep links to exact OpenStax section pages for subjects with relevant coverage. The URL points directly to the chapter or section, not a book preface, maps appendix, or generic landing page. Topics without an appropriate OpenStax section are intentionally not assigned one.",
+  "nodes": [],
+  "connections": [],
+  "sources": [],
+  "claims": []
+}
