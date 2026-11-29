@@ -72,7 +72,7 @@ async function getMedia(n){
     const allowed=pages.map(page=>{
      const info=page.imageinfo?.[0],meta=info?.extmetadata||{};
      const license=(meta.LicenseShortName?.value||meta.UsageTerms?.value||"").replace(/<[^>]*>/g,"").trim();
-     const isFree=/public domain|CC0|CC BY(?:-SA)?(?:\s|$)|Creative Commons Attribution/i.test(license);
+     const isFree=/public domain|CC0|Public Domain Mark/i.test(license);
      return isFree&&info?.thumburl?{image:info.thumburl,source:info.descriptionurl||"https://commons.wikimedia.org/wiki/"+encodeURIComponent(page.title.replace(/ /g,"_")),license,artist:(meta.Artist?.value||"").replace(/<[^>]*>/g,"").trim()}:null;
     }).filter(Boolean);
     const normalized=title.toLowerCase().replace(/[_-]/g," ").trim();
@@ -80,19 +80,7 @@ async function getMedia(n){
     if(best)return{...best,extract:summary?.extract||null};
    }
   }catch(error){}
-  // Fallback to the article image if Commons has no suitable free match.
-  const image=summary?.thumbnail?.source||summary?.originalimage?.source||null;
-  if(image)return{image,extract:summary?.extract||null,source:summary?.content_urls?.desktop?.page||n.wiki||null,license:"Article image; licence varies"};
-  try{
-   const searchUrl="https://en.wikipedia.org/w/rest.php/v1/search/page?q="+encodeURIComponent(title)+"&limit=5";
-   const response=await fetch(searchUrl);
-   if(response.ok){
-    const data=await response.json(),pages=data.pages||[];
-    const normalized=title.toLowerCase().replace(/[_-]/g," ").trim();
-    const best=pages.find(page=>page.title?.toLowerCase()===normalized&&page.thumbnail?.url)||pages.find(page=>page.thumbnail?.url);
-    if(best?.thumbnail?.url)return{image:best.thumbnail.url.startsWith("//")?"https:"+best.thumbnail.url:best.thumbnail.url,extract:summary?.extract||null,source:summary?.content_urls?.desktop?.page||"https://en.wikipedia.org/wiki/"+encodeURIComponent((best.key||best.title).replace(/ /g,"_")),license:"Article image; licence varies"};
-   }
-  }catch(error){}
+  // Never substitute an image with an unclear or non-free licence.
   return summary?{image:null,extract:summary.extract||null,source:summary.content_urls?.desktop?.page||n.wiki||null}:null;
  })();
  mediaCache.set(key,task);
