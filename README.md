@@ -5,7 +5,7 @@
 ## Current collection
 
 - **2354 subjects** across **512 collections**
-- **1783 relationships** connecting subjects across disciplines
+- **1775 relationships** connecting subjects across disciplines
 - **132 historical milestones**
 - **81 biographical profiles**
 - **1459 unique source records** in the structured source register
