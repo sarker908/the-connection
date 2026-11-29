@@ -172,3 +172,18 @@
 @media(max-width:850px){.personalized-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.personalized-section{padding:66px 5% 72px}.personalized-heading{display:block}.personalized-heading h2{font-size:38px}.personalized-refresh{margin-top:17px}.personalized-grid{grid-template-columns:1fr;gap:8px}.personalized-card{min-height:150px;padding:16px}.personalized-card strong{font-size:21px}}
 @media(prefers-reduced-motion:reduce){.personalized-card{transition:none}}
+
+
+/* Phase 6: reveal indirect paths between different fields */
+.reader-bridge-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:17px}
+.reader-bridge-card{display:flex;flex-direction:column;min-width:0;padding:15px;border:1px solid #d9d2c5;background:#f8f6f0}
+.reader-bridge-index{font:8px var(--mono);letter-spacing:1px;color:var(--red);margin-bottom:13px}
+.reader-bridge-path{display:flex;flex-direction:column;align-items:flex-start;gap:8px;flex:1}
+.reader-bridge-path strong{font:500 15px/1.3 var(--serif);color:#66665e}
+.reader-bridge-path>span{font:8px/1.5 var(--mono);color:#858176}
+.reader-bridge-path button{max-width:100%;padding:0;border:0;background:transparent;color:var(--ink);font:500 17px/1.25 var(--serif);text-align:left;overflow-wrap:anywhere;cursor:pointer}
+.reader-bridge-path button:hover{color:var(--red)}
+.reader-bridge-card>small{display:block;margin-top:15px;padding-top:10px;border-top:1px solid #e2ddd3;font:8px var(--mono);letter-spacing:.4px;color:#858176}
+.reader-bridge-path button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media(max-width:700px){.reader-bridge-grid{grid-template-columns:1fr}.reader-bridge-card{padding:14px}.reader-bridge-path button{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.reader-bridge-path button{transition:none}}
