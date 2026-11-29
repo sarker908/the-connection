@@ -187,3 +187,37 @@
 .reader-bridge-path button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 @media(max-width:700px){.reader-bridge-grid{grid-template-columns:1fr}.reader-bridge-card{padding:14px}.reader-bridge-path button{font-size:18px}}
 @media(prefers-reduced-motion:reduce){.reader-bridge-path button{transition:none}}
+
+ 
+/* Phase 7: interactive subject network map */
+.network-explorer-section{padding:88px 7% 92px;background:#f7f4ec;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.network-explorer-heading{max-width:1320px;margin:0 auto 25px;display:flex;align-items:end;justify-content:space-between;gap:25px}
+.network-explorer-heading h2{font:500 clamp(38px,4.2vw,56px)/1.06 var(--serif);letter-spacing:-1.4px;margin:0}
+.network-explorer-heading h2 em{color:var(--red)}
+.network-explorer-heading .section-deck{max-width:620px;margin:12px 0 0}
+.network-controls{display:grid;grid-template-columns:minmax(190px,1fr) auto;align-items:end;gap:9px;min-width:min(390px,100%)}
+.network-controls label{grid-column:1/-1;font:8px var(--mono);letter-spacing:1px;color:#858176}
+.network-controls select{min-width:0;width:100%;padding:11px;border:1px solid #cfc7b9;background:#fbf9f3;color:var(--ink);font:11px var(--sans)}
+.network-controls button{padding:12px 14px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);font:9px var(--mono);cursor:pointer}
+.network-controls button:hover{background:var(--red);border-color:var(--red)}
+.network-map-frame{max-width:1320px;margin:0 auto;border:1px solid #d8d0c2;background:#fbf9f3;overflow:hidden}
+.network-graph{min-height:420px;display:grid;place-items:center;padding:8px}
+.network-svg{display:block;width:100%;max-width:900px;height:auto;overflow:visible}
+.network-edge{stroke:#c9c1b3;stroke-width:1.5;stroke-dasharray:4 5}
+.network-edge-label{fill:#8a8377;font:8px var(--mono);text-anchor:middle;paint-order:stroke;stroke:#fbf9f3;stroke-width:5px;stroke-linejoin:round}
+.network-node,.network-center{cursor:pointer;outline:none}
+.network-node circle,.network-center circle{stroke:#fbf9f3;stroke-width:4;transition:stroke .18s,stroke-width .18s,filter .18s}
+.network-node:hover circle,.network-node:focus circle,.network-center:hover circle,.network-center:focus circle{stroke:var(--red);stroke-width:6;filter:brightness(1.08)}
+.network-node-title,.network-center-title{fill:var(--ink);font:500 12px var(--serif);text-anchor:middle;pointer-events:none}
+.network-node-category,.network-center-caption{fill:#898276;font:7px var(--mono);letter-spacing:.5px;text-anchor:middle;pointer-events:none}
+.network-center-title{font-size:15px}
+.network-center-caption{font-size:7px}
+.network-map-footer{max-width:1320px;margin:13px auto 0;display:flex;align-items:center;gap:18px;flex-wrap:wrap;color:#77756d;font:8px var(--mono);letter-spacing:.5px}
+.network-map-footer>span{display:flex;align-items:center;gap:7px}
+.network-dot{width:8px;height:8px;border-radius:50%;background:#8a8172}
+.network-dot-center{background:var(--red)}
+.network-map-footer p{margin:0 0 0 auto;letter-spacing:0;text-transform:none;font:9px/1.5 var(--sans)}
+.network-empty{padding:25px;text-align:center;color:#77756d;font:11px/1.7 var(--sans)}
+.network-controls select:focus-visible,.network-controls button:focus-visible,.network-node:focus circle,.network-center:focus circle{outline:none;stroke:var(--red);stroke-width:6}
+@media(max-width:760px){.network-explorer-section{padding:66px 5% 72px}.network-explorer-heading{display:block}.network-explorer-heading h2{font-size:38px}.network-controls{min-width:0;margin-top:20px;grid-template-columns:minmax(0,1fr) auto}.network-graph{min-height:270px;padding:0}.network-svg{min-width:620px}.network-map-frame{overflow-x:auto}.network-map-footer{gap:11px}.network-map-footer p{flex-basis:100%;margin:0}}
+@media(prefers-reduced-motion:reduce){.network-node circle,.network-center circle{transition:none}}
