@@ -1,0 +1,1312 @@
+{
+  "schemaVersion": 1,
+  "batch": "batch-012",
+  "updated": "2026-11-29",
+  "editorialNote": "Research enrichment for 25 existing subjects. Original explanations synthesize the listed scientific and institutional references. Claims are traceability aids pending independent editorial review. These are updates, not new subject records.",
+  "updates": [
+    {
+      "id": "atlas_climate_science_climate_system_components",
+      "title": "Climate system components",
+      "category": "Climate Science",
+      "type": "Foundations and key ideas",
+      "icon": "🌡️",
+      "short": "Earth's climate is an interconnected system of atmosphere, ocean, land, ice and living organisms. These components exchange energy, water, carbon and momentum. The atmosphere moves heat and moisture; oceans store and redistribute heat; ice and snow influence reflectivity; land and ecosystems shape water and carbon exchanges. A change in one component can alter others through feedbacks. Climate science therefore evaluates multiple indicators together rather than treating temperature or rainfall as isolated variables.",
+      "description": "Earth's climate is an interconnected system of atmosphere, ocean, land, ice and living organisms. These components exchange energy, water, carbon and momentum. The atmosphere moves heat and moisture; oceans store and redistribute heat; ice and snow influence reflectivity; land and ecosystems shape water and carbon exchanges. A change in one component can alter others through feedbacks. Climate science therefore evaluates multiple indicators together rather than treating temperature or rainfall as isolated variables. ipcc2|ipcc3",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Climate%20system%20components",
+      "collectionDescription": "The physical processes, evidence and projections used to understand climate.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_climate_science_greenhouse_effect",
+      "title": "Greenhouse effect",
+      "category": "Climate Science",
+      "type": "Historical development",
+      "icon": "🌡️",
+      "short": "Earth's surface absorbs solar energy and emits infrared radiation. Greenhouse gases absorb and re-emit some outgoing infrared energy, slowing heat loss to space. This natural process keeps the planet habitable. Human activities have increased concentrations of carbon dioxide, methane and other greenhouse gases, strengthening radiative forcing and warming the atmosphere, ocean and land. The greenhouse effect is a well-understood physical process and should not be confused with ozone depletion or local air pollution.",
+      "description": "Earth's surface absorbs solar energy and emits infrared radiation. Greenhouse gases absorb and re-emit some outgoing infrared energy, slowing heat loss to space. This natural process keeps the planet habitable. Human activities have increased concentrations of carbon dioxide, methane and other greenhouse gases, strengthening radiative forcing and warming the atmosphere, ocean and land. The greenhouse effect is a well-understood physical process and should not be confused with ozone depletion or local air pollution. ipcc3|ipcc7",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Greenhouse%20effect",
+      "collectionDescription": "The physical processes, evidence and projections used to understand climate.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_climate_science_paleoclimate_evidence",
+      "title": "Paleoclimate evidence",
+      "category": "Climate Science",
+      "type": "Systems and structures",
+      "icon": "🌡️",
+      "short": "Paleoclimatology reconstructs climate before widespread instrumental measurements using natural archives such as tree rings, ice cores, corals, lake and ocean sediments, cave deposits and historical records. These proxies preserve indirect evidence about temperature, precipitation, ice volume and atmospheric composition. Each archive has different dating methods, resolution and uncertainties, so researchers compare independent records and calibrate proxies against observations where possible. These records place modern change in a longer context and help test climate models and process understanding.",
+      "description": "Paleoclimatology reconstructs climate before widespread instrumental measurements using natural archives such as tree rings, ice cores, corals, lake and ocean sediments, cave deposits and historical records. These proxies preserve indirect evidence about temperature, precipitation, ice volume and atmospheric composition. Each archive has different dating methods, resolution and uncertainties, so researchers compare independent records and calibrate proxies against observations where possible. These records place modern change in a longer context and help test climate models and process understanding. ipcc2|nasaP",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Paleoclimate%20evidence",
+      "collectionDescription": "The physical processes, evidence and projections used to understand climate.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_climate_science_climate_variability",
+      "title": "Climate variability",
+      "category": "Climate Science",
+      "type": "Practical applications",
+      "icon": "🌡️",
+      "short": "Climate varies from year to year and across decades because of interactions within the atmosphere-ocean system and changes in natural external influences such as volcanic eruptions and solar output. Phenomena such as El Niño–Southern Oscillation redistribute heat and rainfall, producing strong regional effects. This variability occurs alongside long-term human-caused trends and can temporarily amplify or mask warming over a particular region or short period. Long records and multiple indicators help distinguish natural fluctuations from sustained trends.",
+      "description": "Climate varies from year to year and across decades because of interactions within the atmosphere-ocean system and changes in natural external influences such as volcanic eruptions and solar output. Phenomena such as El Niño–Southern Oscillation redistribute heat and rainfall, producing strong regional effects. This variability occurs alongside long-term human-caused trends and can temporarily amplify or mask warming over a particular region or short period. Long records and multiple indicators help distinguish natural fluctuations from sustained trends. ipcc2|ipcc3",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Climate%20variability",
+      "collectionDescription": "The physical processes, evidence and projections used to understand climate.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_climate_science_extreme_weather_attribution",
+      "title": "Extreme weather attribution",
+      "category": "Climate Science",
+      "type": "Evidence and evaluation",
+      "icon": "🌡️",
+      "short": "Event attribution estimates whether and how human-caused climate change altered the likelihood or intensity of a defined extreme event. Researchers compare observations and model simulations of the actual climate with counterfactual simulations representing a climate without human influence. Results depend on event definition, data quality, model suitability and physical mechanisms. Attribution is not always possible and confidence differs among hazards. A warmer atmosphere can intensify heat extremes and heavy precipitation, while effects on individual storms, droughts and compound events are more context-dependent.",
+      "description": "Event attribution estimates whether and how human-caused climate change altered the likelihood or intensity of a defined extreme event. Researchers compare observations and model simulations of the actual climate with counterfactual simulations representing a climate without human influence. Results depend on event definition, data quality, model suitability and physical mechanisms. Attribution is not always possible and confidence differs among hazards. A warmer atmosphere can intensify heat extremes and heavy precipitation, while effects on individual storms, droughts and compound events are more context-dependent. ipcc11|ipcc3",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Extreme%20weather%20attribution",
+      "collectionDescription": "The physical processes, evidence and projections used to understand climate.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_climate_science_climate_sensitivity",
+      "title": "Climate sensitivity",
+      "category": "Climate Science",
+      "type": "Tools and techniques",
+      "icon": "🌡️",
+      "short": "Climate sensitivity describes the global temperature response to a sustained change in radiative forcing. Equilibrium climate sensitivity focuses on eventual warming after atmospheric carbon dioxide is doubled and the system reaches equilibrium; transient measures describe warming during adjustment. Feedbacks involving water vapour, clouds, snow and ice, and the carbon cycle shape the response. Estimates combine physical understanding, instrumental observations, paleoclimate evidence and models. Because feedback strengths and long-term responses are uncertain, assessments report a range rather than a single certain outcome.",
+      "description": "Climate sensitivity describes the global temperature response to a sustained change in radiative forcing. Equilibrium climate sensitivity focuses on eventual warming after atmospheric carbon dioxide is doubled and the system reaches equilibrium; transient measures describe warming during adjustment. Feedbacks involving water vapour, clouds, snow and ice, and the carbon cycle shape the response. Estimates combine physical understanding, instrumental observations, paleoclimate evidence and models. Because feedback strengths and long-term responses are uncertain, assessments report a range rather than a single certain outcome. ipcc7|ipcc2",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Climate%20sensitivity",
+      "collectionDescription": "The physical processes, evidence and projections used to understand climate.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_climate_science_regional_climate_projections",
+      "title": "Regional climate projections",
+      "category": "Climate Science",
+      "type": "Current challenges",
+      "icon": "🌡️",
+      "short": "Regional projections describe possible future changes in temperature, rainfall, extremes and other variables at scales relevant to places and sectors. They combine global model information with regional models, statistical methods, observations and physical understanding. Projections are conditional on emissions and socioeconomic scenarios. Uncertainty comes from future human choices, model differences and natural variability. Local use requires attention to model skill, spatial scale, seasonality and the decision being made. A projection is not a precise forecast for a particular day or year.",
+      "description": "Regional projections describe possible future changes in temperature, rainfall, extremes and other variables at scales relevant to places and sectors. They combine global model information with regional models, statistical methods, observations and physical understanding. Projections are conditional on emissions and socioeconomic scenarios. Uncertainty comes from future human choices, model differences and natural variability. Local use requires attention to model skill, spatial scale, seasonality and the decision being made. A projection is not a precise forecast for a particular day or year. ipcc10|ipcc12",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Regional%20climate%20projections",
+      "collectionDescription": "The physical processes, evidence and projections used to understand climate.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_climate_science_climate_observations",
+      "title": "Climate observations",
+      "category": "Climate Science",
+      "type": "Emerging directions",
+      "icon": "🌡️",
+      "short": "Climate observations are sustained measurements of the atmosphere, ocean, land and cryosphere using stations, ships, buoys, satellites, aircraft and other instruments. Long-term monitoring depends on calibration, metadata, quality control, stable measurement practices and the ability to combine records from different platforms. Essential Climate Variables help identify the observations needed to monitor climate. Coverage remains uneven across regions and environments, and gaps can limit trend detection and climate services. Open, sustained observing systems support research, adaptation and early warning.",
+      "description": "Climate observations are sustained measurements of the atmosphere, ocean, land and cryosphere using stations, ships, buoys, satellites, aircraft and other instruments. Long-term monitoring depends on calibration, metadata, quality control, stable measurement practices and the ability to combine records from different platforms. Essential Climate Variables help identify the observations needed to monitor climate. Coverage remains uneven across regions and environments, and gaps can limit trend detection and climate services. Open, sustained observing systems support research, adaptation and early warning. gcos|ipcc2",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Climate%20observations",
+      "collectionDescription": "The physical processes, evidence and projections used to understand climate.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_disaster_risk_and_resilience_hazard_assessment",
+      "title": "Hazard assessment",
+      "category": "Disaster Risk & Resilience",
+      "type": "Foundations and key ideas",
+      "icon": "🌀",
+      "short": "Hazard assessment identifies potentially damaging events and evaluates their characteristics, location, frequency and intensity. It is one part of disaster-risk assessment, which also considers exposure and vulnerability. A hazard does not automatically become a disaster: impacts depend on who and what is exposed, susceptibility and capacity to cope. Good assessments combine historical records, scientific models, local knowledge and uncertainty analysis. Maps and scenarios should be updated as settlements, infrastructure, climate and environmental conditions change.",
+      "description": "Hazard assessment identifies potentially damaging events and evaluates their characteristics, location, frequency and intensity. It is one part of disaster-risk assessment, which also considers exposure and vulnerability. A hazard does not automatically become a disaster: impacts depend on who and what is exposed, susceptibility and capacity to cope. Good assessments combine historical records, scientific models, local knowledge and uncertainty analysis. Maps and scenarios should be updated as settlements, infrastructure, climate and environmental conditions change. sendai|undrr",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Hazard%20assessment",
+      "collectionDescription": "How communities assess hazards, reduce risk and recover from disasters.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_disaster_risk_and_resilience_early_warning_systems",
+      "title": "Early warning systems",
+      "category": "Disaster Risk & Resilience",
+      "type": "Methods and approaches",
+      "icon": "🌀",
+      "short": "An effective early warning system connects risk knowledge, hazard monitoring and forecasting, authoritative communication, and preparedness to act. These elements must work as an end-to-end chain: an accurate forecast has limited value if warnings do not reach people, are not understood or cannot be acted upon. Multi-hazard systems consider hazards that may occur together or trigger cascading impacts. Inclusive design accounts for language, disability, connectivity, trust and local communication practices. Bangladesh's national roadmap highlights combining digital alerts with established community channels.",
+      "description": "An effective early warning system connects risk knowledge, hazard monitoring and forecasting, authoritative communication, and preparedness to act. These elements must work as an end-to-end chain: an accurate forecast has limited value if warnings do not reach people, are not understood or cannot be acted upon. Multi-hazard systems consider hazards that may occur together or trigger cascading impacts. Inclusive design accounts for language, disability, connectivity, trust and local communication practices. Bangladesh's national roadmap highlights combining digital alerts with established community channels. undrr|wmoBD",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Early%20warning%20systems",
+      "collectionDescription": "How communities assess hazards, reduce risk and recover from disasters.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_disaster_risk_and_resilience_emergency_management",
+      "title": "Emergency management",
+      "category": "Disaster Risk & Resilience",
+      "type": "Systems and structures",
+      "icon": "🌀",
+      "short": "Emergency management organizes capabilities to prepare for, respond to and recover from emergencies. It includes risk analysis, contingency planning, coordination, public information, logistics, protection of essential services, evacuation or shelter where appropriate, and recovery planning. Responsibilities are shared across public agencies, local authorities, health services, utilities, humanitarian organizations, businesses and communities. Plans need clear roles, interoperable communication, accessible information and exercises that reveal gaps before a crisis. Effective management learns from events and updates plans as risks change.",
+      "description": "Emergency management organizes capabilities to prepare for, respond to and recover from emergencies. It includes risk analysis, contingency planning, coordination, public information, logistics, protection of essential services, evacuation or shelter where appropriate, and recovery planning. Responsibilities are shared across public agencies, local authorities, health services, utilities, humanitarian organizations, businesses and communities. Plans need clear roles, interoperable communication, accessible information and exercises that reveal gaps before a crisis. Effective management learns from events and updates plans as risks change. ifrc|sendai",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Emergency%20management",
+      "collectionDescription": "How communities assess hazards, reduce risk and recover from disasters.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_disaster_risk_and_resilience_community_resilience",
+      "title": "Community resilience",
+      "category": "Disaster Risk & Resilience",
+      "type": "Practical applications",
+      "icon": "🌀",
+      "short": "Community resilience is the ability of people and local institutions to anticipate, withstand, adapt to and recover from shocks while maintaining essential functions. It is shaped by social networks, livelihoods, health, infrastructure, information access, local leadership and public services. Resilience is not simply a community coping without outside support: institutions and governments influence whether risks are reduced fairly. Participation and local knowledge improve risk understanding and help preparedness work for groups who might otherwise be excluded.",
+      "description": "Community resilience is the ability of people and local institutions to anticipate, withstand, adapt to and recover from shocks while maintaining essential functions. It is shaped by social networks, livelihoods, health, infrastructure, information access, local leadership and public services. Resilience is not simply a community coping without outside support: institutions and governments influence whether risks are reduced fairly. Participation and local knowledge improve risk understanding and help preparedness work for groups who might otherwise be excluded. ifrc|sendai",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Community%20resilience",
+      "collectionDescription": "How communities assess hazards, reduce risk and recover from disasters.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_disaster_risk_and_resilience_flood_risk_planning",
+      "title": "Flood risk planning",
+      "category": "Disaster Risk & Resilience",
+      "type": "Tools and techniques",
+      "icon": "🌀",
+      "short": "Flood risk planning combines information about flood sources, pathways and likelihood with maps of people, buildings, infrastructure and ecosystems that may be affected. Options include keeping development away from high-risk areas, restoring floodplains, improving drainage, resilient infrastructure, evacuation routes and warnings. Structural defences can reduce some risks but may transfer risk or create false confidence if poorly planned. Planning should consider changing rainfall, sea level, land use, upstream decisions and residual risk even where protection systems exist.",
+      "description": "Flood risk planning combines information about flood sources, pathways and likelihood with maps of people, buildings, infrastructure and ecosystems that may be affected. Options include keeping development away from high-risk areas, restoring floodplains, improving drainage, resilient infrastructure, evacuation routes and warnings. Structural defences can reduce some risks but may transfer risk or create false confidence if poorly planned. Planning should consider changing rainfall, sea level, land use, upstream decisions and residual risk even where protection systems exist. sendai|hydroSOS",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Flood%20risk%20planning",
+      "collectionDescription": "How communities assess hazards, reduce risk and recover from disasters.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_disaster_risk_and_resilience_cyclone_preparedness",
+      "title": "Cyclone preparedness",
+      "category": "Disaster Risk & Resilience",
+      "type": "Ethics and governance",
+      "icon": "🌀",
+      "short": "Cyclone preparedness connects forecasts and warning signals with actions that reduce exposure before destructive winds, rainfall and storm surge arrive. Measures include accessible shelters, evacuation routes, transport for people with limited mobility, protection of livestock and documents, backup communications, trained volunteers and clear triggers for moving. Forecast uncertainty means plans must use official warnings and locally agreed procedures. Bangladesh's experience illustrates the value of linking meteorological monitoring, public communication, shelters and community-based preparedness.",
+      "description": "Cyclone preparedness connects forecasts and warning signals with actions that reduce exposure before destructive winds, rainfall and storm surge arrive. Measures include accessible shelters, evacuation routes, transport for people with limited mobility, protection of livestock and documents, backup communications, trained volunteers and clear triggers for moving. Forecast uncertainty means plans must use official warnings and locally agreed procedures. Bangladesh's experience illustrates the value of linking meteorological monitoring, public communication, shelters and community-based preparedness. wmoBD|bmd",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Cyclone%20preparedness",
+      "collectionDescription": "How communities assess hazards, reduce risk and recover from disasters.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_disaster_risk_and_resilience_earthquake_preparedness",
+      "title": "Earthquake preparedness",
+      "category": "Disaster Risk & Resilience",
+      "type": "Current challenges",
+      "icon": "🌀",
+      "short": "Earthquake preparedness reduces vulnerability before shaking begins because reliable short-term prediction of the time and place of damaging earthquakes is not currently possible. Measures include enforcing and retrofitting building standards, securing heavy objects, planning safe evacuation and assembly, preparing supplies, training responders and maintaining resilient hospitals, water, power and communications. Protective actions during shaking depend on the building and local guidance. Preparedness must include people with disabilities and those who may need assistance during evacuation or recovery.",
+      "description": "Earthquake preparedness reduces vulnerability before shaking begins because reliable short-term prediction of the time and place of damaging earthquakes is not currently possible. Measures include enforcing and retrofitting building standards, securing heavy objects, planning safe evacuation and assembly, preparing supplies, training responders and maintaining resilient hospitals, water, power and communications. Protective actions during shaking depend on the building and local guidance. Preparedness must include people with disabilities and those who may need assistance during evacuation or recovery. sendai|ifrc",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Earthquake%20preparedness",
+      "collectionDescription": "How communities assess hazards, reduce risk and recover from disasters.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_disaster_risk_and_resilience_disaster_governance",
+      "title": "Disaster governance",
+      "category": "Disaster Risk & Resilience",
+      "type": "Emerging directions",
+      "icon": "🌀",
+      "short": "Disaster governance describes how responsibilities, authority, resources and accountability are organized across government, communities, civil society and the private sector. Strong governance connects risk information to land-use decisions, infrastructure standards, social protection, public investment, warning systems and recovery policy. It requires coordination across sectors and levels of government because risks cross administrative boundaries. Transparent decisions and participation help reveal who bears risk and whose needs are overlooked. Governance should address prevention and risk reduction, not only emergency response.",
+      "description": "Disaster governance describes how responsibilities, authority, resources and accountability are organized across government, communities, civil society and the private sector. Strong governance connects risk information to land-use decisions, infrastructure standards, social protection, public investment, warning systems and recovery policy. It requires coordination across sectors and levels of government because risks cross administrative boundaries. Transparent decisions and participation help reveal who bears risk and whose needs are overlooked. Governance should address prevention and risk reduction, not only emergency response. sendai|undrr",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Disaster%20governance",
+      "collectionDescription": "How communities assess hazards, reduce risk and recover from disasters.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_water_resources_groundwater_hydrology",
+      "title": "Groundwater hydrology",
+      "category": "Water Resources",
+      "type": "Historical development",
+      "icon": "💧",
+      "short": "Groundwater hydrology studies water in saturated soil and rock, how it enters aquifers through recharge, moves under gravity and pressure, and emerges into springs, wetlands, rivers or wells. Aquifer behaviour depends on porosity, permeability, geological structure and connection with surface water. A well's yield alone does not show whether pumping is sustainable because recharge rates vary widely. Monitoring water levels and quality is essential where abstraction, pollution, salinity or land subsidence may affect supplies.",
+      "description": "Groundwater hydrology studies water in saturated soil and rock, how it enters aquifers through recharge, moves under gravity and pressure, and emerges into springs, wetlands, rivers or wells. Aquifer behaviour depends on porosity, permeability, geological structure and connection with surface water. A well's yield alone does not show whether pumping is sustainable because recharge rates vary widely. Monitoring water levels and quality is essential where abstraction, pollution, salinity or land subsidence may affect supplies. usgsA|usgsF",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Groundwater%20hydrology",
+      "collectionDescription": "The science and management of freshwater systems and water infrastructure.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_water_resources_river_basin_planning",
+      "title": "River basin planning",
+      "category": "Water Resources",
+      "type": "Methods and approaches",
+      "icon": "💧",
+      "short": "A river basin is the land area draining toward a shared river network and outlet. Upstream decisions can affect water quantity, sediment, quality, flood peaks, ecosystems and livelihoods downstream, sometimes across national borders. Basin planning coordinates water allocation, land use, pollution control, infrastructure, environmental flows, flood and drought management, and community participation. It relies on shared data and institutions while accounting for seasonal variability and competing uses. A basin plan is an adaptive process, not a one-time blueprint.",
+      "description": "A river basin is the land area draining toward a shared river network and outlet. Upstream decisions can affect water quantity, sediment, quality, flood peaks, ecosystems and livelihoods downstream, sometimes across national borders. Basin planning coordinates water allocation, land use, pollution control, infrastructure, environmental flows, flood and drought management, and community participation. It relies on shared data and institutions while accounting for seasonal variability and competing uses. A basin plan is an adaptive process, not a one-time blueprint. unescoW|stream",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=River%20basin%20planning",
+      "collectionDescription": "The science and management of freshwater systems and water infrastructure.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_water_resources_drinking_water_treatment",
+      "title": "Drinking water treatment",
+      "category": "Water Resources",
+      "type": "Practical applications",
+      "icon": "💧",
+      "short": "Drinking-water treatment combines source protection and treatment barriers to reduce physical, chemical and microbial hazards. Depending on the source, processes may include screening, coagulation, sedimentation, filtration, disinfection and specialized contaminant removal. No single treatment train suits every place: design depends on raw-water quality, local hazards and operator capacity. WHO guidance emphasizes health-based targets, water safety plans from catchment to consumer, and independent surveillance. Safe supply also requires protecting water during storage and distribution.",
+      "description": "Drinking-water treatment combines source protection and treatment barriers to reduce physical, chemical and microbial hazards. Depending on the source, processes may include screening, coagulation, sedimentation, filtration, disinfection and specialized contaminant removal. No single treatment train suits every place: design depends on raw-water quality, local hazards and operator capacity. WHO guidance emphasizes health-based targets, water safety plans from catchment to consumer, and independent surveillance. Safe supply also requires protecting water during storage and distribution. who|usgsQ",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Drinking%20water%20treatment",
+      "collectionDescription": "The science and management of freshwater systems and water infrastructure.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_water_resources_water_quality_monitoring",
+      "title": "Water quality monitoring",
+      "category": "Water Resources",
+      "type": "Tools and techniques",
+      "icon": "💧",
+      "short": "Water quality monitoring uses planned sampling and measurement to assess whether water is suitable for drinking, ecosystems, agriculture, industry or recreation. Parameters may include temperature, turbidity, pH, dissolved oxygen, nutrients, microbes, salinity, metals and organic contaminants. Reliable programmes define objectives, sampling locations, frequency, methods, laboratory quality assurance and reporting. A single sample is only a snapshot: seasonal variation, storms and pollution sources can change conditions. Monitoring is useful when results are interpreted against intended uses and linked to management responses.",
+      "description": "Water quality monitoring uses planned sampling and measurement to assess whether water is suitable for drinking, ecosystems, agriculture, industry or recreation. Parameters may include temperature, turbidity, pH, dissolved oxygen, nutrients, microbes, salinity, metals and organic contaminants. Reliable programmes define objectives, sampling locations, frequency, methods, laboratory quality assurance and reporting. A single sample is only a snapshot: seasonal variation, storms and pollution sources can change conditions. Monitoring is useful when results are interpreted against intended uses and linked to management responses. who|wins",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Water%20quality%20monitoring",
+      "collectionDescription": "The science and management of freshwater systems and water infrastructure.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_water_resources_drought_management",
+      "title": "Drought management",
+      "category": "Water Resources",
+      "type": "Current challenges",
+      "icon": "💧",
+      "short": "Drought management addresses a slow-onset hazard affecting rainfall, soil moisture, streamflow, reservoirs, groundwater, crops, ecosystems and health. Meteorological, agricultural, hydrological and socioeconomic drought describe different parts of the problem and may develop at different times. Effective management combines monitoring and early warning with demand management, efficient irrigation, drought plans, protection of essential supplies and support for livelihoods. Groundwater can buffer short dry periods but may decline when pumping exceeds recharge. Plans should reflect local water systems and vulnerable groups.",
+      "description": "Drought management addresses a slow-onset hazard affecting rainfall, soil moisture, streamflow, reservoirs, groundwater, crops, ecosystems and health. Meteorological, agricultural, hydrological and socioeconomic drought describe different parts of the problem and may develop at different times. Effective management combines monitoring and early warning with demand management, efficient irrigation, drought plans, protection of essential supplies and support for livelihoods. Groundwater can buffer short dry periods but may decline when pumping exceeds recharge. Plans should reflect local water systems and vulnerable groups. drought|unescoW",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Drought%20management",
+      "collectionDescription": "The science and management of freshwater systems and water infrastructure.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_renewable_energy_systems_solar_photovoltaics",
+      "title": "Solar photovoltaics",
+      "category": "Renewable Energy Systems",
+      "type": "Foundations and key ideas",
+      "icon": "☀️",
+      "short": "Solar photovoltaic systems convert sunlight into electrical energy using semiconductor cells. Cells are connected into modules and arrays, while inverters convert direct-current output into alternating current for appliances or the grid. A complete system also includes mounting, wiring, protection and monitoring. Output varies with sunlight, temperature, shading, orientation and system condition. Solar PV can be deployed at many scales, but large shares require planning for grid connections, flexibility, land use, recycling and supply chains.",
+      "description": "Solar photovoltaic systems convert sunlight into electrical energy using semiconductor cells. Cells are connected into modules and arrays, while inverters convert direct-current output into alternating current for appliances or the grid. A complete system also includes mounting, wiring, protection and monitoring. Output varies with sunlight, temperature, shading, orientation and system condition. Solar PV can be deployed at many scales, but large shares require planning for grid connections, flexibility, land use, recycling and supply chains. solar|ieaR",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Solar%20photovoltaics",
+      "collectionDescription": "Technologies and systems for generating energy from replenishable sources.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_renewable_energy_systems_onshore_wind_energy",
+      "title": "Onshore wind energy",
+      "category": "Renewable Energy Systems",
+      "type": "Methods and approaches",
+      "icon": "☀️",
+      "short": "Onshore wind turbines convert the kinetic energy of moving air into electricity. Wind turns aerodynamic blades connected to a rotor and generator; output depends on wind speed, turbine design and operating limits. Wind farms require resource assessment, suitable siting, grid access, transport and construction planning, and engagement with nearby communities. Environmental assessment considers birds, bats, habitats, noise and cumulative effects. Wind output varies, so forecasting, transmission, flexible demand, storage and coordination with other generators help integrate it into electricity systems.",
+      "description": "Onshore wind turbines convert the kinetic energy of moving air into electricity. Wind turns aerodynamic blades connected to a rotor and generator; output depends on wind speed, turbine design and operating limits. Wind farms require resource assessment, suitable siting, grid access, transport and construction planning, and engagement with nearby communities. Environmental assessment considers birds, bats, habitats, noise and cumulative effects. Wind output varies, so forecasting, transmission, flexible demand, storage and coordination with other generators help integrate it into electricity systems. wind|ieaI",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Onshore%20wind%20energy",
+      "collectionDescription": "Technologies and systems for generating energy from replenishable sources.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_renewable_energy_systems_hydropower_systems",
+      "title": "Hydropower systems",
+      "category": "Renewable Energy Systems",
+      "type": "Practical applications",
+      "icon": "☀️",
+      "short": "Hydropower converts energy from moving or falling water into electricity through turbines and generators. Facilities include reservoir projects, run-of-river plants and pumped-storage systems with different operational roles. Generation depends on water flow and hydraulic head, so output is influenced by seasonal hydrology, drought, sediment and competing water uses. Planning must assess river ecology, fish movement, sediment, community impacts, resettlement, safety and cumulative basin effects. Hydropower can provide dispatchable generation or storage, but performance and impacts vary by site and design.",
+      "description": "Hydropower converts energy from moving or falling water into electricity through turbines and generators. Facilities include reservoir projects, run-of-river plants and pumped-storage systems with different operational roles. Generation depends on water flow and hydraulic head, so output is influenced by seasonal hydrology, drought, sediment and competing water uses. Planning must assess river ecology, fish movement, sediment, community impacts, resettlement, safety and cumulative basin effects. Hydropower can provide dispatchable generation or storage, but performance and impacts vary by site and design. hydro|ieaR",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Hydropower%20systems",
+      "collectionDescription": "Technologies and systems for generating energy from replenishable sources.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    },
+    {
+      "id": "atlas_renewable_energy_systems_renewable_energy_integration",
+      "title": "Renewable energy integration",
+      "category": "Renewable Energy Systems",
+      "type": "Emerging directions",
+      "icon": "☀️",
+      "short": "Renewable integration is the technical, operational, market and planning work needed to accommodate growing shares of resources such as solar and wind while maintaining reliable electricity. Measures include modernizing transmission and distribution, improving forecasts, making generation and demand more flexible, coordinating markets, using storage where valuable, and updating grid codes and operations. The appropriate mix depends on the existing power system and the timing and geography of generation and demand. Integration is not a single-technology problem; it requires coordinated institutions, infrastructure and investment.",
+      "description": "Renewable integration is the technical, operational, market and planning work needed to accommodate growing shares of resources such as solar and wind while maintaining reliable electricity. Measures include modernizing transmission and distribution, improving forecasts, making generation and demand more flexible, coordinating markets, using storage where valuable, and updating grid codes and operations. The appropriate mix depends on the existing power system and the timing and geography of generation and demand. Integration is not a single-technology problem; it requires coordinated institutions, infrastructure and investment. ieaI|ieaR",
+      "wiki": "https://en.wikipedia.org/w/index.php?search=Renewable%20energy%20integration",
+      "collectionDescription": "Technologies and systems for generating energy from replenishable sources.",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-012"
+    }
+  ],
+  "connections": [],
+  "sources": [
+    {
+      "id": "b12-src-001",
+      "title": "IPCC AR6 WGI Chapter 2: Changing State of the Climate System",
+      "publisher": "IPCC",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-2/",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_climate_science_climate_system_components",
+        "atlas_climate_science_paleoclimate_evidence",
+        "atlas_climate_science_climate_variability",
+        "atlas_climate_science_climate_sensitivity",
+        "atlas_climate_science_climate_observations"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b12-src-002",
+      "title": "IPCC AR6 WGI Chapter 3: Human Influence on the Climate System",
+      "publisher": "IPCC",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-3/",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_climate_science_climate_system_components",
+        "atlas_climate_science_greenhouse_effect",
+        "atlas_climate_science_climate_variability",
+        "atlas_climate_science_extreme_weather_attribution"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b12-src-003",
+      "title": "IPCC AR6 WGI Chapter 7: The Earth's Energy Budget, Climate Feedbacks, and Climate Sensitivity",
+      "publisher": "IPCC",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_climate_science_greenhouse_effect",
+        "atlas_climate_science_climate_sensitivity"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b12-src-004",
+      "title": "IPCC AR6 WGI Chapter 10: Linking Global to Regional Climate Change",
+      "publisher": "IPCC",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-10/",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_climate_science_regional_climate_projections"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b12-src-005",
+      "title": "IPCC AR6 WGI Chapter 11: Weather and Climate Extreme Events in a Changing Climate",
+      "publisher": "IPCC",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-11/",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_climate_science_extreme_weather_attribution"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b12-src-006",
+      "title": "IPCC AR6 WGI Chapter 12: Climate Change Information for Regional Impact and Risk Assessment",
+      "publisher": "IPCC",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-12/",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_climate_science_regional_climate_projections"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b12-src-007",
+      "title": "Paleoclimatology: Explaining the Evidence",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/paleoclimatology-explaining-the-evidence/",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_climate_science_paleoclimate_evidence"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-008",
+      "title": "Global Climate Observing System",
+      "publisher": "WMO, IOC-UNESCO, UNEP and ISC",
+      "url": "https://gcos.wmo.int/site/global-climate-observing-system-gcos",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_climate_science_climate_observations"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-009",
+      "title": "Sendai Framework for Disaster Risk Reduction 2015-2030",
+      "publisher": "UNDRR",
+      "url": "https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_disaster_risk_and_resilience_hazard_assessment",
+        "atlas_disaster_risk_and_resilience_emergency_management",
+        "atlas_disaster_risk_and_resilience_community_resilience",
+        "atlas_disaster_risk_and_resilience_flood_risk_planning",
+        "atlas_disaster_risk_and_resilience_earthquake_preparedness",
+        "atlas_disaster_risk_and_resilience_disaster_governance"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-010",
+      "title": "Definition: Early warning system",
+      "publisher": "UNDRR",
+      "url": "https://www.undrr.org/terminology/early-warning-system",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_disaster_risk_and_resilience_hazard_assessment",
+        "atlas_disaster_risk_and_resilience_early_warning_systems",
+        "atlas_disaster_risk_and_resilience_disaster_governance"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-011",
+      "title": "Disaster and crisis preparedness",
+      "publisher": "IFRC",
+      "url": "https://www.ifrc.org/our-work/disasters-climate-and-crises/disaster-and-crisis-preparedness",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_disaster_risk_and_resilience_emergency_management",
+        "atlas_disaster_risk_and_resilience_community_resilience",
+        "atlas_disaster_risk_and_resilience_earthquake_preparedness"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-012",
+      "title": "Bangladesh's Early Warnings for All national roadmap",
+      "publisher": "WMO",
+      "url": "https://wmo.int/media/news/bangladeshs-early-warnings-all-national-roadmap-scale-countrys-multi-hazard-early-warning-system",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_disaster_risk_and_resilience_early_warning_systems",
+        "atlas_disaster_risk_and_resilience_cyclone_preparedness"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-013",
+      "title": "Bangladesh Meteorological Department",
+      "publisher": "Bangladesh Meteorological Department",
+      "url": "https://www.bmd.gov.bd/web/en/",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_disaster_risk_and_resilience_cyclone_preparedness"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-014",
+      "title": "WMO supports implementation of Common Alerting Protocol and HydroSOS in Bangladesh",
+      "publisher": "WMO",
+      "url": "https://wmo.int/media/project-update/wmo-supports-implementation-of-common-alerting-protocol-and-hydrosos-bangladesh",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_disaster_risk_and_resilience_flood_risk_planning"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-015",
+      "title": "Aquifers and Groundwater",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/water-science-school/science/aquifers-and-groundwater",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_water_resources_groundwater_hydrology"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-016",
+      "title": "Groundwater Flow and the Water Cycle",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/water-science-school/science/groundwater-flow-and-water-cycle",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_water_resources_groundwater_hydrology"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-017",
+      "title": "United Nations World Water Development Report",
+      "publisher": "UNESCO",
+      "url": "https://www.unesco.org/reports/wwdr/en",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_water_resources_river_basin_planning",
+        "atlas_water_resources_drought_management"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-018",
+      "title": "Streamflow and the Water Cycle",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/water-science-school/science/streamflow-and-water-cycle",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_water_resources_river_basin_planning"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-019",
+      "title": "Guidelines for drinking-water quality: fourth edition incorporating the first, second and third addenda",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/publications/i/item/9789240121225",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_water_resources_drinking_water_treatment",
+        "atlas_water_resources_water_quality_monitoring"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-020",
+      "title": "Groundwater Quality",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/water-science-school/science/groundwater-quality",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_water_resources_drinking_water_treatment"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-021",
+      "title": "IHP Water Information Network System",
+      "publisher": "UNESCO",
+      "url": "https://ihp-wins.unesco.org/",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_water_resources_water_quality_monitoring"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-022",
+      "title": "Drought and Groundwater Levels",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/water-science-school/science/drought-and-groundwater-levels",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_water_resources_drought_management"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-023",
+      "title": "Solar Photovoltaic Technology Basics",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/systems/solar-photovoltaic-technology-basics",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_renewable_energy_systems_solar_photovoltaics"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-024",
+      "title": "Renewables 2026: Global Renewable Energy Forecast",
+      "publisher": "International Energy Agency",
+      "url": "https://www.iea.org/reports/renewables-2026",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_renewable_energy_systems_solar_photovoltaics",
+        "atlas_renewable_energy_systems_hydropower_systems",
+        "atlas_renewable_energy_systems_renewable_energy_integration"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-025",
+      "title": "How Do Wind Turbines Work?",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/systems/how-do-wind-turbines-work",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_renewable_energy_systems_onshore_wind_energy"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-026",
+      "title": "Integrating Solar and Wind: Global experience and emerging challenges",
+      "publisher": "International Energy Agency",
+      "url": "https://www.iea.org/reports/integrating-solar-and-wind/",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_renewable_energy_systems_onshore_wind_energy",
+        "atlas_renewable_energy_systems_renewable_energy_integration"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b12-src-027",
+      "title": "How Hydropower Works",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/water/how-hydropower-works",
+      "roles": [
+        "Subject-specific research and reference"
+      ],
+      "topicIds": [
+        "atlas_renewable_energy_systems_hydropower_systems"
+      ],
+      "sourceClass": "institutional"
+    }
+  ],
+  "claims": [
+    {
+      "id": "b12-clm-001",
+      "subjectId": "atlas_climate_science_climate_system_components",
+      "claim": "The climate system comprises interacting atmosphere, ocean, cryosphere, land and biosphere components.",
+      "sourceIds": [
+        "b12-src-001",
+        "b12-src-002"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-002",
+      "subjectId": "atlas_climate_science_climate_system_components",
+      "claim": "Assessing climate change across multiple components helps reveal linked changes and feedbacks.",
+      "sourceIds": [
+        "b12-src-001",
+        "b12-src-002"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-003",
+      "subjectId": "atlas_climate_science_greenhouse_effect",
+      "claim": "Greenhouse gases absorb and emit infrared radiation, affecting how energy leaves the Earth system.",
+      "sourceIds": [
+        "b12-src-002",
+        "b12-src-003"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-004",
+      "subjectId": "atlas_climate_science_greenhouse_effect",
+      "claim": "Human-caused increases in greenhouse-gas concentrations have strengthened radiative forcing and warmed the climate system.",
+      "sourceIds": [
+        "b12-src-002",
+        "b12-src-003"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-005",
+      "subjectId": "atlas_climate_science_paleoclimate_evidence",
+      "claim": "Paleoclimate reconstructions use natural archives and proxy measurements to infer climate before instrumental records.",
+      "sourceIds": [
+        "b12-src-001",
+        "b12-src-007"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-006",
+      "subjectId": "atlas_climate_science_paleoclimate_evidence",
+      "claim": "Proxy archives have different temporal resolution, dating uncertainty and climate sensitivity, so multiple lines of evidence are compared.",
+      "sourceIds": [
+        "b12-src-001",
+        "b12-src-007"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-007",
+      "subjectId": "atlas_climate_science_climate_variability",
+      "claim": "Internal climate variability can amplify or temporarily mask human-caused trends, especially at regional and decadal scales.",
+      "sourceIds": [
+        "b12-src-001",
+        "b12-src-002"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-008",
+      "subjectId": "atlas_climate_science_climate_variability",
+      "claim": "Natural variability has a relatively smaller influence on global temperature trends assessed over longer multi-decadal periods.",
+      "sourceIds": [
+        "b12-src-001",
+        "b12-src-002"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-009",
+      "subjectId": "atlas_climate_science_extreme_weather_attribution",
+      "claim": "Event attribution compares an extreme event's likelihood or intensity in the actual climate with a counterfactual climate without human influence.",
+      "sourceIds": [
+        "b12-src-005",
+        "b12-src-002"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-010",
+      "subjectId": "atlas_climate_science_extreme_weather_attribution",
+      "claim": "Attribution confidence varies with event type, region, observational coverage, model performance and physical processes.",
+      "sourceIds": [
+        "b12-src-005",
+        "b12-src-002"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-011",
+      "subjectId": "atlas_climate_science_climate_sensitivity",
+      "claim": "Equilibrium climate sensitivity describes long-term global temperature response to a sustained doubling of atmospheric carbon dioxide.",
+      "sourceIds": [
+        "b12-src-003",
+        "b12-src-001"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-012",
+      "subjectId": "atlas_climate_science_climate_sensitivity",
+      "claim": "Sensitivity estimates combine evidence from climate processes, instrumental observations, paleoclimate records and models.",
+      "sourceIds": [
+        "b12-src-003",
+        "b12-src-001"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-013",
+      "subjectId": "atlas_climate_science_regional_climate_projections",
+      "claim": "Regional climate information combines observations, global and regional models, and physical process understanding.",
+      "sourceIds": [
+        "b12-src-004",
+        "b12-src-006"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-014",
+      "subjectId": "atlas_climate_science_regional_climate_projections",
+      "claim": "Regional projections are conditional on scenarios and contain uncertainty from internal variability, model differences and future emissions.",
+      "sourceIds": [
+        "b12-src-004",
+        "b12-src-006"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-015",
+      "subjectId": "atlas_climate_science_climate_observations",
+      "claim": "Climate monitoring uses sustained in-situ and remote-sensing observations across the atmosphere, ocean, land and cryosphere.",
+      "sourceIds": [
+        "b12-src-008",
+        "b12-src-001"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-016",
+      "subjectId": "atlas_climate_science_climate_observations",
+      "claim": "GCOS identifies Essential Climate Variables and supports coordination and quality of climate observations.",
+      "sourceIds": [
+        "b12-src-008",
+        "b12-src-001"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-017",
+      "subjectId": "atlas_disaster_risk_and_resilience_hazard_assessment",
+      "claim": "Disaster risk assessment considers hazard, exposure, vulnerability and capacity rather than hazard alone.",
+      "sourceIds": [
+        "b12-src-009",
+        "b12-src-010"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-018",
+      "subjectId": "atlas_disaster_risk_and_resilience_hazard_assessment",
+      "claim": "Understanding disaster risk is a core priority of the Sendai Framework.",
+      "sourceIds": [
+        "b12-src-009",
+        "b12-src-010"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-019",
+      "subjectId": "atlas_disaster_risk_and_resilience_early_warning_systems",
+      "claim": "UNDRR identifies four interrelated elements: risk knowledge, monitoring and forecasting, warning communication, and preparedness to respond.",
+      "sourceIds": [
+        "b12-src-010",
+        "b12-src-012"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-020",
+      "subjectId": "atlas_disaster_risk_and_resilience_early_warning_systems",
+      "claim": "Bangladesh's Early Warnings for All roadmap emphasizes coordinated dissemination and reaching at-risk communities through multiple channels.",
+      "sourceIds": [
+        "b12-src-010",
+        "b12-src-012"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-021",
+      "subjectId": "atlas_disaster_risk_and_resilience_emergency_management",
+      "claim": "Emergency preparedness includes policy and standards, risk analysis and planning, and operational capacity for response.",
+      "sourceIds": [
+        "b12-src-011",
+        "b12-src-009"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-022",
+      "subjectId": "atlas_disaster_risk_and_resilience_emergency_management",
+      "claim": "The Sendai Framework links preparedness with recovery, rehabilitation and reconstruction that reduce future risk.",
+      "sourceIds": [
+        "b12-src-011",
+        "b12-src-009"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-023",
+      "subjectId": "atlas_disaster_risk_and_resilience_community_resilience",
+      "claim": "Disaster resilience depends on social, institutional and operational capacities, not only physical infrastructure.",
+      "sourceIds": [
+        "b12-src-011",
+        "b12-src-009"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-024",
+      "subjectId": "atlas_disaster_risk_and_resilience_community_resilience",
+      "claim": "The Sendai Framework calls for investment in disaster risk reduction and recovery that builds back better.",
+      "sourceIds": [
+        "b12-src-011",
+        "b12-src-009"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-025",
+      "subjectId": "atlas_disaster_risk_and_resilience_flood_risk_planning",
+      "claim": "Flood planning should assess hazard, exposure and vulnerability across catchments and settlements.",
+      "sourceIds": [
+        "b12-src-009",
+        "b12-src-014"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-026",
+      "subjectId": "atlas_disaster_risk_and_resilience_flood_risk_planning",
+      "claim": "Bangladesh flood and drought warning work links hydrological information with standardized alert communication and anticipatory action.",
+      "sourceIds": [
+        "b12-src-009",
+        "b12-src-014"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-027",
+      "subjectId": "atlas_disaster_risk_and_resilience_cyclone_preparedness",
+      "claim": "Cyclone preparedness connects warnings to actionable evacuation, shelter and community response arrangements.",
+      "sourceIds": [
+        "b12-src-012",
+        "b12-src-013"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-028",
+      "subjectId": "atlas_disaster_risk_and_resilience_cyclone_preparedness",
+      "claim": "Bangladesh's national early-warning roadmap identifies cyclones and storm surges as hazards requiring coordinated warning capabilities.",
+      "sourceIds": [
+        "b12-src-012",
+        "b12-src-013"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-029",
+      "subjectId": "atlas_disaster_risk_and_resilience_earthquake_preparedness",
+      "claim": "Earthquake risk reduction relies on preparedness and vulnerability reduction rather than dependable short-term prediction.",
+      "sourceIds": [
+        "b12-src-009",
+        "b12-src-011"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-030",
+      "subjectId": "atlas_disaster_risk_and_resilience_earthquake_preparedness",
+      "claim": "The Sendai Framework promotes understanding risk, governance, resilience investment and preparedness for response.",
+      "sourceIds": [
+        "b12-src-009",
+        "b12-src-011"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-031",
+      "subjectId": "atlas_disaster_risk_and_resilience_disaster_governance",
+      "claim": "Strengthening disaster risk governance is one of the four priorities for action in the Sendai Framework.",
+      "sourceIds": [
+        "b12-src-009",
+        "b12-src-010"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-032",
+      "subjectId": "atlas_disaster_risk_and_resilience_disaster_governance",
+      "claim": "Early-warning governance requires coordination among risk information, monitoring, communication and preparedness organizations.",
+      "sourceIds": [
+        "b12-src-009",
+        "b12-src-010"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-033",
+      "subjectId": "atlas_water_resources_groundwater_hydrology",
+      "claim": "Aquifers store groundwater in connected pores and fractures, and their ability to transmit water depends on geological properties.",
+      "sourceIds": [
+        "b12-src-015",
+        "b12-src-016"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-034",
+      "subjectId": "atlas_water_resources_groundwater_hydrology",
+      "claim": "Groundwater recharge, flow and discharge connect aquifers with precipitation, streams, wetlands and the wider water cycle.",
+      "sourceIds": [
+        "b12-src-015",
+        "b12-src-016"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-035",
+      "subjectId": "atlas_water_resources_river_basin_planning",
+      "claim": "A watershed is the land area that drains surface water toward a common outlet or river system.",
+      "sourceIds": [
+        "b12-src-017",
+        "b12-src-018"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-036",
+      "subjectId": "atlas_water_resources_river_basin_planning",
+      "claim": "Sustainable basin planning considers interconnected water uses, ecosystems, water quality and upstream-downstream communities.",
+      "sourceIds": [
+        "b12-src-017",
+        "b12-src-018"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-037",
+      "subjectId": "atlas_water_resources_drinking_water_treatment",
+      "claim": "WHO guidance promotes risk-based management from catchment to consumer, including health-based targets and water safety plans.",
+      "sourceIds": [
+        "b12-src-019",
+        "b12-src-020"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-038",
+      "subjectId": "atlas_water_resources_drinking_water_treatment",
+      "claim": "Clear-looking groundwater can still contain dissolved chemicals or gases that require assessment and treatment.",
+      "sourceIds": [
+        "b12-src-019",
+        "b12-src-020"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-039",
+      "subjectId": "atlas_water_resources_water_quality_monitoring",
+      "claim": "Water quality surveillance requires defined parameters, sampling plans and interpretation against health or environmental objectives.",
+      "sourceIds": [
+        "b12-src-019",
+        "b12-src-021"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-040",
+      "subjectId": "atlas_water_resources_water_quality_monitoring",
+      "claim": "WHO guidance treats independent surveillance as a complement to supplier risk management and water safety plans.",
+      "sourceIds": [
+        "b12-src-019",
+        "b12-src-021"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-041",
+      "subjectId": "atlas_water_resources_drought_management",
+      "claim": "Drought can affect precipitation, soil moisture, streamflow, reservoirs and groundwater on different timescales.",
+      "sourceIds": [
+        "b12-src-022",
+        "b12-src-017"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-042",
+      "subjectId": "atlas_water_resources_drought_management",
+      "claim": "Groundwater levels may decline during drought and can be further stressed when pumping exceeds recharge.",
+      "sourceIds": [
+        "b12-src-022",
+        "b12-src-017"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-043",
+      "subjectId": "atlas_renewable_energy_systems_solar_photovoltaics",
+      "claim": "Photovoltaic cells use semiconductor materials to convert sunlight into electrical current.",
+      "sourceIds": [
+        "b12-src-023",
+        "b12-src-024"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-044",
+      "subjectId": "atlas_renewable_energy_systems_solar_photovoltaics",
+      "claim": "A grid-connected PV system includes modules and components such as inverters that convert DC electricity to AC.",
+      "sourceIds": [
+        "b12-src-023",
+        "b12-src-024"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-045",
+      "subjectId": "atlas_renewable_energy_systems_onshore_wind_energy",
+      "claim": "Wind turbines use aerodynamic forces on rotor blades to turn a generator and produce electricity.",
+      "sourceIds": [
+        "b12-src-025",
+        "b12-src-026"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-046",
+      "subjectId": "atlas_renewable_energy_systems_onshore_wind_energy",
+      "claim": "Higher shares of variable wind generation require grid flexibility, improved forecasting and coordinated system operations.",
+      "sourceIds": [
+        "b12-src-025",
+        "b12-src-026"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-047",
+      "subjectId": "atlas_renewable_energy_systems_hydropower_systems",
+      "claim": "Hydropower plants use the kinetic energy of flowing water to turn turbines connected to generators.",
+      "sourceIds": [
+        "b12-src-027",
+        "b12-src-024"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-048",
+      "subjectId": "atlas_renewable_energy_systems_hydropower_systems",
+      "claim": "Hydropower output depends on water flow and elevation difference, while impacts depend on site, design and basin context.",
+      "sourceIds": [
+        "b12-src-027",
+        "b12-src-024"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-049",
+      "subjectId": "atlas_renewable_energy_systems_renewable_energy_integration",
+      "claim": "Integrating high shares of solar and wind requires system-level planning, grid infrastructure, flexibility and operational changes.",
+      "sourceIds": [
+        "b12-src-026",
+        "b12-src-024"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b12-clm-050",
+      "subjectId": "atlas_renewable_energy_systems_renewable_energy_integration",
+      "claim": "The IEA assesses renewable deployment and identifies policy, infrastructure and system challenges across energy sectors.",
+      "sourceIds": [
+        "b12-src-026",
+        "b12-src-024"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    }
+  ]
+}
