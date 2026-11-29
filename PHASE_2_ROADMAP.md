@@ -153,7 +153,7 @@ The batch is a focused first step in global coverage, not an exhaustive survey o
 
 - [x] Complete the planned implementation batches 012–016.
 - [x] Integrate each batch into the static website and automated data checks.
-- [x] Run structural and content-quality audits on the complete data set (2,866 subjects; 1,817 relationships; 2,659 sources; 393 claims; zero structural failures).
+- [x] Run structural and content-quality audits on the complete data set (2,866 subjects; 1,817 relationships; 2,665 sources; 399 claims; zero structural failures).
 - [x] Run GitHub Actions integrity checks and the production Pages deployment for the final implementation commit (both succeeded on 29 November 2026).
 - [ ] Independent editorial and community review remains an external human task. It cannot be completed or represented as complete by automated code changes.
 
