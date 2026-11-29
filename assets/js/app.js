@@ -1,3 +1,17 @@
+function applySiteTheme(theme){
+ const dark=theme==="dark";
+ document.documentElement.dataset.theme=dark?"dark":"light";
+ try{localStorage.setItem("tc-theme",dark?"dark":"light")}catch(error){}
+ const button=$("#themeToggle"),meta=$("#themeColorMeta");
+ if(button){button.setAttribute("aria-pressed",String(dark));button.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");const icon=button.querySelector(".theme-toggle-icon"),label=button.querySelector(".theme-toggle-label");if(icon)icon.textContent=dark?"☀":"☾";if(label)label.textContent=dark?"Light":"Dark"}
+ if(meta)meta.setAttribute("content",dark?"#171c1b":"#f4f2e9");
+}
+function initSiteTheme(){
+ const savedTheme=(()=>{try{return localStorage.getItem("tc-theme")}catch(error){return null}})();
+ applySiteTheme(savedTheme==="dark"?"dark":"light");
+ $("#themeToggle")?.addEventListener("click",()=>applySiteTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"));
+}
+initSiteTheme();
 const $=s=>document.querySelector(s);
 let nodes=[],edges=[],sourcesData={sources:[]},claimsData={claims:[]},selectedCollection="all",collectionQuery="",collectionExpanded=false,collectionSavedOnly=false,historyData={events:[],people:[],eras:[]},activeEra="all";
 let saved=(()=>{try{const value=JSON.parse(localStorage.getItem("tc-saved")||"[]");return Array.isArray(value)?value:[]}catch(error){return []}})();
