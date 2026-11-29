@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "batch": "batch-017",
+  "updated": "2026-11-29",
+  "editorialNote": "Research upgrade of the three existing Bayesian Statistics starter subjects. Replaces generic field-note text with explanatory coverage of Bayesian updating, posterior computation and applied use in clinical trials. Regulatory guidance is clearly identified as guidance, and the January 2026 FDA document is a draft rather than binding implementation guidance. All claim records remain pending independent review.",
+  "method": "Use FDA regulatory guidance for applied clinical-trial context and Stan documentation for computational methods and diagnostics. Distinguish posterior probability from frequentist interpretations, emphasize model and prior dependence, and avoid implying that diagnostics prove scientific validity.",
+  "updates": [
+    {
+      "id": "statisticsbayesianstatisticsfoundations",
+      "title": "Foundations of Bayesian Statistics",
+      "category": "Statistics: Bayesian Statistics",
+      "type": "Statistical framework",
+      "icon": "📊",
+      "short": "Bayesian statistics updates uncertainty by combining prior information with observed data through Bayes' theorem. A prior distribution represents information about an unknown quantity before the current data are analysed; a likelihood describes how probable the observed data are under different parameter values; and the posterior distribution combines both. In proportional form, posterior ∝ likelihood × prior. The posterior is conditional on the model and prior assumptions, not an assumption-free statement of truth. Results are commonly summarized with posterior means or medians, credible intervals and probabilities for quantities of interest. A credible interval has a probability interpretation conditional on the model and observed data, unlike a frequentist confidence interval.",
+      "description": "Bayesian statistics is a framework for reasoning under uncertainty in which prior information and observed data are combined using Bayes' theorem. The prior distribution describes uncertainty about parameters before analysing the current data. The likelihood expresses how the observed data relate to possible parameter values. Their combination, after normalization, produces the posterior distribution. In compact form, posterior ∝ likelihood × prior. The posterior is conditional on the chosen model, prior and data; it is not automatically objective or free from assumptions. Analysts summarize posterior distributions using estimates, credible intervals and probabilities for defined events. A Bayesian credible interval is interpreted as containing a specified posterior probability for the parameter, conditional on the model and data. This differs from the repeated-sampling interpretation of a frequentist confidence interval. The quality of an analysis therefore depends on the relevance of the prior, the adequacy of the likelihood and transparent reporting of assumptions and sensitivity.",
+      "wiki": "https://en.wikipedia.org/wiki/Bayesian_statistics",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-017"
+    },
+    {
+      "id": "statisticsbayesianstatisticsmethods",
+      "title": "Methods in Bayesian Statistics",
+      "category": "Statistics: Bayesian Statistics",
+      "type": "Statistical methods and computation",
+      "icon": "🧮",
+      "short": "Bayesian analyses use analytical solutions where available and numerical methods when posterior distributions are difficult to calculate directly. Conjugate models can yield closed-form updates; grid and approximation methods can be useful in lower-dimensional problems; and Markov chain Monte Carlo (MCMC) methods generate dependent samples to approximate complex posterior distributions. Computation does not by itself establish that a model is valid. Analysts should inspect trace plots, convergence diagnostics such as rank-normalized R-hat, effective sample sizes and Monte Carlo error, and investigate divergent transitions where relevant. Posterior predictive checks compare simulated data from the fitted model with observed data to identify important mismatches.",
+      "description": "Bayesian computation ranges from exact algebra to simulation. In conjugate models, a prior and likelihood combine into a posterior from a known distribution, allowing direct calculation. In more complex models, numerical integration, approximation methods or simulation may be needed. Markov chain Monte Carlo (MCMC) methods construct chains whose draws can approximate a target posterior distribution after appropriate warm-up and diagnostics. Modern samplers such as Hamiltonian Monte Carlo can explore high-dimensional continuous models, but their output must be checked. Multiple chains, trace plots, rank-normalized R-hat, bulk and tail effective sample sizes, Monte Carlo standard errors and sampler warnings provide complementary evidence about computation. Divergent transitions can indicate that a sampler is failing to explore parts of the posterior reliably. Posterior predictive checks assess model fit by comparing observed data with replicated data generated from the fitted model. None of these checks proves that the scientific assumptions are correct; they help reveal computational and model problems that require investigation.",
+      "wiki": "https://en.wikipedia.org/wiki/Markov_chain_Monte_Carlo",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-017"
+    },
+    {
+      "id": "statisticsbayesianstatisticsapplications",
+      "title": "Applications of Bayesian Statistics",
+      "category": "Statistics: Bayesian Statistics",
+      "type": "Applied statistical analysis",
+      "icon": "🔎",
+      "short": "Bayesian methods are used in clinical-trial design and analysis, reliability, forecasting, ecology and evidence synthesis. They can formally incorporate relevant earlier evidence, estimate probabilities of outcomes and support planned interim decisions. In medical research, borrowing information from earlier trials or related populations can be useful, especially when new studies are small, but only when the sources are sufficiently comparable and the borrowing assumptions are justified. Prior sensitivity, model fit, missing data, multiplicity, operating characteristics and decision rules require advance planning. Bayesian methods do not remove bias or replace sound study design, randomization, independent review or domain expertise.",
+      "description": "Bayesian statistics is applied in fields where decisions must be made under uncertainty and where existing evidence can be represented explicitly. In clinical trials, posterior probabilities can support estimation of treatment effects, interim monitoring, adaptive design decisions and carefully planned use of relevant information from earlier studies or related populations. This can be valuable in rare or paediatric conditions with limited sample sizes, but information borrowing can mislead when populations, endpoints or study conditions are not sufficiently comparable. Regulators therefore emphasize pre-specification, justification of prior distributions, sensitivity analysis, missing-data handling and evaluation of trial operating characteristics. Bayesian methods are also used in reliability engineering, ecological modelling, forecasting and evidence synthesis. Across applications, the framework does not automatically correct confounding, poor measurement or biased data. It complements, rather than replaces, sound design, transparent assumptions and subject-matter expertise.",
+      "wiki": "https://en.wikipedia.org/wiki/Bayesian_statistics",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-017"
+    }
+  ],
+  "sources": [
+    {
+      "id": "b17-src-001",
+      "title": "Use of Bayesian Methodology in Clinical Trials of Drug and Biological Products: Draft Guidance for Industry",
+      "publisher": "U.S. Food and Drug Administration",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-bayesian-methodology-clinical-trials-drug-and-biological-products",
+      "roles": [
+        "Foundational framework and applied clinical-trial guidance"
+      ],
+      "topicIds": [
+        "statisticsbayesianstatisticsfoundations",
+        "statisticsbayesianstatisticsapplications"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b17-src-002",
+      "title": "Guidance for the Use of Bayesian Statistics in Medical Device Clinical Trials",
+      "publisher": "U.S. Food and Drug Administration",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-use-bayesian-statistics-medical-device-clinical-trials",
+      "roles": [
+        "Prior selection, sensitivity analysis and clinical-trial planning"
+      ],
+      "topicIds": [
+        "statisticsbayesianstatisticsfoundations",
+        "statisticsbayesianstatisticsapplications"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b17-src-003",
+      "title": "How to Diagnose and Resolve Convergence Problems",
+      "publisher": "Stan Development Team",
+      "url": "https://mc-stan.org/learn-stan/diagnostics-warnings.html",
+      "roles": [
+        "MCMC convergence and computation diagnostics"
+      ],
+      "topicIds": [
+        "statisticsbayesianstatisticsmethods"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b17-src-004",
+      "title": "Posterior Analysis",
+      "publisher": "Stan Development Team",
+      "url": "https://mc-stan.org/docs/reference-manual/analysis.html",
+      "roles": [
+        "MCMC posterior summaries, R-hat and effective sample size"
+      ],
+      "topicIds": [
+        "statisticsbayesianstatisticsmethods"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b17-src-005",
+      "title": "Posterior Predictive Sampling",
+      "publisher": "Stan Development Team",
+      "url": "https://mc-stan.org/docs/2_24/stan-users-guide/posterior-predictive-checks.html",
+      "roles": [
+        "Posterior predictive distributions and model checking"
+      ],
+      "topicIds": [
+        "statisticsbayesianstatisticsmethods"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b17-src-006",
+      "title": "Bayesian Statistical Analysis Demonstration Project",
+      "publisher": "U.S. Food and Drug Administration",
+      "url": "https://www.fda.gov/about-fda/cder-center-clinical-trial-innovation-c3ti/bayesian-statistical-analysis-bsa-demonstration-project",
+      "roles": [
+        "Current examples of Bayesian methods in clinical-trial design and analysis"
+      ],
+      "topicIds": [
+        "statisticsbayesianstatisticsapplications"
+      ],
+      "sourceClass": "institutional"
+    }
+  ],
+  "claims": [
+    {
+      "id": "b17-clm-001",
+      "subjectId": "statisticsbayesianstatisticsfoundations",
+      "claim": "Bayesian updating combines a prior distribution and a likelihood to produce a posterior distribution conditional on the model and observed data.",
+      "sourceIds": [
+        "b17-src-001",
+        "b17-src-002"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b17-clm-002",
+      "subjectId": "statisticsbayesianstatisticsfoundations",
+      "claim": "A Bayesian analysis depends on prior and model assumptions, which should be justified and examined through sensitivity analysis when they can materially affect conclusions.",
+      "sourceIds": [
+        "b17-src-001",
+        "b17-src-002"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b17-clm-003",
+      "subjectId": "statisticsbayesianstatisticsmethods",
+      "claim": "MCMC computation should be assessed with diagnostics including R-hat, effective sample size and investigation of sampler warnings such as divergent transitions.",
+      "sourceIds": [
+        "b17-src-003",
+        "b17-src-004"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b17-clm-004",
+      "subjectId": "statisticsbayesianstatisticsmethods",
+      "claim": "Posterior predictive checks compare observed data with replicated data generated from a fitted model and can reveal model-data mismatches.",
+      "sourceIds": [
+        "b17-src-005"
+      ],
+      "claimType": "methodological",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b17-clm-005",
+      "subjectId": "statisticsbayesianstatisticsapplications",
+      "claim": "Bayesian methods can support clinical-trial estimation, monitoring and planned adaptive decisions, including carefully justified use of relevant prior evidence.",
+      "sourceIds": [
+        "b17-src-001",
+        "b17-src-006"
+      ],
+      "claimType": "applied-or-policy",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "id": "b17-clm-006",
+      "subjectId": "statisticsbayesianstatisticsapplications",
+      "claim": "Use of prior evidence in clinical trials requires attention to comparability, pre-specification, sensitivity analysis and the risk that an overly influential prior could distort inference.",
+      "sourceIds": [
+        "b17-src-001",
+        "b17-src-002"
+      ],
+      "claimType": "applied-or-policy",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    }
+  ]
+}
