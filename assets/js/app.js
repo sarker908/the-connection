@@ -136,6 +136,30 @@ async function openTopic(id){
  '<p class="reader-note">Source labels describe the kind of publisher or resource, not a credibility score. A listed link is not proof that every sentence has been independently verified. Compare independent references, and prefer primary documents, peer-reviewed research and specialist institutional publications for detailed or disputed questions. Wikipedia is included as a general reference and discovery starting point. Dates marked c. are approximate.</p></section>'+
  '<button class="save-topic reader-save" id="saveTopic">'+(saved.includes(id)?"Remove from saved":"＋ Save to my collection")+'</button></div></article>';
  const panel=$("#detailPanel");panel.classList.add("open");panel.scrollTop=0;
+ // Phase 2: a compact, context-aware contents rail for long subject articles.
+ const readerBody=$("#detailContent .reader-body");
+ if(readerBody){
+  const sections=[...readerBody.querySelectorAll(":scope > .reader-section, :scope > .reader-sources")];
+  const tocItems=sections.map((section,index)=>{
+   const heading=section.querySelector("h3");
+   const label=section.querySelector(".reader-section-label");
+   const name=(heading?.textContent||label?.textContent||"More").trim();
+   const id="reader-section-"+(index+1);
+   section.id=id;
+   return {id,name};
+  });
+  const oldToc=readerBody.querySelector(".reader-toc");
+  if(oldToc)oldToc.remove();
+  if(tocItems.length>1){
+   const toc=document.createElement("nav");
+   toc.className="reader-toc";
+   toc.setAttribute("aria-label","On this page");
+   toc.innerHTML='<span class="reader-toc-label">ON THIS PAGE</span><div class="reader-toc-links">'+tocItems.map(item=>'<a href="#'+item.id+'">'+esc(item.name)+'</a>').join("")+'</div>';
+   const facts=readerBody.querySelector(".reader-facts");
+   if(facts)facts.insertAdjacentElement("afterend",toc);
+   else readerBody.prepend(toc);
+  }
+ }
  const progress=$("#readerProgressBar");
  const updateProgress=()=>{const max=panel.scrollHeight-panel.clientHeight;const ratio=max>0?Math.min(1,Math.max(0,panel.scrollTop/max)):0;if(progress)progress.style.width=(ratio*100)+"%";};
  panel.onscroll=updateProgress;updateProgress();
@@ -151,7 +175,22 @@ async function openTopic(id){
  });
  document.querySelectorAll(".reader-related-item,.reader-next-card").forEach(el=>el.onclick=()=>openTopic(el.dataset.id));
  const relatedSearch=$("#readerRelatedSearch"),relatedCount=$("#readerRelatedCount");
- if(relatedSearch){relatedSearch.oninput=()=>{const q=relatedSearch.value.trim().toLowerCase();let visible=0;document.querySelectorAll("#detailContent .reader-related-item").forEach(item=>{const match=item.textContent.toLowerCase().includes(q);item.hidden=!match;if(match)visible++});if(relatedCount)relatedCount.textContent=visible+" of "+linked.length+" connections";};}
+ if(relatedSearch){
+  const relatedHost=$("#detailContent .reader-related");
+  const empty=document.createElement("p");
+  empty.className="reader-note reader-related-empty";
+  empty.textContent="No connections match that search. Try another word.";
+  empty.hidden=true;
+  relatedHost?.appendChild(empty);
+  relatedSearch.oninput=()=>{
+   const q=relatedSearch.value.trim().toLowerCase();let visible=0;
+   document.querySelectorAll("#detailContent .reader-related-item").forEach(item=>{
+    const match=item.textContent.toLowerCase().includes(q);item.hidden=!match;if(match)visible++;
+   });
+   if(relatedCount)relatedCount.textContent=visible+" of "+linked.length+" connections";
+   empty.hidden=!q||visible>0;
+  };
+ }
  nextReads.forEach((x,i)=>loadMedia(x,$("#readerNextImage"+i)));
 }
 
