@@ -15,7 +15,29 @@
       "description": "Bayesian statistics is a framework for reasoning under uncertainty in which prior information and observed data are combined using Bayes' theorem. The prior distribution describes uncertainty about parameters before analysing the current data. The likelihood expresses how the observed data relate to possible parameter values. Their combination, after normalization, produces the posterior distribution. In compact form, posterior ∝ likelihood × prior. The posterior is conditional on the chosen model, prior and data; it is not automatically objective or free from assumptions. Analysts summarize posterior distributions using estimates, credible intervals and probabilities for defined events. A Bayesian credible interval is interpreted as containing a specified posterior probability for the parameter, conditional on the model and data. This differs from the repeated-sampling interpretation of a frequentist confidence interval. The quality of an analysis therefore depends on the relevance of the prior, the adequacy of the likelihood and transparent reporting of assumptions and sensitivity.",
       "wiki": "https://en.wikipedia.org/wiki/Bayesian_statistics",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-017"
+      "researchBatch": "batch-017",
+      "keyTerms": [
+        {
+          "term": "Prior",
+          "explanation": "A distribution expressing uncertainty about a parameter before the current data are analysed."
+        },
+        {
+          "term": "Likelihood",
+          "explanation": "How probable the observed data are under different parameter values."
+        },
+        {
+          "term": "Posterior",
+          "explanation": "The updated distribution after combining prior information with observed data."
+        },
+        {
+          "term": "Credible interval",
+          "explanation": "An interval containing a stated posterior probability, conditional on the model and data."
+        }
+      ],
+      "relatedQuestions": [
+        "How can a prior influence an analysis?",
+        "Why is a credible interval interpreted differently from a confidence interval?"
+      ]
     },
     {
       "id": "statisticsbayesianstatisticsmethods",
@@ -27,7 +49,29 @@
       "description": "Bayesian computation ranges from exact algebra to simulation. In conjugate models, a prior and likelihood combine into a posterior from a known distribution, allowing direct calculation. In more complex models, numerical integration, approximation methods or simulation may be needed. Markov chain Monte Carlo (MCMC) methods construct chains whose draws can approximate a target posterior distribution after appropriate warm-up and diagnostics. Modern samplers such as Hamiltonian Monte Carlo can explore high-dimensional continuous models, but their output must be checked. Multiple chains, trace plots, rank-normalized R-hat, bulk and tail effective sample sizes, Monte Carlo standard errors and sampler warnings provide complementary evidence about computation. Divergent transitions can indicate that a sampler is failing to explore parts of the posterior reliably. Posterior predictive checks assess model fit by comparing observed data with replicated data generated from the fitted model. None of these checks proves that the scientific assumptions are correct; they help reveal computational and model problems that require investigation.",
       "wiki": "https://en.wikipedia.org/wiki/Markov_chain_Monte_Carlo",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-017"
+      "researchBatch": "batch-017",
+      "keyTerms": [
+        {
+          "term": "Conjugate prior",
+          "explanation": "A prior that produces a posterior in the same distribution family for a particular likelihood."
+        },
+        {
+          "term": "MCMC",
+          "explanation": "Simulation methods used to approximate complex posterior distributions."
+        },
+        {
+          "term": "R-hat",
+          "explanation": "A diagnostic comparing variation within and between multiple chains."
+        },
+        {
+          "term": "Posterior predictive check",
+          "explanation": "A comparison of observed data with replicated data generated from a fitted model."
+        }
+      ],
+      "relatedQuestions": [
+        "What signs might suggest that an MCMC sampler has not explored the posterior reliably?",
+        "Why can good computational diagnostics still leave a model scientifically inadequate?"
+      ]
     },
     {
       "id": "statisticsbayesianstatisticsapplications",
@@ -39,7 +83,29 @@
       "description": "Bayesian statistics is applied in fields where decisions must be made under uncertainty and where existing evidence can be represented explicitly. In clinical trials, posterior probabilities can support estimation of treatment effects, interim monitoring, adaptive design decisions and carefully planned use of relevant information from earlier studies or related populations. This can be valuable in rare or paediatric conditions with limited sample sizes, but information borrowing can mislead when populations, endpoints or study conditions are not sufficiently comparable. Regulators therefore emphasize pre-specification, justification of prior distributions, sensitivity analysis, missing-data handling and evaluation of trial operating characteristics. Bayesian methods are also used in reliability engineering, ecological modelling, forecasting and evidence synthesis. Across applications, the framework does not automatically correct confounding, poor measurement or biased data. It complements, rather than replaces, sound design, transparent assumptions and subject-matter expertise.",
       "wiki": "https://en.wikipedia.org/wiki/Bayesian_statistics",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-017"
+      "researchBatch": "batch-017",
+      "keyTerms": [
+        {
+          "term": "Prior borrowing",
+          "explanation": "Using relevant information from earlier studies or related populations."
+        },
+        {
+          "term": "Adaptive design",
+          "explanation": "A trial design with pre-planned changes based on accumulating information."
+        },
+        {
+          "term": "Sensitivity analysis",
+          "explanation": "Checking how conclusions change under alternative plausible assumptions."
+        },
+        {
+          "term": "Operating characteristics",
+          "explanation": "The long-run behaviour of a trial design under specified scenarios."
+        }
+      ],
+      "relatedQuestions": [
+        "When might borrowing evidence from an earlier clinical trial be inappropriate?",
+        "How can a trial team assess the risks of an influential prior?"
+      ]
     }
   ],
   "sources": [
