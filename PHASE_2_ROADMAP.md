@@ -32,7 +32,7 @@ All 393 claim records remain marked `editorial-review-pending`. No subject is re
 
 The latest audit identifies 475 starter entries with the same generic field-note description pattern and 512 Wikipedia search-only links. These are an explicit research backlog, not researched articles. These entries are retained as clearly labelled starter outlines, not represented as researched articles. The 500 generated PDF export records in the source register are alternate reading formats of Wikipedia material, not independent sources. Source-register size must never be treated as a quality score.
 
-Structural checks currently pass: no duplicate subject IDs, duplicate source URLs, missing required subject fields or broken claim/source references were detected. The 29 November 2026 final audit reports 2,866 subjects, 565 collections, 1,817 relationships, 2,659 source records and 393 claim records.
+Structural checks currently pass: no duplicate subject IDs, duplicate source URLs, missing required subject fields or broken claim/source references were detected. The 29 November 2026 final audit reports 2,866 subjects, 565 collections, 1,817 relationships, 2,665 source records and 399 claim records.
 
 ## Phase 2 workstreams
 
@@ -140,6 +140,14 @@ The batch is a focused first step in global coverage, not an exhaustive survey o
 - [x] Document water-management, wetland farming, crop diversity, agroforestry and pastoral systems with contemporary pressures and local context.
 - [x] Integrate Batch 016 into the website loader, structural validator and content-quality audit.
 - [ ] Complete independent and community-informed review; do not mark claims as reviewed until that work is documented.
+
+## Research Batch 017 · Bayesian statistics content upgrade
+
+- [x] Replace generic starter text in three existing Bayesian Statistics subjects with substantive explanations.
+- [x] Add six authoritative institutional and technical documentation sources.
+- [x] Add six claim-level traceability records covering Bayesian updating, computation diagnostics and clinical-trial applications.
+- [x] Integrate Batch 017 into the website loader, structural validator and content-quality audit.
+- [ ] Complete independent statistical/editorial review; all six claims remain pending.
 
 ## Consolidated completion status
 
