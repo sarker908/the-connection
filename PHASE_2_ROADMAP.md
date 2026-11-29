@@ -182,3 +182,14 @@ The implementation phase is complete. The atlas is not editorially certified: al
 - US Department of Energy, [Geothermal Basics](https://www.energy.gov/hgeo/geothermal/geothermal-basics)
 
 These are starting points for source discovery, not a claim that all 25 subjects have already been researched or verified.
+
+## Research Batch 019 · Data Science foundations
+
+- [x] Replace all ten generic starter entries in the Data Science collection with subject-specific explanations.
+- [x] Cover exploratory analysis, data wrangling, feature engineering, predictive modelling, visualisation, distributed data systems, governance, causal analysis, reproducibility and data storytelling.
+- [x] Add 11 specialist and institutional references, including NIST/SEMATECH, Google for Developers, scikit-learn, Apache Hadoop, GO FAIR and The Turing Way.
+- [x] Add ten claim-level records with source-level traceability; all remain pending independent editorial review.
+- [x] Integrate Batch 019 into the static website loader, structural validator and content-quality audit.
+- [ ] Conduct independent technical and editorial review before marking any claim or subject as reviewed.
+
+The batch distinguishes prediction from causal inference, makes data leakage and held-out evaluation explicit, and treats governance and reproducibility as part of data work rather than optional extras.
