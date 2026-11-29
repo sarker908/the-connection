@@ -92,6 +92,16 @@ The first Phase 2 research batch will deepen 25 existing starter subjects. It wi
 - Preserve each subject's `starter` status until the documented research pass is complete; then use `research-enriched` while independent review remains pending.
 - Do not set `reviewed` without a separate documented editorial review.
 
+## Research Batch 013 · Relationships and knowledge connections
+
+- [x] Add 42 explanatory cross-disciplinary relationships linked to the 25 subjects enriched in Batch 012.
+- [x] Connect climate evidence and processes to disaster-risk planning, water systems, ecosystems, geography and renewable energy.
+- [x] Use directional labels that explain why two subjects are connected, rather than generic “related topic” labels.
+- [x] Validate every endpoint against the existing subject catalogue and check for duplicate directed pairs.
+- [x] Load the batch in the website and include it in both automated validation and the content-quality audit.
+
+The records are navigation relationships, not independently reviewed factual claims. Their labels describe the connection and should be refined if subject-level editorial review identifies a more precise relationship.
+
 ## Delivery sequence
 
 - [x] Add an automated editorial content audit to CI.
@@ -99,8 +109,8 @@ The first Phase 2 research batch will deepen 25 existing starter subjects. It wi
 - [x] Remove public editorial-status filters and topic-card labels to keep browsing uncluttered.
 - [x] Publish the Phase 2 research scope before editing the subject content.
 - [x] Complete Batch 012 research and claim-level references for 25 existing subjects.
-- [ ] Improve or add only well-supported cross-disciplinary relationships.
-- [ ] Run structural, editorial and deployment checks.
+- [x] Improve or add only well-supported cross-disciplinary relationships (Batch 013: 42 explanatory links).
+- [ ] Run structural, editorial and deployment checks for Batch 013.
 - [ ] Conduct independent review before marking any subject as reviewed.
 
 ## Sources used to establish the initial research direction
