@@ -7,7 +7,7 @@ const connections = readJson("data/connections.json");
 const sourcesData = readJson("data/sources.json");
 const claimsData = readJson("data/claims.json");
 const history = readJson("data/history.json");
-const batches = [readJson("data/research-batches/batch-006.json"), readJson("data/research-batches/batch-007.json"), readJson("data/research-batches/batch-008.json"), readJson("data/research-batches/batch-009.json"), readJson("data/research-batches/batch-010.json"), readJson("data/research-batches/batch-011.json"), readJson("data/research-batches/batch-012.json")];
+const batches = [readJson("data/research-batches/batch-006.json"), readJson("data/research-batches/batch-007.json"), readJson("data/research-batches/batch-008.json"), readJson("data/research-batches/batch-009.json"), readJson("data/research-batches/batch-010.json"), readJson("data/research-batches/batch-011.json"), readJson("data/research-batches/batch-012.json"), readJson("data/research-batches/batch-013.json")];
 
 const nodeMap = new Map();
 for (const node of [...nodes, ...batches.flatMap((batch) => [...(batch.nodes || []), ...(batch.updates || [])])]) nodeMap.set(node.id, { ...(nodeMap.get(node.id) || {}), ...node });
