@@ -116,8 +116,8 @@
    const kind=item.dataset.globalKind,id=item.dataset.id,category=item.dataset.category;
    if(kind==="subject"&&id){closeSearch();openTopic(id)}
    else if(kind==="collection"&&category){closeSearch();selectCollection(category,true)}
-   else if(kind==="history"&&id){const event=(historyData.events||[]).find(x=>String(x.sort)===id);if(event?.topicId){closeSearch();openTopic(event.topicId)}}
-   else if(kind==="person"&&id){const person=(historyData.people||[]).find((x,i)=>String(i)===id);if(person?.topicId){closeSearch();openTopic(person.topicId)}}
+   else if(kind==="history"&&id){const event=(historyData.events||[]).find(x=>String(x.sort)===id);if(event){closeSearch();if(event.topicId)openTopic(event.topicId);else if(/^https?:\/\//i.test(event.url||""))window.open(event.url,"_blank","noopener")}}
+   else if(kind==="person"&&id){const person=(historyData.people||[]).find((x,i)=>String(i)===id);if(person){closeSearch();if(person.topicId)openTopic(person.topicId);else if(/^https?:\/\//i.test(person.url||""))window.open(person.url,"_blank","noopener")}}
   });
   const savedBtn=$("#savedBtn");if(savedBtn)savedBtn.setAttribute("aria-label","Open saved subjects and recently viewed topics");
   return true;
@@ -139,9 +139,12 @@
    '</div>'+(subjects.length+collectionMatches.length+people.length+events.length?"":'<p>No matches yet. Try a broader word or a different spelling.</p>');
  }
  injectLayout();
+ let startupFrames=0;
  const start=()=>{
   if(init())return;
-  requestAnimationFrame(start);
+  startupFrames++;
+  if(startupFrames<1800)requestAnimationFrame(start);
+  else console.warn("The Connection Phase 1 explorer could not find the atlas data.");
  };
  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
 })();
