@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=25">
-  <link rel="stylesheet" href="assets/css/phase1.css?v=9">
+  <link rel="stylesheet" href="assets/css/phase1.css?v=10">
 </head>
 <body>
   <header class="masthead">
@@ -73,6 +73,12 @@
       <div class="story-grid" id="featuredTopics"></div>
     </section>
 
+    <section class="personalized-section" id="your-discoveries">
+      <div class="personalized-heading"><div><p class="kicker">A PATH THAT TAKES SHAPE AS YOU EXPLORE</p><h2>Your next <em>discoveries.</em></h2><p class="section-deck" id="personalizedIntro">A few good places to begin. Open a subject and your recommendations will start to reflect what you explore.</p></div><button id="personalizedRefresh" class="personalized-refresh" type="button">Show different ideas ↻</button></div>
+      <div class="personalized-grid" id="personalizedGrid" aria-live="polite"></div>
+      <p class="personalized-privacy">Your reading history and saved subjects stay in this browser. Recommendations are generated locally from the atlas connections.</p>
+    </section>
+
     <section class="atlas-section collection-section" id="atlas">
 <div class="atlas-heading collection-heading"><div><p class="kicker">THE COLLECTIONS</p><h2>Choose a path into <em>the world.</em></h2><p class="section-deck">Hundreds of collections open into thousands of subjects. Browse the archive, open a field of knowledge, and follow the stories connected to it.</p></div><div class="atlas-count"><b id="atlasCount">2,500+</b><span>SUBJECTS<br>TO DISCOVER</span></div></div>
 <div class="collection-browser"><div class="collection-grid" id="collectionGrid" aria-label="Knowledge collections"></div><div class="collection-results"><div class="collection-results-head"><div><p class="kicker">BROWSE THE ARCHIVE</p><h3 id="collectionTitle">All subjects</h3><p id="collectionDescription">A little bit of everything, waiting to be explored.</p></div><div class="collection-search-tools"><label class="collection-search"><span>⌕</span><input id="collectionSearch" type="search" placeholder="Find a subject..." aria-label="Find a subject"></label><button id="collectionSavedToggle" class="collection-saved-toggle" type="button" aria-pressed="false">♡ Saved only</button></div></div><div class="collection-subject-grid" id="collectionSubjects"></div><div class="collection-more" id="collectionMore"></div></div></div>
@@ -97,7 +103,7 @@
   <aside class="detail-panel" id="detailPanel"><div class="reader-progress-track" aria-label="Article reading progress"><span id="readerProgressBar"></span></div><button class="detail-close" id="closeDetail" aria-label="Close details">×</button><div id="detailContent"></div></aside>
   <div class="toast" id="toast"></div>
   <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" aria-hidden="true">↑<span>Back to top</span></button>
-  <script src="assets/js/app.js?v=41"></script>
+  <script src="assets/js/app.js?v=42"></script>
   <script src="assets/js/phase1.js?v=8"></script>
 </body>
 </html>
