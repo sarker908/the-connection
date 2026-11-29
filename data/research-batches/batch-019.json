@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "batch": "batch-019",
+  "updated": "2026-11-29",
+  "editorialNote": "Research remediation of the ten existing Data Science starter subjects. The entries distinguish exploratory analysis, preparation, modelling, governance, causality and communication. Claims remain pending independent editorial review.",
+  "method": "Use NIST/SEMATECH for exploratory analysis, primary tool documentation for concrete transformations and distributed systems, Google and scikit-learn documentation for predictive workflows and leakage controls, GO FAIR and The Turing Way for data stewardship and reproducibility, and a specialist causal-inference text for causal reasoning. Avoid treating predictive accuracy as causal evidence or open data as an unconditional requirement.",
+  "updates": [
+    {
+      "id": "atlas_data_science_exploratory_data_analysis",
+      "title": "Exploratory data analysis",
+      "category": "Data Science",
+      "type": "Data science concept",
+      "short": "Exploratory data analysis (EDA) is the early, iterative examination of a dataset to understand its structure, distributions, relationships, anomalies and limitations before committing to a formal model.",
+      "description": "Exploratory data analysis (EDA) is the early, iterative examination of a dataset to understand its structure, distributions, relationships, anomalies and limitations before committing to a formal model. Analysts begin by checking the unit of observation, variable types, missingness, duplicates, ranges and summary statistics. Histograms, box plots, scatter plots, grouped summaries and time plots can reveal skew, clusters, unusual observations, non-linear patterns and changes over time. EDA is not a licence to search until a desired result appears: hypotheses suggested by exploration should be distinguished from confirmatory tests, and repeated comparisons increase the risk of false discoveries. The NIST/SEMATECH handbook presents EDA as a set of graphical and quantitative techniques for gaining insight into data and assessing assumptions. Good EDA records decisions, checks data provenance and asks whether the dataset actually represents the population or process under study.",
+      "wiki": "https://www.itl.nist.gov/div898/handbook/eda/eda.htm",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-019"
+    },
+    {
+      "id": "atlas_data_science_data_wrangling",
+      "title": "Data wrangling",
+      "category": "Data Science",
+      "type": "Data science concept",
+      "short": "Data wrangling is the process of turning raw, heterogeneous data into a structured and documented form suitable for analysis.",
+      "description": "Data wrangling is the process of turning raw, heterogeneous data into a structured and documented form suitable for analysis. It can include importing files and database tables, combining sources, correcting types, parsing dates, standardising units and categories, handling missing values, resolving duplicates and reshaping records. These operations are not neutral: dropping incomplete rows, imputing values, merging on imperfect keys or changing category definitions can alter the population and the conclusions. A sound workflow keeps raw inputs intact, applies explicit and repeatable transformations, checks row counts and key constraints, and records assumptions. Tools such as pandas provide operations for filtering, joining, grouping, reshaping and handling missing data, but the analyst remains responsible for understanding what each transformation means in context.",
+      "wiki": "https://pandas.pydata.org/docs/user_guide/",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-019"
+    },
+    {
+      "id": "atlas_data_science_feature_engineering",
+      "title": "Feature engineering",
+      "category": "Data Science",
+      "type": "Data science concept",
+      "short": "Feature engineering creates or transforms input variables so that a model or analysis can use relevant information in a meaningful form.",
+      "description": "Feature engineering creates or transforms input variables so that a model or analysis can use relevant information in a meaningful form. Examples include extracting calendar components from timestamps, aggregating events over a defined window, encoding categories, scaling numeric values, constructing ratios and representing text or images numerically. A useful feature should be available at the moment a prediction would be made and should reflect the intended real-world process. Leakage occurs when a feature contains information that would not legitimately be available at prediction time, or when preprocessing learns from held-out data. Transformations should therefore be fitted using training data only and then applied consistently to validation, test and production data. Feature engineering is iterative and domain-dependent; more features do not automatically improve a model and may introduce noise, bias or maintenance costs.",
+      "wiki": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/transforming-data",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-019"
+    },
+    {
+      "id": "atlas_data_science_predictive_modelling",
+      "title": "Predictive modelling",
+      "category": "Data Science",
+      "type": "Data science concept",
+      "short": "Predictive modelling uses observed data to estimate an outcome for cases not yet observed.",
+      "description": "Predictive modelling uses observed data to estimate an outcome for cases not yet observed. A typical workflow defines the prediction target and decision context, prepares data, establishes a simple baseline, selects a model, trains it, tunes it with validation data and evaluates it on held-out test data. The evaluation metric should match the task and consequences of error: accuracy alone can be misleading with imbalanced classes, while regression tasks may require error measures and calibration checks. A test set should not be repeatedly used to choose features or tune hyperparameters, because repeated feedback gradually turns it into part of the development process. Evaluation also depends on representative sampling, duplicate control, temporal structure and similarity between the test data and future use. Strong test performance is evidence about a defined dataset and setup, not a guarantee of future performance.",
+      "wiki": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-019"
+    },
+    {
+      "id": "atlas_data_science_data_visualisation",
+      "title": "Data visualisation",
+      "category": "Data Science",
+      "type": "Data science concept",
+      "short": "Data visualisation represents data through charts, maps, diagrams and interactive graphics so that patterns, comparisons, uncertainty and structure can be examined or communicated.",
+      "description": "Data visualisation represents data through charts, maps, diagrams and interactive graphics so that patterns, comparisons, uncertainty and structure can be examined or communicated. Effective visualisation starts with the analytical question and the data's measurement scale, then selects an appropriate visual encoding. Position and length are often easier to compare accurately than area or colour intensity; axes, units, baselines, legends, sample sizes and missing values should be made clear. A chart can mislead through truncated scales, inconsistent intervals, inappropriate aggregation, hidden denominators or colour choices that obscure distinctions. Exploratory graphics help analysts investigate data, while explanatory graphics guide an audience through a supported argument. Visualisation does not replace statistical reasoning or source transparency, and a polished graphic cannot repair biased or poor-quality data.",
+      "wiki": "https://clauswilke.com/dataviz/",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-019"
+    },
+    {
+      "id": "atlas_data_science_big_data_systems",
+      "title": "Big data systems",
+      "category": "Data Science",
+      "type": "Data science concept",
+      "short": "Big data systems are architectures and tools for storing, processing and analysing datasets whose size, speed, diversity or operational requirements exceed the capabilities of a single conventional machine or workflow.",
+      "description": "Big data systems are architectures and tools for storing, processing and analysing datasets whose size, speed, diversity or operational requirements exceed the capabilities of a single conventional machine or workflow. Distributed storage and computation divide work across multiple nodes, while systems such as Apache Hadoop provide components for distributed file storage and parallel processing. Real systems also depend on ingestion, metadata, data formats, orchestration, security, fault tolerance, monitoring and cost management. Distributed processing introduces its own challenges, including network transfer, data skew, coordination overhead, consistency and failures of individual components. Not every dataset needs a big-data platform: system design should follow measurable requirements for scale, latency, reliability, governance and budget rather than the label alone.",
+      "wiki": "https://hadoop.apache.org/docs/stable/",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-019"
+    },
+    {
+      "id": "atlas_data_science_data_governance",
+      "title": "Data governance",
+      "category": "Data Science",
+      "type": "Data science concept",
+      "short": "Data governance is the allocation of decision rights, responsibilities, policies and controls for managing data as an organisational asset.",
+      "description": "Data governance is the allocation of decision rights, responsibilities, policies and controls for managing data as an organisational asset. It addresses who may create, access, change, share and retain data; how definitions and quality rules are maintained; and how privacy, security, legal obligations and accountability are handled. Governance connects strategy to everyday practice through ownership or stewardship roles, metadata, classification, access controls, retention rules, quality monitoring and documented processes for resolving issues. Frameworks such as the FAIR principles encourage data to be findable, accessible under clearly stated conditions, interoperable and reusable, but FAIR does not mean that all data must be openly available. Sensitive or community-governed data may require restricted access, consent, contextual safeguards and respect for applicable rights.",
+      "wiki": "https://www.go-fair.org/fair-principles/",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-019"
+    },
+    {
+      "id": "atlas_data_science_causal_data_analysis",
+      "title": "Causal data analysis",
+      "category": "Data Science",
+      "type": "Data science concept",
+      "short": "Causal data analysis asks what would happen to an outcome if an exposure, treatment or intervention were changed, rather than merely describing which variables move together.",
+      "description": "Causal data analysis asks what would happen to an outcome if an exposure, treatment or intervention were changed, rather than merely describing which variables move together. Observational data often contain confounding: a third factor influences both the exposure and outcome, creating or distorting an association. Causal analysis therefore requires an explicit question, a model of the assumed causal structure, careful selection of variables and a design or identification strategy. Randomised experiments can support causal conclusions when assignment, adherence, measurement and analysis are sound, but they are not always feasible or ethical. Observational approaches include matching, weighting, regression adjustment, instrumental variables and quasi-experimental designs, each relying on assumptions that should be stated and tested where possible. A predictive association is not automatically a causal effect, and sensitivity analysis can help examine how conclusions depend on unmeasured confounding or modelling choices.",
+      "wiki": "https://causalinference.gitlab.io/book/",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-019"
+    },
+    {
+      "id": "atlas_data_science_reproducible_data_science",
+      "title": "Reproducible data science",
+      "category": "Data Science",
+      "type": "Data science concept",
+      "short": "Reproducible data science makes it possible for another person, or the original analyst later, to understand and rerun an analysis using recorded data, code, methods and computational context.",
+      "description": "Reproducible data science makes it possible for another person, or the original analyst later, to understand and rerun an analysis using recorded data, code, methods and computational context. Practical elements include version-controlled code, documented datasets and metadata, explicit data-cleaning steps, dependency and environment records, random seeds where appropriate, tests, clear workflows and saved outputs. The Turing Way distinguishes reproducibility from broader ideas such as replication and provides guidance on research data management, version control and computational environments. Reproducibility does not by itself prove that an analysis is correct: the data may be biased, the method unsuitable or the assumptions flawed. Privacy, licensing, consent and security may also limit what can be shared, so transparent documentation can be necessary even when raw data cannot be made public.",
+      "wiki": "https://book.the-turing-way.org/reproducible-research/rdm/",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-019"
+    },
+    {
+      "id": "atlas_data_science_data_storytelling",
+      "title": "Data storytelling",
+      "category": "Data Science",
+      "type": "Data science concept",
+      "short": "Data storytelling combines evidence, visual communication and a clear narrative to help an audience understand a data-supported finding.",
+      "description": "Data storytelling combines evidence, visual communication and a clear narrative to help an audience understand a data-supported finding. A responsible story identifies the question, explains where the data came from, shows the relevant comparison or pattern and makes the limits of the evidence visible. Narrative structure can guide attention, but it should not turn correlation into causation, hide inconvenient observations or imply certainty beyond the analysis. Good practice includes stating units and denominators, showing relevant context, distinguishing observed facts from interpretation, choosing graphics that fit the data and making uncertainty or missing information visible. The audience's prior knowledge and decision context shape what explanation is useful. Data storytelling is therefore not decoration added after analysis; it is a communication process that must preserve the integrity of the underlying evidence.",
+      "wiki": "https://clauswilke.com/dataviz/",
+      "contentStatus": "research-enriched",
+      "researchBatch": "batch-019"
+    }
+  ],
+  "sources": [
+    {
+      "id": "b19-src-001",
+      "title": "Exploratory Data Analysis",
+      "publisher": "NIST/SEMATECH",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/eda.htm",
+      "roles": [
+        "Core concepts and graphical and quantitative techniques for exploring data"
+      ],
+      "topicIds": [
+        "atlas_data_science_exploratory_data_analysis"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b19-src-002",
+      "title": "User Guide",
+      "publisher": "pandas documentation",
+      "url": "https://pandas.pydata.org/docs/user_guide/",
+      "roles": [
+        "Documented data manipulation, cleaning, joining, grouping and reshaping operations"
+      ],
+      "topicIds": [
+        "atlas_data_science_data_wrangling"
+      ],
+      "sourceClass": "reference"
+    },
+    {
+      "id": "b19-src-003",
+      "title": "Production ML systems: When to transform data?",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/transforming-data",
+      "roles": [
+        "Feature transformations and consistency between training and serving"
+      ],
+      "topicIds": [
+        "atlas_data_science_feature_engineering",
+        "atlas_data_science_predictive_modelling"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b19-src-004",
+      "title": "Datasets: Dividing the original dataset",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+      "roles": [
+        "Training, validation and test splits; avoiding test-set overuse and duplicates"
+      ],
+      "topicIds": [
+        "atlas_data_science_predictive_modelling"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b19-src-005",
+      "title": "Cross-validation: evaluating estimator performance",
+      "publisher": "scikit-learn documentation",
+      "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+      "roles": [
+        "Cross-validation and prevention of preprocessing leakage"
+      ],
+      "topicIds": [
+        "atlas_data_science_feature_engineering",
+        "atlas_data_science_predictive_modelling"
+      ],
+      "sourceClass": "reference"
+    },
+    {
+      "id": "b19-src-006",
+      "title": "Fundamentals of Data Visualization",
+      "publisher": "Claus O. Wilke",
+      "url": "https://clauswilke.com/dataviz/",
+      "roles": [
+        "Visual encodings, chart selection and principles for clear data graphics"
+      ],
+      "topicIds": [
+        "atlas_data_science_data_visualisation",
+        "atlas_data_science_data_storytelling"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b19-src-007",
+      "title": "Apache Hadoop Documentation",
+      "publisher": "Apache Software Foundation",
+      "url": "https://hadoop.apache.org/docs/stable/",
+      "roles": [
+        "Distributed storage and processing architecture"
+      ],
+      "topicIds": [
+        "atlas_data_science_big_data_systems"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b19-src-008",
+      "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+      "publisher": "GO FAIR",
+      "url": "https://www.go-fair.org/fair-principles/",
+      "roles": [
+        "Findability, accessibility, interoperability and reusability principles"
+      ],
+      "topicIds": [
+        "atlas_data_science_data_governance",
+        "atlas_data_science_reproducible_data_science"
+      ],
+      "sourceClass": "institutional"
+    },
+    {
+      "id": "b19-src-009",
+      "title": "Research Data Management",
+      "publisher": "The Turing Way Community",
+      "url": "https://book.the-turing-way.org/reproducible-research/rdm/",
+      "roles": [
+        "Data documentation, storage, reuse and reproducible research practices"
+      ],
+      "topicIds": [
+        "atlas_data_science_data_governance",
+        "atlas_data_science_reproducible_data_science"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b19-src-010",
+      "title": "Version Control",
+      "publisher": "The Turing Way Community",
+      "url": "https://book.the-turing-way.org/reproducible-research/vcs/",
+      "roles": [
+        "Versioning, provenance and reproducible analysis workflows"
+      ],
+      "topicIds": [
+        "atlas_data_science_reproducible_data_science"
+      ],
+      "sourceClass": "academic"
+    },
+    {
+      "id": "b19-src-011",
+      "title": "Causal Reasoning: Fundamentals and Machine Learning Applications",
+      "publisher": "Causal Inference course authors",
+      "url": "https://causalinference.gitlab.io/book/",
+      "roles": [
+        "Causal models, identification, estimation and sensitivity analysis"
+      ],
+      "topicIds": [
+        "atlas_data_science_causal_data_analysis"
+      ],
+      "sourceClass": "academic"
+    }
+  ],
+  "claims": [
+    {
+      "subjectId": "atlas_data_science_exploratory_data_analysis",
+      "claim": "Exploratory data analysis uses graphical and quantitative techniques to understand data structure, patterns and potential anomalies before formal modelling.",
+      "sourceIds": [
+        "b19-src-001"
+      ],
+      "claimType": "methodological",
+      "id": "b19-clm-001",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "subjectId": "atlas_data_science_data_wrangling",
+      "claim": "Data wrangling includes transforming, combining, reshaping and cleaning data, with transformations that should be explicit and documented.",
+      "sourceIds": [
+        "b19-src-002"
+      ],
+      "claimType": "methodological",
+      "id": "b19-clm-002",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "subjectId": "atlas_data_science_feature_engineering",
+      "claim": "Feature transformations must be applied consistently across training and prediction workflows to avoid training-serving skew.",
+      "sourceIds": [
+        "b19-src-003",
+        "b19-src-005"
+      ],
+      "claimType": "methodological",
+      "id": "b19-clm-003",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "subjectId": "atlas_data_science_predictive_modelling",
+      "claim": "A predictive modelling workflow should use validation data during development and reserve held-out test data for final evaluation.",
+      "sourceIds": [
+        "b19-src-004"
+      ],
+      "claimType": "methodological",
+      "id": "b19-clm-004",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "subjectId": "atlas_data_science_data_visualisation",
+      "claim": "Data visualisation uses visual encodings to communicate patterns and comparisons, and chart design choices affect how data are interpreted.",
+      "sourceIds": [
+        "b19-src-006"
+      ],
+      "claimType": "conceptual",
+      "id": "b19-clm-005",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "subjectId": "atlas_data_science_big_data_systems",
+      "claim": "Apache Hadoop provides a framework for distributed storage and processing across clusters of computers.",
+      "sourceIds": [
+        "b19-src-007"
+      ],
+      "claimType": "technical",
+      "id": "b19-clm-006",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "subjectId": "atlas_data_science_data_governance",
+      "claim": "The FAIR principles describe data as findable, accessible, interoperable and reusable, without requiring unrestricted public access to every dataset.",
+      "sourceIds": [
+        "b19-src-008",
+        "b19-src-009"
+      ],
+      "claimType": "governance",
+      "id": "b19-clm-007",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "subjectId": "atlas_data_science_causal_data_analysis",
+      "claim": "Causal inference requires assumptions and methods that distinguish causal effects from associations in observed data.",
+      "sourceIds": [
+        "b19-src-011"
+      ],
+      "claimType": "scientific-or-conceptual",
+      "id": "b19-clm-008",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "subjectId": "atlas_data_science_reproducible_data_science",
+      "claim": "Research data management and version control support reproducibility by documenting data, code, changes and provenance.",
+      "sourceIds": [
+        "b19-src-009",
+        "b19-src-010"
+      ],
+      "claimType": "methodological",
+      "id": "b19-clm-009",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    },
+    {
+      "subjectId": "atlas_data_science_data_storytelling",
+      "claim": "Data storytelling communicates data-supported findings through narrative and visual explanation, while interpretation must remain faithful to the evidence.",
+      "sourceIds": [
+        "b19-src-006"
+      ],
+      "claimType": "communication",
+      "id": "b19-clm-010",
+      "reviewStatus": "editorial-review-pending",
+      "researchedOn": "2026-11-29"
+    }
+  ]
+}
