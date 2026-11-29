@@ -25,7 +25,7 @@
       "icon": "🌡️",
       "short": "Earth's surface absorbs solar energy and emits infrared radiation. Greenhouse gases absorb and re-emit some outgoing infrared energy, slowing heat loss to space. This natural process keeps the planet habitable. Human activities have increased concentrations of carbon dioxide, methane and other greenhouse gases, strengthening radiative forcing and warming the atmosphere, ocean and land. The greenhouse effect is a well-understood physical process and should not be confused with ozone depletion or local air pollution.",
       "description": "Earth's surface absorbs solar energy and emits infrared radiation. Greenhouse gases absorb and re-emit some outgoing infrared energy, slowing heat loss to space. This natural process keeps the planet habitable. Human activities have increased concentrations of carbon dioxide, methane and other greenhouse gases, strengthening radiative forcing and warming the atmosphere, ocean and land. The greenhouse effect is a well-understood physical process and should not be confused with ozone depletion or local air pollution. ipcc3|ipcc7",
-      "wiki": "https://en.wikipedia.org/w/index.php?search=Greenhouse%20effect",
+      "wiki": "https://en.wikipedia.org/wiki/Greenhouse_effect",
       "collectionDescription": "The physical processes, evidence and projections used to understand climate.",
       "contentStatus": "research-enriched",
       "researchBatch": "batch-012"
@@ -77,7 +77,7 @@
       "icon": "🌡️",
       "short": "Climate sensitivity describes the global temperature response to a sustained change in radiative forcing. Equilibrium climate sensitivity focuses on eventual warming after atmospheric carbon dioxide is doubled and the system reaches equilibrium; transient measures describe warming during adjustment. Feedbacks involving water vapour, clouds, snow and ice, and the carbon cycle shape the response. Estimates combine physical understanding, instrumental observations, paleoclimate evidence and models. Because feedback strengths and long-term responses are uncertain, assessments report a range rather than a single certain outcome.",
       "description": "Climate sensitivity describes the global temperature response to a sustained change in radiative forcing. Equilibrium climate sensitivity focuses on eventual warming after atmospheric carbon dioxide is doubled and the system reaches equilibrium; transient measures describe warming during adjustment. Feedbacks involving water vapour, clouds, snow and ice, and the carbon cycle shape the response. Estimates combine physical understanding, instrumental observations, paleoclimate evidence and models. Because feedback strengths and long-term responses are uncertain, assessments report a range rather than a single certain outcome. ipcc7|ipcc2",
-      "wiki": "https://en.wikipedia.org/w/index.php?search=Climate%20sensitivity",
+      "wiki": "https://en.wikipedia.org/wiki/Climate_sensitivity",
       "collectionDescription": "The physical processes, evidence and projections used to understand climate.",
       "contentStatus": "research-enriched",
       "researchBatch": "batch-012"
@@ -129,7 +129,7 @@
       "icon": "🌀",
       "short": "An effective early warning system connects risk knowledge, hazard monitoring and forecasting, authoritative communication, and preparedness to act. These elements must work as an end-to-end chain: an accurate forecast has limited value if warnings do not reach people, are not understood or cannot be acted upon. Multi-hazard systems consider hazards that may occur together or trigger cascading impacts. Inclusive design accounts for language, disability, connectivity, trust and local communication practices. Bangladesh's national roadmap highlights combining digital alerts with established community channels.",
       "description": "An effective early warning system connects risk knowledge, hazard monitoring and forecasting, authoritative communication, and preparedness to act. These elements must work as an end-to-end chain: an accurate forecast has limited value if warnings do not reach people, are not understood or cannot be acted upon. Multi-hazard systems consider hazards that may occur together or trigger cascading impacts. Inclusive design accounts for language, disability, connectivity, trust and local communication practices. Bangladesh's national roadmap highlights combining digital alerts with established community channels. undrr|wmoBD",
-      "wiki": "https://en.wikipedia.org/w/index.php?search=Early%20warning%20systems",
+      "wiki": "https://en.wikipedia.org/wiki/Early_warning_system",
       "collectionDescription": "How communities assess hazards, reduce risk and recover from disasters.",
       "contentStatus": "research-enriched",
       "researchBatch": "batch-012"
@@ -142,7 +142,7 @@
       "icon": "🌀",
       "short": "Emergency management organizes capabilities to prepare for, respond to and recover from emergencies. It includes risk analysis, contingency planning, coordination, public information, logistics, protection of essential services, evacuation or shelter where appropriate, and recovery planning. Responsibilities are shared across public agencies, local authorities, health services, utilities, humanitarian organizations, businesses and communities. Plans need clear roles, interoperable communication, accessible information and exercises that reveal gaps before a crisis. Effective management learns from events and updates plans as risks change.",
       "description": "Emergency management organizes capabilities to prepare for, respond to and recover from emergencies. It includes risk analysis, contingency planning, coordination, public information, logistics, protection of essential services, evacuation or shelter where appropriate, and recovery planning. Responsibilities are shared across public agencies, local authorities, health services, utilities, humanitarian organizations, businesses and communities. Plans need clear roles, interoperable communication, accessible information and exercises that reveal gaps before a crisis. Effective management learns from events and updates plans as risks change. ifrc|sendai",
-      "wiki": "https://en.wikipedia.org/w/index.php?search=Emergency%20management",
+      "wiki": "https://en.wikipedia.org/wiki/Emergency_management",
       "collectionDescription": "How communities assess hazards, reduce risk and recover from disasters.",
       "contentStatus": "research-enriched",
       "researchBatch": "batch-012"
@@ -168,7 +168,7 @@
       "icon": "🌀",
       "short": "Flood risk planning combines information about flood sources, pathways and likelihood with maps of people, buildings, infrastructure and ecosystems that may be affected. Options include keeping development away from high-risk areas, restoring floodplains, improving drainage, resilient infrastructure, evacuation routes and warnings. Structural defences can reduce some risks but may transfer risk or create false confidence if poorly planned. Planning should consider changing rainfall, sea level, land use, upstream decisions and residual risk even where protection systems exist.",
       "description": "Flood risk planning combines information about flood sources, pathways and likelihood with maps of people, buildings, infrastructure and ecosystems that may be affected. Options include keeping development away from high-risk areas, restoring floodplains, improving drainage, resilient infrastructure, evacuation routes and warnings. Structural defences can reduce some risks but may transfer risk or create false confidence if poorly planned. Planning should consider changing rainfall, sea level, land use, upstream decisions and residual risk even where protection systems exist. sendai|hydroSOS",
-      "wiki": "https://en.wikipedia.org/w/index.php?search=Flood%20risk%20planning",
+      "wiki": "https://en.wikipedia.org/wiki/Flood_management",
       "collectionDescription": "How communities assess hazards, reduce risk and recover from disasters.",
       "contentStatus": "research-enriched",
       "researchBatch": "batch-012"
