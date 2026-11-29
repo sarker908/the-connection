@@ -1,3 +1,5 @@
+
+const $=s=>document.querySelector(s);
 function applySiteTheme(theme){
  const dark=theme==="dark";
  document.documentElement.dataset.theme=dark?"dark":"light";
@@ -12,7 +14,7 @@ function initSiteTheme(){
  $("#themeToggle")?.addEventListener("click",()=>applySiteTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"));
 }
 initSiteTheme();
-const $=s=>document.querySelector(s);
+
 let nodes=[],edges=[],sourcesData={sources:[]},claimsData={claims:[]},selectedCollection="all",collectionQuery="",collectionExpanded=false,collectionSavedOnly=false,historyData={events:[],people:[],eras:[]},activeEra="all";
 let saved=(()=>{try{const value=JSON.parse(localStorage.getItem("tc-saved")||"[]");return Array.isArray(value)?value:[]}catch(error){return []}})();
 let recentlyViewed=(()=>{try{return JSON.parse(localStorage.getItem("tc-recent")||"[]")}catch(error){return []}})();
