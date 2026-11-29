@@ -107,10 +107,6 @@ async function openTopic(id){
  if(/health|medicine|nursing|anatomy|physiology|biology|microbiology|immunology|epidemiology|nutrition|mental/i.test(n.category+" "+n.title))searchResources.splice(4,0,{name:"PubMed / NCBI",detail:"Biomedical literature from the National Library of Medicine",url:"https://pubmed.ncbi.nlm.nih.gov/?term="+q});
  const claimEvidence=linkedClaims.length?'<section class="reader-section reader-evidence"><p class="reader-section-label">06 / RESEARCH TRACEABILITY</p><h3>What the references support</h3><p class="reader-note">'+linkedClaims.length+' recorded research claims · '+esc([...new Set(linkedClaims.map(c=>c.reviewStatus||"status not recorded"))].join(", "))+'</p><p class="reader-section-intro">Concise research claims with links to the references recorded for this subject.</p><div class="reader-claim-list">'+linkedClaims.map(c=>{const cited=(c.sourceIds||[]).map(sourceId=>{const source=(sourcesData.sources||[]).find(s=>s.id===sourceId);return source?'<a href="'+esc(source.url)+'" target="_blank" rel="noopener noreferrer">'+esc(source.title)+'</a>':""}).filter(Boolean).join("");return '<article class="reader-claim"><p>'+esc(c.claim)+'</p><div class="reader-claim-citations">'+cited+'</div></article>'}).join("")+'</div><p class="reader-note">Research claims are pending independent editorial review. References support traceability and further reading, not a guarantee that every sentence has been independently verified.</p></section>':"";
  const archiveCount=events.length+people.length;
- const nextReads=linked.slice().sort((a,b)=>{
-   const aDifferent=a.node.category!==n.category?1:0,bDifferent=b.node.category!==n.category?1:0;
-   return bDifferent-aDifferent;
- }).slice(0,3);
  const directIds=new Set(linked.map(x=>x.node.id));
  const nodeById=new Map(nodes.map(x=>[x.id,x]));
  const adjacency=new Map();
@@ -120,6 +116,33 @@ async function openTopic(id){
   if(!adjacency.has(edge.to))adjacency.set(edge.to,[]);
   adjacency.get(edge.from).push({id:edge.to,label:edge.label||"Recorded relationship"});
   adjacency.get(edge.to).push({id:edge.from,label:edge.label||"Recorded relationship"});
+ });
+ const stopWords=new Set(["about","after","also","among","because","being","between","from","have","into","more","most","other","over","their","there","these","this","those","through","under","using","were","what","when","where","which","with","within","without","your","that","they","them","than","such","some","many","often","used","based"]);
+ const tokens=value=>new Set(String(value||"").toLowerCase().replace(/[^a-z0-9]+/g," ").split(/\s+/).filter(word=>word.length>3&&!stopWords.has(word)));
+ const subjectTokens=tokens([n.title,n.category,n.short].join(" "));
+ const rankedLinked=linked.map(item=>{
+  const candidate=item.node;
+  const edgeLabel=String(item.edge.label||"");
+  const candidateTokens=tokens([candidate.title,candidate.category,candidate.short].join(" "));
+  const overlap=[...candidateTokens].filter(word=>subjectTokens.has(word)).length;
+  const shared=(adjacency.get(id)||[]).filter(a=>(adjacency.get(candidate.id)||[]).some(b=>b.id===a.id)).length;
+  const degree=(adjacency.get(candidate.id)||[]).length;
+  const labelWords=edgeLabel.split(/\s+/).filter(Boolean).length;
+  const specificity=labelWords>=4?1.2:labelWords>=2?0.55:0;
+  const crossField=candidate.category!==n.category?1:0;
+  const score=shared*2.2+Math.min(overlap,3)*0.65+specificity+crossField*0.9+Math.min(degree,12)*0.08;
+  return {...item,relevanceScore:score,sharedConnections:shared};
+ }).sort((a,b)=>b.relevanceScore-a.relevanceScore||a.node.title.localeCompare(b.node.title));
+ linked.splice(0,linked.length,...rankedLinked);
+ const nextReads=[];
+ const usedReadCategories=new Set();
+ rankedLinked.forEach(item=>{
+  if(nextReads.length>=3||usedReadCategories.has(item.node.category))return;
+  nextReads.push(item);usedReadCategories.add(item.node.category);
+ });
+ if(nextReads.length<3)rankedLinked.forEach(item=>{
+  if(nextReads.length>=3||nextReads.some(read=>read.node.id===item.node.id))return;
+  nextReads.push(item);
  });
  const routeCandidates=[];
  (adjacency.get(id)||[]).forEach(first=>{
