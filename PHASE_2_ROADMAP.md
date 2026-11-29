@@ -133,6 +133,24 @@ The batch reuses existing references rather than duplicating source-register ent
 
 The batch is a focused first step in global coverage, not an exhaustive survey of Indigenous or regional knowledge systems. Documentation should respect community rights, consent and knowledge ownership.
 
+## Research Batch 016 · Regional knowledge systems
+
+- [x] Add six place-specific subjects covering Sri Lanka, Kerala and Odisha in India, Tanzania, Kenya and São Tomé and Príncipe.
+- [x] Add 12 institutional source records and 12 claim-level traceability records.
+- [x] Document water-management, wetland farming, crop diversity, agroforestry and pastoral systems with contemporary pressures and local context.
+- [x] Integrate Batch 016 into the website loader, structural validator and content-quality audit.
+- [ ] Complete independent and community-informed review; do not mark claims as reviewed until that work is documented.
+
+## Consolidated completion status
+
+- [x] Complete the planned implementation batches 012–016.
+- [x] Integrate each batch into the static website and automated data checks.
+- [x] Run structural and content-quality audits on the complete data set.
+- [x] Run GitHub Actions integrity checks and the production Pages deployment for the final implementation commit.
+- [ ] Independent editorial and community review remains an external human task. It cannot be completed or represented as complete by automated code changes.
+
+The implementation phase is complete. The atlas is not editorially certified: all research-batch claims remain pending independent review, and the large starter catalogue still requires a sustained research and editorial programme.
+
 ## Sources used to establish the initial research direction
 
 - IPCC AR6 Working Group I, [The Physical Science Basis](https://www.ipcc.ch/report/ar6/wg1/)
