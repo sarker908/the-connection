@@ -45,23 +45,19 @@
  function filtered(){
   const q=($("#exploreQuery")?.value||"").trim().toLowerCase();
   const category=$("#exploreCategory")?.value||"all";
-  const status=$("#exploreStatus")?.value||"all";
   let list=directorySubjects.filter(n=>(category==="all"||(n.category||"Uncategorised")===category)&&matchesQuery([n.title,n.short,n.description,n.category,n.type,n.year],q));
   const sort=$("#exploreSort")?.value||"az";
   list.sort((a,b)=>sort==="za"?b.title.localeCompare(a.title):sort==="category"?(String(a.category).localeCompare(String(b.category))||a.title.localeCompare(b.title)):a.title.localeCompare(b.title));
   return list;
  }
- function card(n){
-  const status=n.contentStatus||"review-pending";
-  const label=status==="research-enriched"?"Research-enriched":status==="starter"?"Starter content":"Review pending";
-  return '<button type="button" class="explore-subject-card" data-explore-subject="'+safe(n.id)+'"><span class="explore-card-meta">'+safe(n.category||"General")+(n.year?" · "+safe(n.year):"")+'</span><span class="explore-status-tag status-'+safe(status)+'">'+label+'</span><strong>'+safe(n.title)+'</strong><span class="explore-card-summary">'+safe(n.short||n.description||"Open this subject to explore its story and connections.")+'</span><span class="explore-card-open">Explore subject ↗</span></button>';
- }
+  function card(n){
+   return '<button type="button" class="explore-subject-card" data-explore-subject="'+safe(n.id)+'"><span class="explore-card-meta">'+safe(n.category||"General")+(n.year?" · "+safe(n.year):"")+'</span><strong>'+safe(n.title)+'</strong><span class="explore-card-summary">'+safe(n.short||n.description||"Open this subject to explore its story and connections.")+'</span><span class="explore-card-open">Explore subject ↗</span></button>';
+  }
  function render(){
   const host=$("#exploreContent"),count=$("#exploreResultCount"),hint=$("#exploreModeHint"),more=$("#exploreMoreWrap");
   if(!host)return;
   const list=filtered(),q=($("#exploreQuery")?.value||"").trim();
-  const statusFilter=$("#exploreStatus")?.value||"all";
-  count.textContent=list.length.toLocaleString()+" subjects"+(activeCategory!=="all"?" in "+activeCategory:"")+(statusFilter!=="all"?" · "+statusFilter.replace("-"," "):"");
+   count.textContent=list.length.toLocaleString()+" subjects"+(activeCategory!=="all"?" in "+activeCategory:"");
   hint.textContent=q?"Search results":mode==="categories"?"Choose a field to explore":mode==="alphabet"?"Jump to a letter":"Browse the full atlas";
   more.innerHTML="";
   host.className="";
@@ -105,13 +101,11 @@
   const count=$("#exploreCount");if(count)count.textContent=directorySubjects.length.toLocaleString()+"+";
   const select=$("#exploreCategory");
   if(select)select.innerHTML='<option value="all">All fields</option>'+categories().map(([name,items])=>'<option value="'+safe(name)+'">'+safe(name)+' · '+items.length+'</option>').join("");
-  const statusSelect=$("#exploreStatus");
   if(statusSelect){const countStatus=status=>directorySubjects.filter(n=>(n.contentStatus||"review-pending")===status).length;statusSelect.innerHTML='<option value="all">All content · '+directorySubjects.length+'</option><option value="research-enriched">Research-enriched · '+countStatus("research-enriched")+'</option><option value="review-pending">Review pending · '+countStatus("review-pending")+'</option><option value="starter">Starter content · '+countStatus("starter")+'</option>'}
   render();
   $("#exploreQuery")?.addEventListener("input",()=>{limit=48;const clear=$("#exploreClear");if(clear)clear.hidden=!$("#exploreQuery").value;render()});
   $("#exploreClear")?.addEventListener("click",()=>{const input=$("#exploreQuery");if(input){input.value="";input.focus()}$("#exploreClear").hidden=true;limit=48;render()});
   select?.addEventListener("change",()=>{activeCategory=select.value;limit=48;render()});
-  $("#exploreStatus")?.addEventListener("change",()=>{limit=48;render()});
   $("#exploreSort")?.addEventListener("change",()=>{limit=48;render()});
   document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>{if(b.dataset.mode==="all"){activeCategory="all";if(select)select.value="all"}setMode(b.dataset.mode)}));
   document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>{view=b.dataset.view;document.querySelectorAll("[data-view]").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.view===view)));render()}));
