@@ -502,3 +502,60 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
 /* Connection path finder: readable routes and tappable subject steps */
 .path-result{min-width:0}.path-result-heading{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:12px 0 8px;border-bottom:1px solid var(--rule)}.path-result-heading strong{font:500 16px var(--serif);color:var(--ink)}.path-result-heading span{font:8px var(--mono);letter-spacing:.8px;color:var(--red);white-space:nowrap}.path-hint{font-size:10px;line-height:1.7;color:#77776f;margin:0;padding:9px 0}.path-link-label{padding:9px 8px 4px 34px;font:9px/1.5 var(--mono);color:var(--red)}.path-topic-button{width:100%;display:flex;align-items:center;gap:10px;text-align:left;background:transparent;border:0;border-bottom:1px solid var(--rule);color:var(--ink);padding:10px 4px}.path-topic-button:hover{background:var(--paper-dark)}.path-step-number{font:9px var(--mono);color:#99958a;flex:0 0 20px}.path-topic-button strong{font:500 15px var(--serif);flex:1}.path-open{font:9px var(--mono);color:var(--red);white-space:nowrap}.path-topic-button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 @media(max-width:650px){.path-result-heading strong{font-size:15px}.path-topic-button{padding:12px 3px}.path-link-label{padding-left:33px}}
+
+
+/* Global dark appearance */
+:root[data-theme="dark"]{
+ color-scheme:dark;
+ --paper:#171c1b;--paper-dark:#202725;--ink:#e8e8df;--muted:#a0aaa1;--rule:#39443e;
+ --red:#e39a78;--blue:#78b9b8;--green:#9ab68d;
+}
+:root[data-theme="dark"] body{background:#171c1b;color:#e8e8df}
+:root[data-theme="dark"] .masthead,:root[data-theme="dark"] footer{background:#171c1b;border-color:#39443e}
+:root[data-theme="dark"] .masthead{box-shadow:0 5px 24px #0003}
+:root[data-theme="dark"] .main-nav a,:root[data-theme="dark"] .plain-action,:root[data-theme="dark"] .search-action,:root[data-theme="dark"] .underlined-link,:root[data-theme="dark"] .text-link{color:#c7cec6}
+:root[data-theme="dark"] .plain-action span{background:#303a35;color:#e8e8df}
+:root[data-theme="dark"] .hero-image{background-color:#303a35}
+:root[data-theme="dark"] .image-credit{background:#171c1be8;color:#e8e8df}
+:root[data-theme="dark"] .hero-intro,:root[data-theme="dark"] .section-deck,:root[data-theme="dark"] .intro-strip p:last-child,:root[data-theme="dark"] .reader-prose{color:#c1c8c0}
+:root[data-theme="dark"] .intro-strip,:root[data-theme="dark"] .personalized-section,:root[data-theme="dark"] .explore-section,:root[data-theme="dark"] .on-this-day-section,:root[data-theme="dark"] .daily-section,:root[data-theme="dark"] .journeys-section,:root[data-theme="dark"] .history-section,:root[data-theme="dark"] .connection-section{background:#1d2421;border-color:#39443e}
+:root[data-theme="dark"] .editorial-section,:root[data-theme="dark"] .atlas-section,:root[data-theme="dark"] .closing-note{background:#171c1b}
+:root[data-theme="dark"] .daily-topic-card,:root[data-theme="dark"] .daily-connection-card,:root[data-theme="dark"] .journey-card,:root[data-theme="dark"] .story-card,:root[data-theme="dark"] .personalized-card,:root[data-theme="dark"] .history-event,:root[data-theme="dark"] .history-person,:root[data-theme="dark"] .explore-subject-card,:root[data-theme="dark"] .explore-category-card,:root[data-theme="dark"] .collection-subject,:root[data-theme="dark"] .network-panel,:root[data-theme="dark"] .path-finder,:root[data-theme="dark"] .path-result,:root[data-theme="dark"] .reader-related-item,:root[data-theme="dark"] .reader-source-link,:root[data-theme="dark"] .reader-fact-card{background:#222b27;color:#e8e8df;border-color:#414d46}
+:root[data-theme="dark"] .daily-card-copy,:root[data-theme="dark"] .daily-pair-subject,:root[data-theme="dark"] .journey-card p,:root[data-theme="dark"] .story-card p,:root[data-theme="dark"] .personalized-card-summary,:root[data-theme="dark"] .history-person-bio,:root[data-theme="dark"] .explore-card-summary,:root[data-theme="dark"] .collection-subject-summary{color:#bdc7be}
+:root[data-theme="dark"] .collection-results,:root[data-theme="dark"] .collection-results-head{background:#1d2421;border-color:#39443e}
+:root[data-theme="dark"] .collection-tile{background:#222b27;border-color:#414d46}
+:root[data-theme="dark"] .collection-tile-copy{background:#26312c}
+:root[data-theme="dark"] .collection-tile-copy strong,:root[data-theme="dark"] .collection-subject strong{color:#f0f0e8}
+:root[data-theme="dark"] input,:root[data-theme="dark"] select,:root[data-theme="dark"] textarea,:root[data-theme="dark"] .explore-search,:root[data-theme="dark"] .collection-search{background:#202825;color:#e8e8df;border-color:#526057}
+:root[data-theme="dark"] input::placeholder,:root[data-theme="dark"] textarea::placeholder{color:#9aa69d}
+:root[data-theme="dark"] option{background:#202825;color:#e8e8df}
+:root[data-theme="dark"] button{color:inherit}
+:root[data-theme="dark"] .solid-link,:root[data-theme="dark"] .path-button{background:#d58b6c;border-color:#d58b6c;color:#171c1b}
+:root[data-theme="dark"] .solid-link:hover,:root[data-theme="dark"] .path-button:hover{background:#efad8c;border-color:#efad8c;color:#171c1b}
+:root[data-theme="dark"] .atlas-menu-overlay,:root[data-theme="dark"] .search-overlay{background:#080c0bd9}
+:root[data-theme="dark"] .atlas-menu-panel,:root[data-theme="dark"] .search-dialog,:root[data-theme="dark"] .detail-panel{background:#171e1b;color:#e8e8df;border-color:#39443e}
+:root[data-theme="dark"] .atlas-menu-panel a,:root[data-theme="dark"] .search-result,:root[data-theme="dark"] .related-item{color:#e8e8df;border-color:#39443e}
+:root[data-theme="dark"] .search-result:hover,:root[data-theme="dark"] .related-item:hover{background:#26312c}
+:root[data-theme="dark"] .reader{background:#1b2420;color:#e8e8df}
+:root[data-theme="dark"] .reader-body{background:#1b2420}
+:root[data-theme="dark"] .reader-title,:root[data-theme="dark"] .reader-section h3,:root[data-theme="dark"] .reader-facts strong,:root[data-theme="dark"] .reader-related-main strong{color:#f0f0e8}
+:root[data-theme="dark"] .reader-facts>div,:root[data-theme="dark"] .reader-learning-section,:root[data-theme="dark"] .reader-toc,:root[data-theme="dark"] .reader-wiki,:root[data-theme="dark"] .reader-note,:root[data-theme="dark"] .reader-questions li{background:#25302b;color:#d2dbd2;border-color:#414d46}
+:root[data-theme="dark"] .reader-facts small,:root[data-theme="dark"] .reader-section-label,:root[data-theme="dark"] .reader-breadcrumbs,:root[data-theme="dark"] .reader-breadcrumbs a,:root[data-theme="dark"] .reader-eyebrow{color:#b0bdb3}
+:root[data-theme="dark"] .reader-toc-links a,:root[data-theme="dark"] .reader-related-filter,:root[data-theme="dark"] .collection-saved-toggle,:root[data-theme="dark"] .explore-view-switch button,:root[data-theme="dark"] .explore-mode-switch button{background:#202a25;color:#d5ded6;border-color:#4b5a50}
+:root[data-theme="dark"] .reader-toc-links a.is-current,:root[data-theme="dark"] .reader-related-filter.is-active{background:#d58b6c;color:#171c1b;border-color:#d58b6c}
+:root[data-theme="dark"] .reader-source-link small,:root[data-theme="dark"] .reader-related-item small,:root[data-theme="dark"] .reader-relationship{color:#aab6ac}
+:root[data-theme="dark"] .timeline-list,:root[data-theme="dark"] .history-archive,:root[data-theme="dark"] .history-controls,:root[data-theme="dark"] .history-person-footer,:root[data-theme="dark"] .explore-toolbar{border-color:#39443e}
+:root[data-theme="dark"] .timeline-list article,:root[data-theme="dark"] .explore-letter-item,:root[data-theme="dark"] .path-topic-button{border-color:#39443e;color:#e8e8df}
+:root[data-theme="dark"] .explore-alpha a,:root[data-theme="dark"] .explore-alpha-more,:root[data-theme="dark"] .history-person-footer a{color:#e39a78}
+:root[data-theme="dark"] .back-to-top,:root[data-theme="dark"] .theme-toggle{background:#27332d;color:#f0f0e8;border-color:#536258}
+:root[data-theme="dark"] .toast{background:#e39a78;color:#171c1b}
+:root[data-theme="dark"] .reader-progress-track{background:#39443e}
+:root[data-theme="dark"] .network-graph svg text{fill:#e8e8df}
+:root[data-theme="dark"] .network-graph svg line,:root[data-theme="dark"] .network-graph svg path{stroke:#74857a}
+:root[data-theme="dark"] [data-field-theme]{--field-tint:color-mix(in srgb,var(--field-accent) 22%,#202925)!important;--field-accent:color-mix(in srgb,var(--field-accent) 65%,#fff)!important;--field-strong:color-mix(in srgb,var(--field-accent) 72%,#111)!important;--collection-bg:#1b2420!important;--collection-surface:#222b27!important;--collection-rule:#414d46!important;--collection-ink:#e8e8df!important}
+:root[data-theme="dark"] .collection-tile[data-field-theme] .collection-tile-copy{background:linear-gradient(145deg,var(--field-tint),var(--collection-surface) 78%)}
+:root[data-theme="dark"] .collection-results[data-field-theme],:root[data-theme="dark"] .reader[data-field-theme]{background:var(--collection-bg)}
+:root[data-theme="dark"] .collection-results[data-field-theme] .collection-results-head,:root[data-theme="dark"] .collection-subject[data-field-theme]{background:var(--collection-surface)}
+:root[data-theme="dark"] .reader[data-field-theme] .reader-facts>div,:root[data-theme="dark"] .reader[data-field-theme] .reader-learning-section,:root[data-theme="dark"] .reader[data-field-theme] .reader-toc{background:var(--field-tint);border-color:var(--collection-rule)}
+:root[data-theme="dark"] .reader[data-field-theme] .reader-title,:root[data-theme="dark"] .reader[data-field-theme] .reader-section h3,:root[data-theme="dark"] .reader[data-field-theme] .reader-prose,:root[data-theme="dark"] .reader[data-field-theme] .reader-deck{color:var(--collection-ink)}
+@media(max-width:650px){:root[data-theme="dark"] .masthead{background:#171c1b}}
