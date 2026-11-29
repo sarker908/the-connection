@@ -114,7 +114,7 @@ async function openTopic(id){
  '<article class="reader">'+
  '<div class="reader-image-wrap"><div class="detail-image reader-image" id="detailImage"></div><span class="reader-image-caption" id="imageCaption">A visual reference for this subject</span></div>'+
  '<div class="reader-body">'+
- '<div class="reader-eyebrow"><span>'+esc(n.category.toUpperCase())+'</span><span>FIELD NOTES · '+esc((n.type||"SUBJECT").toUpperCase())+'</span><span> '+readMinutes+' MIN READ</span><span class="reader-review-status">'+(n.contentStatus==="starter"?"STARTER CONTENT · RESEARCH NEEDED":n.contentStatus==="research-enriched"?"RESEARCH ENRICHED · EXPERT REVIEW PENDING":"EDITORIAL REVIEW PENDING")+'</span></div>'+
+ '<div class="reader-eyebrow"><span>'+esc(n.category.toUpperCase())+'</span><span>FIELD NOTES · '+esc((n.type||"SUBJECT").toUpperCase())+'</span><span> '+readMinutes+' MIN READ</span></div>'+
  '<h2 class="reader-title">'+esc(n.title)+'</h2><p class="reader-deck">'+esc(n.short||n.description)+'</p>'+
  '<div class="reader-facts reader-facts-expanded">'+
  '<div><small>DATE / PERIOD</small><strong>'+esc(year)+'</strong></div>'+
