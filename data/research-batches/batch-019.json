@@ -14,7 +14,29 @@
       "description": "Exploratory data analysis (EDA) is the early, iterative examination of a dataset to understand its structure, distributions, relationships, anomalies and limitations before committing to a formal model. Analysts begin by checking the unit of observation, variable types, missingness, duplicates, ranges and summary statistics. Histograms, box plots, scatter plots, grouped summaries and time plots can reveal skew, clusters, unusual observations, non-linear patterns and changes over time. EDA is not a licence to search until a desired result appears: hypotheses suggested by exploration should be distinguished from confirmatory tests, and repeated comparisons increase the risk of false discoveries. The NIST/SEMATECH handbook presents EDA as a set of graphical and quantitative techniques for gaining insight into data and assessing assumptions. Good EDA records decisions, checks data provenance and asks whether the dataset actually represents the population or process under study.",
       "wiki": "https://www.itl.nist.gov/div898/handbook/eda/eda.htm",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-019"
+      "researchBatch": "batch-019",
+      "keyTerms": [
+        {
+          "term": "Unit of observation",
+          "explanation": "The entity represented by one row or record, such as a person, transaction or day."
+        },
+        {
+          "term": "Missingness",
+          "explanation": "The pattern of values that are absent from a dataset."
+        },
+        {
+          "term": "Outlier",
+          "explanation": "An unusually distant observation that needs contextual investigation."
+        },
+        {
+          "term": "Confirmatory analysis",
+          "explanation": "Analysis designed to test specified hypotheses, distinct from exploratory pattern-finding."
+        }
+      ],
+      "relatedQuestions": [
+        "What could go wrong if one row represents a visit rather than a person?",
+        "How can repeated exploration increase the risk of unreliable patterns?"
+      ]
     },
     {
       "id": "atlas_data_science_data_wrangling",
@@ -25,7 +47,29 @@
       "description": "Data wrangling is the process of turning raw, heterogeneous data into a structured and documented form suitable for analysis. It can include importing files and database tables, combining sources, correcting types, parsing dates, standardising units and categories, handling missing values, resolving duplicates and reshaping records. These operations are not neutral: dropping incomplete rows, imputing values, merging on imperfect keys or changing category definitions can alter the population and the conclusions. A sound workflow keeps raw inputs intact, applies explicit and repeatable transformations, checks row counts and key constraints, and records assumptions. Tools such as pandas provide operations for filtering, joining, grouping, reshaping and handling missing data, but the analyst remains responsible for understanding what each transformation means in context.",
       "wiki": "https://pandas.pydata.org/docs/user_guide/",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-019"
+      "researchBatch": "batch-019",
+      "keyTerms": [
+        {
+          "term": "Data cleaning",
+          "explanation": "Identifying and addressing errors, inconsistencies and quality problems."
+        },
+        {
+          "term": "Join key",
+          "explanation": "A field used to match records across tables or datasets."
+        },
+        {
+          "term": "Imputation",
+          "explanation": "Replacing or estimating missing values using a stated method."
+        },
+        {
+          "term": "Data provenance",
+          "explanation": "A record of where data came from and how they were transformed."
+        }
+      ],
+      "relatedQuestions": [
+        "How might dropping incomplete rows change the population represented?",
+        "Why preserve raw source data before transforming it?"
+      ]
     },
     {
       "id": "atlas_data_science_feature_engineering",
@@ -36,7 +80,29 @@
       "description": "Feature engineering creates or transforms input variables so that a model or analysis can use relevant information in a meaningful form. Examples include extracting calendar components from timestamps, aggregating events over a defined window, encoding categories, scaling numeric values, constructing ratios and representing text or images numerically. A useful feature should be available at the moment a prediction would be made and should reflect the intended real-world process. Leakage occurs when a feature contains information that would not legitimately be available at prediction time, or when preprocessing learns from held-out data. Transformations should therefore be fitted using training data only and then applied consistently to validation, test and production data. Feature engineering is iterative and domain-dependent; more features do not automatically improve a model and may introduce noise, bias or maintenance costs.",
       "wiki": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/transforming-data",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-019"
+      "researchBatch": "batch-019",
+      "keyTerms": [
+        {
+          "term": "Feature",
+          "explanation": "An input variable used by an analysis or predictive model."
+        },
+        {
+          "term": "Encoding",
+          "explanation": "Representing categories or other information in a form a model can process."
+        },
+        {
+          "term": "Data leakage",
+          "explanation": "Using information that would not legitimately be available at prediction time."
+        },
+        {
+          "term": "Training-serving skew",
+          "explanation": "A mismatch between feature transformations in training and production."
+        }
+      ],
+      "relatedQuestions": [
+        "How can a feature accidentally reveal the answer a model should predict?",
+        "Why fit preprocessing on training data rather than the full dataset?"
+      ]
     },
     {
       "id": "atlas_data_science_predictive_modelling",
@@ -47,7 +113,29 @@
       "description": "Predictive modelling uses observed data to estimate an outcome for cases not yet observed. A typical workflow defines the prediction target and decision context, prepares data, establishes a simple baseline, selects a model, trains it, tunes it with validation data and evaluates it on held-out test data. The evaluation metric should match the task and consequences of error: accuracy alone can be misleading with imbalanced classes, while regression tasks may require error measures and calibration checks. A test set should not be repeatedly used to choose features or tune hyperparameters, because repeated feedback gradually turns it into part of the development process. Evaluation also depends on representative sampling, duplicate control, temporal structure and similarity between the test data and future use. Strong test performance is evidence about a defined dataset and setup, not a guarantee of future performance.",
       "wiki": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-019"
+      "researchBatch": "batch-019",
+      "keyTerms": [
+        {
+          "term": "Baseline",
+          "explanation": "A simple reference model used to judge whether a complex approach adds value."
+        },
+        {
+          "term": "Training set",
+          "explanation": "Data used to fit model parameters."
+        },
+        {
+          "term": "Validation set",
+          "explanation": "Data used to compare models and tune development choices."
+        },
+        {
+          "term": "Test set",
+          "explanation": "Held-out data used for final evaluation after model choices are complete."
+        }
+      ],
+      "relatedQuestions": [
+        "Why can repeatedly checking test performance make the final score optimistic?",
+        "When can accuracy hide poor performance on imbalanced data?"
+      ]
     },
     {
       "id": "atlas_data_science_data_visualisation",
@@ -58,7 +146,29 @@
       "description": "Data visualisation represents data through charts, maps, diagrams and interactive graphics so that patterns, comparisons, uncertainty and structure can be examined or communicated. Effective visualisation starts with the analytical question and the data's measurement scale, then selects an appropriate visual encoding. Position and length are often easier to compare accurately than area or colour intensity; axes, units, baselines, legends, sample sizes and missing values should be made clear. A chart can mislead through truncated scales, inconsistent intervals, inappropriate aggregation, hidden denominators or colour choices that obscure distinctions. Exploratory graphics help analysts investigate data, while explanatory graphics guide an audience through a supported argument. Visualisation does not replace statistical reasoning or source transparency, and a polished graphic cannot repair biased or poor-quality data.",
       "wiki": "https://clauswilke.com/dataviz/",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-019"
+      "researchBatch": "batch-019",
+      "keyTerms": [
+        {
+          "term": "Visual encoding",
+          "explanation": "Mapping data values to position, length, shape, colour or other visual properties."
+        },
+        {
+          "term": "Denominator",
+          "explanation": "The base quantity used to interpret a rate, proportion or percentage."
+        },
+        {
+          "term": "Aggregation",
+          "explanation": "Combining observations into totals, averages or group-level summaries."
+        },
+        {
+          "term": "Uncertainty",
+          "explanation": "The limits or range around an estimate, measurement or conclusion."
+        }
+      ],
+      "relatedQuestions": [
+        "How can a truncated axis change a chart's impression?",
+        "Why should a percentage be shown with its denominator or sample size?"
+      ]
     },
     {
       "id": "atlas_data_science_big_data_systems",
@@ -69,7 +179,29 @@
       "description": "Big data systems are architectures and tools for storing, processing and analysing datasets whose size, speed, diversity or operational requirements exceed the capabilities of a single conventional machine or workflow. Distributed storage and computation divide work across multiple nodes, while systems such as Apache Hadoop provide components for distributed file storage and parallel processing. Real systems also depend on ingestion, metadata, data formats, orchestration, security, fault tolerance, monitoring and cost management. Distributed processing introduces its own challenges, including network transfer, data skew, coordination overhead, consistency and failures of individual components. Not every dataset needs a big-data platform: system design should follow measurable requirements for scale, latency, reliability, governance and budget rather than the label alone.",
       "wiki": "https://hadoop.apache.org/docs/stable/",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-019"
+      "researchBatch": "batch-019",
+      "keyTerms": [
+        {
+          "term": "Distributed computing",
+          "explanation": "Coordinating work across multiple networked computers."
+        },
+        {
+          "term": "Fault tolerance",
+          "explanation": "The ability to continue operating despite component failures."
+        },
+        {
+          "term": "Data skew",
+          "explanation": "An uneven distribution of data or work that slows some processing tasks."
+        },
+        {
+          "term": "Latency",
+          "explanation": "The time taken for a system to respond or complete an operation."
+        }
+      ],
+      "relatedQuestions": [
+        "What evidence justifies a distributed platform instead of one machine?",
+        "How can data skew reduce the benefit of parallel processing?"
+      ]
     },
     {
       "id": "atlas_data_science_data_governance",
@@ -80,7 +212,29 @@
       "description": "Data governance is the allocation of decision rights, responsibilities, policies and controls for managing data as an organisational asset. It addresses who may create, access, change, share and retain data; how definitions and quality rules are maintained; and how privacy, security, legal obligations and accountability are handled. Governance connects strategy to everyday practice through ownership or stewardship roles, metadata, classification, access controls, retention rules, quality monitoring and documented processes for resolving issues. Frameworks such as the FAIR principles encourage data to be findable, accessible under clearly stated conditions, interoperable and reusable, but FAIR does not mean that all data must be openly available. Sensitive or community-governed data may require restricted access, consent, contextual safeguards and respect for applicable rights.",
       "wiki": "https://www.go-fair.org/fair-principles/",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-019"
+      "researchBatch": "batch-019",
+      "keyTerms": [
+        {
+          "term": "Data stewardship",
+          "explanation": "Responsibility for maintaining data quality, definitions, access and appropriate use."
+        },
+        {
+          "term": "Metadata",
+          "explanation": "Information describing a dataset's structure, meaning, origin and conditions of use."
+        },
+        {
+          "term": "Access control",
+          "explanation": "Rules determining who may view, change or share data."
+        },
+        {
+          "term": "FAIR principles",
+          "explanation": "Guidance for data to be findable, accessible under stated conditions, interoperable and reusable."
+        }
+      ],
+      "relatedQuestions": [
+        "Why does making data FAIR not necessarily mean making it public?",
+        "Who should be accountable when data definitions or quality rules are unclear?"
+      ]
     },
     {
       "id": "atlas_data_science_causal_data_analysis",
@@ -91,7 +245,29 @@
       "description": "Causal data analysis asks what would happen to an outcome if an exposure, treatment or intervention were changed, rather than merely describing which variables move together. Observational data often contain confounding: a third factor influences both the exposure and outcome, creating or distorting an association. Causal analysis therefore requires an explicit question, a model of the assumed causal structure, careful selection of variables and a design or identification strategy. Randomised experiments can support causal conclusions when assignment, adherence, measurement and analysis are sound, but they are not always feasible or ethical. Observational approaches include matching, weighting, regression adjustment, instrumental variables and quasi-experimental designs, each relying on assumptions that should be stated and tested where possible. A predictive association is not automatically a causal effect, and sensitivity analysis can help examine how conclusions depend on unmeasured confounding or modelling choices.",
       "wiki": "https://causalinference.gitlab.io/book/",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-019"
+      "researchBatch": "batch-019",
+      "keyTerms": [
+        {
+          "term": "Association",
+          "explanation": "A statistical relationship that does not by itself establish causation."
+        },
+        {
+          "term": "Confounding",
+          "explanation": "A factor that influences both an exposure and an outcome."
+        },
+        {
+          "term": "Randomisation",
+          "explanation": "Assigning interventions by chance to help create comparable groups."
+        },
+        {
+          "term": "Identification strategy",
+          "explanation": "The assumptions and design used to estimate a causal effect."
+        }
+      ],
+      "relatedQuestions": [
+        "Can an observed association be explained by a third variable?",
+        "What assumptions allow an observational study to support a causal conclusion?"
+      ]
     },
     {
       "id": "atlas_data_science_reproducible_data_science",
@@ -102,7 +278,29 @@
       "description": "Reproducible data science makes it possible for another person, or the original analyst later, to understand and rerun an analysis using recorded data, code, methods and computational context. Practical elements include version-controlled code, documented datasets and metadata, explicit data-cleaning steps, dependency and environment records, random seeds where appropriate, tests, clear workflows and saved outputs. The Turing Way distinguishes reproducibility from broader ideas such as replication and provides guidance on research data management, version control and computational environments. Reproducibility does not by itself prove that an analysis is correct: the data may be biased, the method unsuitable or the assumptions flawed. Privacy, licensing, consent and security may also limit what can be shared, so transparent documentation can be necessary even when raw data cannot be made public.",
       "wiki": "https://book.the-turing-way.org/reproducible-research/rdm/",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-019"
+      "researchBatch": "batch-019",
+      "keyTerms": [
+        {
+          "term": "Version control",
+          "explanation": "A system for recording and managing changes to project files."
+        },
+        {
+          "term": "Computational environment",
+          "explanation": "The software, libraries and configuration needed to run an analysis."
+        },
+        {
+          "term": "Data provenance",
+          "explanation": "Documentation of the origin, transformations and lineage of data."
+        },
+        {
+          "term": "Reproducibility",
+          "explanation": "The ability to understand and rerun an analysis using recorded materials and methods."
+        }
+      ],
+      "relatedQuestions": [
+        "What would another analyst need to rerun an analysis six months later?",
+        "How can research remain transparent when privacy rules prevent sharing raw data?"
+      ]
     },
     {
       "id": "atlas_data_science_data_storytelling",
@@ -113,7 +311,29 @@
       "description": "Data storytelling combines evidence, visual communication and a clear narrative to help an audience understand a data-supported finding. A responsible story identifies the question, explains where the data came from, shows the relevant comparison or pattern and makes the limits of the evidence visible. Narrative structure can guide attention, but it should not turn correlation into causation, hide inconvenient observations or imply certainty beyond the analysis. Good practice includes stating units and denominators, showing relevant context, distinguishing observed facts from interpretation, choosing graphics that fit the data and making uncertainty or missing information visible. The audience's prior knowledge and decision context shape what explanation is useful. Data storytelling is therefore not decoration added after analysis; it is a communication process that must preserve the integrity of the underlying evidence.",
       "wiki": "https://clauswilke.com/dataviz/",
       "contentStatus": "research-enriched",
-      "researchBatch": "batch-019"
+      "researchBatch": "batch-019",
+      "keyTerms": [
+        {
+          "term": "Evidence",
+          "explanation": "Information and observations used to support a claim or interpretation."
+        },
+        {
+          "term": "Narrative structure",
+          "explanation": "The sequence guiding an audience from a question through evidence to interpretation."
+        },
+        {
+          "term": "Denominator",
+          "explanation": "The base quantity needed to interpret a proportion, rate or percentage."
+        },
+        {
+          "term": "Uncertainty",
+          "explanation": "The limits of what the data and analysis can establish."
+        }
+      ],
+      "relatedQuestions": [
+        "How can a compelling story overstate what data show?",
+        "What context should accompany a chart before a decision is made?"
+      ]
     }
   ],
   "sources": [
