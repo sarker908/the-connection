@@ -6,7 +6,7 @@ const coreNodes = read("data/nodes.json");
 const coreEdges = read("data/connections.json");
 const coreSources = read("data/sources.json").sources || [];
 const coreClaims = read("data/claims.json").claims || [];
-const batchNames = ["006", "007", "008", "009", "010", "011", "012", "013", "014", "015", "016", "017"];
+const batchNames = ["006", "007", "008", "009", "010", "011", "012", "013", "014", "015", "016", "017", "018"];
 const batches = batchNames.map((number) => read(`data/research-batches/batch-${number}.json`));
 const nodeMap = new Map();
 for (const node of [...coreNodes, ...batches.flatMap((batch) => [...(batch.nodes || []), ...(batch.updates || [])])]) nodeMap.set(node.id, { ...(nodeMap.get(node.id) || {}), ...node });
@@ -28,8 +28,7 @@ const categoryRows = Object.entries(by(nodes, (node) => node.category))
     return { category, count, starter: members.filter((node) => node.contentStatus === "starter").length };
   })
   .sort((a, b) => b.starter - a.starter || b.count - a.count);
-const genericPhrase = "this field note introduces its central questions";
-const genericDescriptions = nodes.filter((node) => (node.description || "").toLowerCase().includes(genericPhrase)).length;
+const genericDescriptions = nodes.filter((node) => node.contentStatus === "starter" && /introduces one part of .+?, a specialist area within .+?\\./i.test(node.description || "")).length;
 const wikiSearchLinks = nodes.filter((node) => /wikipedia\.org\/w\/index\.php\?search=/i.test(node.wiki || "")).length;
 const missingFields = nodes.filter((node) => !node.id || !node.title || !node.category || !node.short || !node.description || !node.wiki).length;
 const duplicateIds = nodes.length - unique(nodes.map((node) => node.id));
