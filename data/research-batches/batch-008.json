@@ -885,8 +885,8 @@
     },
     {
       "from": "atlas008_operations_management",
-      "to": "atlas008_supply_chain",
-      "label": "Operations depend on the movement of materials and information across supply networks"
+      "to": "atlas008_organisational_strategy",
+      "label": "Operational processes are organised to deliver an organisation's strategic priorities"
     },
     {
       "from": "atlas008_corporate_finance",
@@ -961,7 +961,7 @@
       "id": "src-b008-002",
       "title": "OpenStax: Introductory Statistics 2e, introductory chapter",
       "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/introductory-statistics-2e/pages/chapter-1-introduction",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction",
       "roles": [
         "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
       ],
@@ -995,7 +995,7 @@
       "id": "src-b008-004",
       "title": "OpenStax: Anatomy and Physiology 2e, introductory chapter",
       "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/chapter-1-introduction",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction",
       "roles": [
         "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
       ],
@@ -1029,7 +1029,7 @@
       "id": "src-b008-006",
       "title": "OpenStax: Introduction to Business, introductory chapter",
       "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/introduction-business/pages/chapter-1-introduction",
+      "url": "https://openstax.org/books/introduction-business/pages/1-introduction",
       "roles": [
         "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
       ],
@@ -1063,7 +1063,7 @@
       "id": "src-b008-008",
       "title": "OpenStax: Principles of Finance, introductory chapter",
       "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/principles-of-finance/pages/chapter-1-introduction",
+      "url": "https://openstax.org/books/principles-of-finance/pages/1-introduction",
       "roles": [
         "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
       ],
@@ -1097,7 +1097,7 @@
       "id": "src-b008-010",
       "title": "OpenStax: American Government 4e, introductory chapter",
       "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/american-government-4e/pages/chapter-1-introduction",
+      "url": "https://openstax.org/books/american-government-4e/pages/1-introduction",
       "roles": [
         "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
       ],
@@ -1131,7 +1131,7 @@
       "id": "src-b008-012",
       "title": "OpenStax: Biology 2e, introductory chapter",
       "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/biology-2e/pages/chapter-1-introduction",
+      "url": "https://openstax.org/books/biology-2e/pages/1-introduction",
       "roles": [
         "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
       ],
@@ -1165,7 +1165,7 @@
       "id": "src-b008-014",
       "title": "OpenStax: University Physics Volume 1, introductory chapter",
       "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/university-physics-volume-1/pages/chapter-1-introduction",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/1-introduction",
       "roles": [
         "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
       ],
@@ -1199,7 +1199,7 @@
       "id": "src-b008-016",
       "title": "OpenStax: Astronomy 2e, introductory chapter",
       "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/astronomy-2e/pages/chapter-1-introduction",
+      "url": "https://openstax.org/books/astronomy-2e/pages/1-introduction",
       "roles": [
         "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
       ],
@@ -1233,7 +1233,7 @@
       "id": "src-b008-018",
       "title": "OpenStax: World History Volume 2: from 1400, introductory chapter",
       "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/world-history-volume-2-from-1400/pages/chapter-1-introduction",
+      "url": "https://openstax.org/books/world-history-volume-2-from-1400/pages/1-introduction",
       "roles": [
         "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
       ],
@@ -1267,7 +1267,7 @@
       "id": "src-b008-020",
       "title": "OpenStax: Psychology 2e, introductory chapter",
       "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/psychology-2e/pages/chapter-1-introduction",
+      "url": "https://openstax.org/books/psychology-2e/pages/1-introduction",
       "roles": [
         "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
       ],
@@ -1301,7 +1301,7 @@
       "id": "src-b008-022",
       "title": "OpenStax: Chemistry 2e, introductory chapter",
       "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/chemistry-2e/pages/chapter-1-introduction",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-introduction",
       "roles": [
         "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
       ],
@@ -1335,7 +1335,7 @@
       "id": "src-b008-024",
       "title": "OpenStax: Principles of Economics 3e, introductory chapter",
       "publisher": "OpenStax, Rice University",
-      "url": "https://openstax.org/books/principles-economics-3e/pages/chapter-1-introduction",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-introduction",
       "roles": [
         "Subject-specific textbook chapter; consult the linked book page for its downloadable PDF"
       ],
