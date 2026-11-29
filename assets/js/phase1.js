@@ -3,6 +3,10 @@
  "use strict";
  const $=s=>document.querySelector(s);
  const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+ const normalize=s=>String(s??"").toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+ const editDistance=(a,b)=>{if(Math.abs(a.length-b.length)>2)return 3;let prev=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const row=[i];for(let j=1;j<=b.length;j++)row[j]=Math.min(row[j-1]+1,prev[j]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));prev=row;if(Math.min(...row)>2)return 3}return prev[b.length]};
+ const matchesQuery=(values,query)=>{const q=normalize(query);if(!q)return true;const text=normalize(values.filter(Boolean).join(" "));if(text.includes(q))return true;const terms=q.split(/\\s+/).filter(Boolean),words=text.split(/\\s+/);return terms.every(term=>words.some(word=>word.startsWith(term)||(term.length>=5&&editDistance(term,word)<=1)||(term.length>=7&&editDistance(term,word)<=2)))};
  const uniqueSubjects=()=>{
   const seen=new Set();
   return (Array.isArray(nodes)?nodes:[]).filter(n=>n&&n.id&&n.title&&!seen.has(n.id)&&seen.add(n.id));
@@ -23,7 +27,7 @@
   if(journeys&&stories&&!$("#explore")){
    const section=document.createElement("section");
    section.id="explore";section.className="explore-section";
-   section.innerHTML='<div class="explore-inner"><div class="explore-heading"><div><p class="kicker">THE OPEN KNOWLEDGE DIRECTORY</p><h2>Find your next <em>curiosity.</em></h2><p>Browse the atlas your way. Start with a field of knowledge, jump to a letter, or explore every subject in one searchable directory.</p></div><div class="explore-total"><strong id="exploreCount">—</strong><span>SUBJECTS TO EXPLORE</span></div></div><div class="explore-toolbar"><label class="explore-search"><span>⌕</span><input id="exploreQuery" type="search" placeholder="Search every subject..." autocomplete="off" aria-label="Search all subjects in the directory"></label><label class="explore-select"><span>FILTER BY FIELD</span><select id="exploreCategory"><option value="all">All fields</option></select></label><label class="explore-select"><span>SORT SUBJECTS</span><select id="exploreSort"><option value="az">A to Z</option><option value="za">Z to A</option><option value="category">By field</option></select></label></div><div class="explore-mode-row"><div class="explore-modes" role="group" aria-label="Choose browsing mode"><button class="explore-mode" data-mode="all" aria-pressed="true">All subjects</button><button class="explore-mode" data-mode="categories" aria-pressed="false">By category</button><button class="explore-mode" data-mode="alphabet" aria-pressed="false">A–Z index</button></div><div class="explore-view-switch" role="group" aria-label="Choose subject layout"><button class="explore-view" data-view="grid" aria-pressed="true">Grid</button><button class="explore-view" data-view="list" aria-pressed="false">List</button></div></div><div class="explore-results-meta"><span id="exploreResultCount" aria-live="polite">Loading subjects...</span><span id="exploreModeHint">Browse the full atlas</span></div><div id="exploreContent"></div><div class="explore-more-wrap" id="exploreMoreWrap"></div></div>';
+   section.innerHTML='<div class="explore-inner"><div class="explore-heading"><div><p class="kicker">THE OPEN KNOWLEDGE DIRECTORY</p><h2>Find your next <em>curiosity.</em></h2><p>Browse the atlas your way. Start with a field of knowledge, jump to a letter, or explore every subject in one searchable directory.</p></div><div class="explore-total"><strong id="exploreCount">—</strong><span>SUBJECTS TO EXPLORE</span></div></div><div class="explore-toolbar"><label class="explore-search"><span>⌕</span><input id="exploreQuery" type="search" placeholder="Search every subject..." autocomplete="off" aria-label="Search all subjects in the directory"><button type="button" id="exploreClear" aria-label="Clear subject search" hidden>×</button></label><label class="explore-select"><span>FILTER BY FIELD</span><select id="exploreCategory"><option value="all">All fields</option></select></label><label class="explore-select"><span>SORT SUBJECTS</span><select id="exploreSort"><option value="az">A to Z</option><option value="za">Z to A</option><option value="category">By field</option></select></label></div><div class="explore-mode-row"><div class="explore-modes" role="group" aria-label="Choose browsing mode"><button class="explore-mode" data-mode="all" aria-pressed="true">All subjects</button><button class="explore-mode" data-mode="categories" aria-pressed="false">By category</button><button class="explore-mode" data-mode="alphabet" aria-pressed="false">A–Z index</button></div><div class="explore-view-switch" role="group" aria-label="Choose subject layout"><button class="explore-view" data-view="grid" aria-pressed="true">Grid</button><button class="explore-view" data-view="list" aria-pressed="false">List</button></div></div><div class="explore-results-meta"><span id="exploreResultCount" aria-live="polite">Loading subjects...</span><span id="exploreModeHint">Browse the full atlas</span></div><div id="exploreContent"></div><div class="explore-more-wrap" id="exploreMoreWrap"></div></div>';
    stories.parentNode.insertBefore(section,stories);
   }
   if(!$(".mobile-explore-dock")){
@@ -41,7 +45,7 @@
  function filtered(){
   const q=($("#exploreQuery")?.value||"").trim().toLowerCase();
   const category=$("#exploreCategory")?.value||"all";
-  let list=directorySubjects.filter(n=>(category==="all"||(n.category||"Uncategorised")===category)&&(!q||[n.title,n.short,n.description,n.category,n.type,n.year].filter(Boolean).join(" ").toLowerCase().includes(q)));
+  let list=directorySubjects.filter(n=>(category==="all"||(n.category||"Uncategorised")===category)&&matchesQuery([n.title,n.short,n.description,n.category,n.type,n.year],q));
   const sort=$("#exploreSort")?.value||"az";
   list.sort((a,b)=>sort==="za"?b.title.localeCompare(a.title):sort==="category"?(String(a.category).localeCompare(String(b.category))||a.title.localeCompare(b.title)):a.title.localeCompare(b.title));
   return list;
@@ -66,7 +70,7 @@
    const groups=new Map();
    list.forEach(n=>{const letter=(n.title.trim()[0]||"#").toUpperCase();if(!groups.has(letter))groups.set(letter,[]);groups.get(letter).push(n)});
    const letters=[...groups.keys()].sort((a,b)=>a.localeCompare(b));
-   host.innerHTML='<nav class="explore-alpha" aria-label="Jump to subject letter">'+letters.map(letter=>'<a href="#explore-letter-'+encodeURIComponent(letter)+'">'+safe(letter)+'</a>').join("")+'</nav>'+letters.map(letter=>'<section class="explore-letter-group" id="explore-letter-'+safe(letter)+'"><h3>'+safe(letter)+'</h3><div class="explore-letter-items">'+groups.get(letter).map(n=>'<button type="button" class="explore-letter-item" data-explore-subject="'+safe(n.id)+'"><span>'+safe(n.title)+'</span><span>↗</span></button>').join("")+'</div></section>').join("");
+   host.innerHTML='<nav class="explore-alpha" aria-label="Jump to subject letter">'+letters.map(letter=>'<a href="#explore-letter-'+encodeURIComponent(letter)+'">'+safe(letter)+'</a>').join("")+'</nav>'+letters.map(letter=>{const items=groups.get(letter),visible=items.slice(0,36);return '<section class="explore-letter-group" id="explore-letter-'+safe(letter)+'"><h3>'+safe(letter)+' <small>'+items.length+'</small></h3><div class="explore-letter-items">'+visible.map(n=>'<button type="button" class="explore-letter-item" data-explore-subject="'+safe(n.id)+'"><span>'+safe(n.title)+'</span><span>↗</span></button>').join("")+'</div>'+(items.length>36?'<button type="button" class="explore-alpha-more" data-alpha-more="'+safe(letter)+'">Show all '+items.length+' subjects beginning with '+safe(letter)+'</button>':"")+'</section>'}).join("");
    return;
   }
   const shown=list.slice(0,limit);
@@ -97,12 +101,14 @@
   const select=$("#exploreCategory");
   if(select)select.innerHTML='<option value="all">All fields</option>'+categories().map(([name,items])=>'<option value="'+safe(name)+'">'+safe(name)+' · '+items.length+'</option>').join("");
   render();
-  $("#exploreQuery")?.addEventListener("input",()=>{limit=48;render()});
+  $("#exploreQuery")?.addEventListener("input",()=>{limit=48;const clear=$("#exploreClear");if(clear)clear.hidden=!$("#exploreQuery").value;render()});
+  $("#exploreClear")?.addEventListener("click",()=>{const input=$("#exploreQuery");if(input){input.value="";input.focus()}$("#exploreClear").hidden=true;limit=48;render()});
   select?.addEventListener("change",()=>{activeCategory=select.value;limit=48;render()});
   $("#exploreSort")?.addEventListener("change",()=>{limit=48;render()});
   document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>{if(b.dataset.mode==="all"){activeCategory="all";if(select)select.value="all"}setMode(b.dataset.mode)}));
   document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>{view=b.dataset.view;document.querySelectorAll("[data-view]").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.view===view)));render()}));
   $("#exploreContent")?.addEventListener("click",e=>{
+   const alphaMore=e.target.closest("[data-alpha-more]");if(alphaMore){const letter=alphaMore.dataset.alphaMore;const group=directorySubjects.filter(n=>(n.title.trim()[0]||"#").toUpperCase()===letter).sort((a,b)=>a.title.localeCompare(b.title));const section=alphaMore.closest(".explore-letter-group");section.querySelector(".explore-letter-items").innerHTML=group.map(n=>'<button type="button" class="explore-letter-item" data-explore-subject="'+safe(n.id)+'"><span>'+safe(n.title)+'</span><span>↗</span></button>').join("");alphaMore.remove();return}
    const subject=e.target.closest("[data-explore-subject]");if(subject){openTopic(subject.dataset.exploreSubject);return}
    const category=e.target.closest("[data-explore-category]");if(category)openCategory(category.dataset.exploreCategory);
   });
@@ -128,8 +134,8 @@
   const host=$("#searchResults");if(!host)return;
   const q=String(value||"").trim().toLowerCase();
   if(!q){host.innerHTML='<p>Search across subjects, collections, people and historical events. Try “printing press”, “Buddhism” or “Alan Turing”.</p>';return}
-  const subjects=directorySubjects.filter(n=>[n.title,n.short,n.description,n.category,n.type].filter(Boolean).join(" ").toLowerCase().includes(q)).slice(0,6);
-  const collectionMatches=categories().filter(([name])=>name.toLowerCase().includes(q)).slice(0,4);
+  const subjects=directorySubjects.filter(n=>matchesQuery([n.title,n.short,n.description,n.category,n.type],q)).slice(0,6);
+  const collectionMatches=categories().filter(([name,items])=>matchesQuery([name,...items.slice(0,12).map(n=>n.title)],q)).slice(0,4);
   const people=(historyData.people||[]).map((p,i)=>({...p,__index:i})).filter(p=>(p.name+" "+p.role+" "+p.bio).toLowerCase().includes(q)).slice(0,4);
   const events=(historyData.events||[]).map(e=>({...e,__key:String(e.sort)})).filter(e=>(e.title+" "+e.summary+" "+e.date+" "+(e.region||"")).toLowerCase().includes(q)).slice(0,4);
   const group=(label,items,markup)=>items.length?'<section class="explore-search-group"><small>'+label+'</small>'+items.map(markup).join("")+'</section>':"";
