@@ -575,3 +575,13 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
 :root[data-theme="dark"] .theme-toggle-moon{color:#dce8ff;opacity:1}
 .theme-toggle:focus-visible{outline:2px solid var(--accent,#397c80);outline-offset:3px}
 @media(max-width:600px){.theme-toggle{min-width:70px;height:34px;gap:6px;padding:0 7px}}
+
+
+/* Active celestial icon glow for the theme switch */
+.theme-toggle-sun,.theme-toggle-moon{position:relative;transition:color .25s ease,opacity .25s ease,filter .25s ease,text-shadow .25s ease}
+.theme-toggle[aria-checked="false"] .theme-toggle-sun{color:#f0b936;opacity:1;filter:drop-shadow(0 0 3px #f6c84f) drop-shadow(0 0 7px #f6c84f99);text-shadow:0 0 7px #f6c84f,0 0 13px #f6c84f99}
+.theme-toggle[aria-checked="false"] .theme-toggle-moon{color:#87928a;opacity:.42;filter:none;text-shadow:none}
+:root[data-theme="dark"] .theme-toggle-sun{color:#9b8652;opacity:.4;filter:none;text-shadow:none}
+:root[data-theme="dark"] .theme-toggle-moon{color:#e5efff;opacity:1;filter:drop-shadow(0 0 3px #b9d4ff) drop-shadow(0 0 8px #91baff);text-shadow:0 0 7px #b9d4ff,0 0 14px #91baff}
+@media(prefers-reduced-motion:no-preference){.theme-toggle[aria-checked="false"] .theme-toggle-sun,:root[data-theme="dark"] .theme-toggle-moon{animation:celestial-glow 2.8s ease-in-out infinite alternate}}
+@keyframes celestial-glow{from{filter:drop-shadow(0 0 2px currentColor)}to{filter:drop-shadow(0 0 5px currentColor) drop-shadow(0 0 9px currentColor)}}
