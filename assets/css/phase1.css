@@ -102,3 +102,13 @@
 .explore-search-result:focus-visible,.mobile-explore-dock a:focus-visible,.mobile-explore-dock button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 @media(max-width:700px){.explore-alpha-more{width:100%;padding:11px}.explore-results-meta{align-items:flex-start;flex-direction:column;gap:5px}}
 @media(prefers-reduced-motion:reduce){.explore-category-card,.explore-subject-card{transition:none;scroll-behavior:auto}}
+
+/* Phase 2: transparent editorial status labels */
+.explore-toolbar{grid-template-columns:minmax(220px,2fr) repeat(3,minmax(145px,1fr))}
+.explore-status-tag{display:inline-flex;align-self:flex-start;width:max-content;margin:8px 0 1px;padding:4px 7px;border:1px solid #d9d1c4;border-radius:2px;font:8px var(--mono);letter-spacing:.35px;text-transform:uppercase;color:#716b60;background:#f3efe7}
+.explore-status-tag.status-research-enriched{border-color:#9eb3a0;color:#42644b;background:#edf3eb}
+.explore-status-tag.status-starter{border-color:#d9c7a2;color:#826437;background:#f7f0e2}
+.explore-status-tag.status-review-pending{border-color:#c9c3b7;color:#68645c;background:#f0eee9}
+.explore-subject-card{align-items:flex-start}
+@media(max-width:900px){.explore-toolbar{grid-template-columns:1fr 1fr}.explore-search{grid-column:1/-1}}
+@media(max-width:560px){.explore-toolbar{grid-template-columns:1fr}.explore-search{grid-column:auto}}
