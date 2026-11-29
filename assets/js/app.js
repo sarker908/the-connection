@@ -166,7 +166,7 @@ async function openTopic(id){
  });
  const bridgeSection=selectedRoutes.length?'<section class="reader-section reader-bridge-section"><p class="reader-section-label">05 / FOLLOW AN UNEXPECTED THREAD</p><h3>Discover a connection beyond the obvious</h3><p class="reader-section-intro">These subjects are not directly linked here. Follow a neighbouring idea to reach another field.</p><div class="reader-bridge-grid">'+selectedRoutes.map((route,i)=>'<article class="reader-bridge-card"><span class="reader-bridge-index">ROUTE 0'+(i+1)+'</span><div class="reader-bridge-path"><strong>'+esc(n.title)+'</strong><span>'+esc(route.firstLabel)+'</span><button type="button" data-id="'+esc(route.bridge.id)+'">'+esc(route.bridge.title)+' ↗</button><span>'+esc(route.secondLabel)+'</span><button type="button" data-id="'+esc(route.target.id)+'">'+esc(route.target.title)+' ↗</button></div><small>'+esc(route.bridge.category)+' → '+esc(route.target.category)+'</small></article>').join("")+'</div></section>':"";
  $("#detailContent").innerHTML=
- '<article class="reader" data-field-theme="'+fieldTheme(n.category)+'"'+fieldStyle(n.category)+'>'+'
+ '<article class="reader" data-field-theme="'+fieldTheme(n.category)+'"'+fieldStyle(n.category)+'>'+
  '<div class="reader-image-wrap"><div class="detail-image reader-image" id="detailImage"></div><span class="reader-image-caption" id="imageCaption">A visual reference for this subject</span></div>'+
  '<div class="reader-body">'+
  '<div class="reader-eyebrow"><span>'+esc(n.category.toUpperCase())+'</span><span>FIELD NOTES · '+esc((n.type||"SUBJECT").toUpperCase())+'</span><span> '+readMinutes+' MIN READ</span></div>'+
