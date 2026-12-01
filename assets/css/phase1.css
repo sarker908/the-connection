@@ -781,3 +781,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{
 @media(min-width:701px){
   .mobile-explore-dock{display:none!important}
 }
+
+
+/* Mobile layout correction: stack desktop grids instead of compressing them */
+@media(max-width:650px){
+  .main-nav{display:none!important}
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .intro-strip{grid-template-columns:minmax(0,1fr)}
+  .connection-section{grid-template-columns:minmax(0,1fr)}
+}
