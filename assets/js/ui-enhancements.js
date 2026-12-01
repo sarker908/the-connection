@@ -11,6 +11,14 @@
     ".personalized-card", ".daily-topic-card", ".daily-connection-card", ".history-event"
   ];
   const elements = [...document.querySelectorAll(targets.join(",")), ...document.querySelectorAll(cards.join(","))];
+  const dock = document.querySelector(".mobile-explore-dock");
+  const footer = document.querySelector("footer");
+  if (dock && footer && "IntersectionObserver" in window) {
+    const footerObserver = new IntersectionObserver(([entry]) => {
+      dock.hidden = entry.isIntersecting;
+    }, { threshold: 0.02 });
+    footerObserver.observe(footer);
+  }
   if (!elements.length) return;
   if (reduceMotion || !("IntersectionObserver" in window)) return;
   elements.forEach((el, index) => {
