@@ -253,3 +253,23 @@
   .reader-body { padding-left: 16px; padding-right: 16px; }
   .reader { margin-left: -17px; margin-right: -17px; }
 }
+
+/* Tablet-width phones and narrow tablets: the reader should still use the full viewport. */
+@media (max-width: 900px) {
+  .detail-panel,
+  #detailPanel {
+    left: 0;
+    right: 0;
+    width: 100vw;
+    min-width: 100vw;
+    max-width: 100vw;
+    box-sizing: border-box;
+    border-left: 0;
+  }
+  .detail-panel .reader {
+    width: calc(100% + 34px);
+    max-width: none;
+    margin-left: -17px;
+    margin-right: -17px;
+  }
+}
